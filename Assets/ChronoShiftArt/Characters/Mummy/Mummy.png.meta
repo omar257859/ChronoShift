@@ -1,0 +1,897 @@
+fileFormatVersion: 2
+guid: b06a8268afe94464a953e4c48e35dbda
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: Mummy_Down_00
+  - first:
+      213: 21300002
+    second: Mummy_Down_01
+  - first:
+      213: 21300004
+    second: Mummy_Down_02
+  - first:
+      213: 21300006
+    second: Mummy_Down_03
+  - first:
+      213: 21300008
+    second: Mummy_Down_04
+  - first:
+      213: 21300010
+    second: Mummy_Down_05
+  - first:
+      213: 21300012
+    second: Mummy_Down_06
+  - first:
+      213: 21300014
+    second: Mummy_Down_07
+  - first:
+      213: 21300016
+    second: Mummy_Left_00
+  - first:
+      213: 21300018
+    second: Mummy_Left_01
+  - first:
+      213: 21300020
+    second: Mummy_Left_02
+  - first:
+      213: 21300022
+    second: Mummy_Left_03
+  - first:
+      213: 21300024
+    second: Mummy_Left_04
+  - first:
+      213: 21300026
+    second: Mummy_Left_05
+  - first:
+      213: 21300028
+    second: Mummy_Left_06
+  - first:
+      213: 21300030
+    second: Mummy_Left_07
+  - first:
+      213: 21300032
+    second: Mummy_Right_00
+  - first:
+      213: 21300034
+    second: Mummy_Right_01
+  - first:
+      213: 21300036
+    second: Mummy_Right_02
+  - first:
+      213: 21300038
+    second: Mummy_Right_03
+  - first:
+      213: 21300040
+    second: Mummy_Right_04
+  - first:
+      213: 21300042
+    second: Mummy_Right_05
+  - first:
+      213: 21300044
+    second: Mummy_Right_06
+  - first:
+      213: 21300046
+    second: Mummy_Right_07
+  - first:
+      213: 21300048
+    second: Mummy_Up_00
+  - first:
+      213: 21300050
+    second: Mummy_Up_01
+  - first:
+      213: 21300052
+    second: Mummy_Up_02
+  - first:
+      213: 21300054
+    second: Mummy_Up_03
+  - first:
+      213: 21300056
+    second: Mummy_Up_04
+  - first:
+      213: 21300058
+    second: Mummy_Up_05
+  - first:
+      213: 21300060
+    second: Mummy_Up_06
+  - first:
+      213: 21300062
+    second: Mummy_Up_07
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  maxTextureSize: 4096
+  compressionQuality: 100
+  textureFormat: 1
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.2}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mummy_Down_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 940
+        width: 157
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acf00e13f2dc458cb080be78e498cc80
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Down_01
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 940
+        width: 157
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c2eead86e95490bbd7886d13449be1c
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Down_02
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 940
+        width: 156
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d9a9da009da463bac46fe8df49fb627
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Down_03
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 940
+        width: 157
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4235e6aeea7944e19b557b70f4e45ddc
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Down_04
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 940
+        width: 157
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33b9419bf1be45d8b5f0d2fdaf819a97
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Down_05
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 940
+        width: 156
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 696528fb2d174c2e9667a651003705be
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Down_06
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 940
+        width: 157
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8888bfd7092464783a0e5e0b8ce5881
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Down_07
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 940
+        width: 157
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c672a3a7fc674a559a91ef16aa6b415c
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Left_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 627
+        width: 157
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c83ec58f189b47cd8f30234e451cb26a
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Left_01
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 627
+        width: 157
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33649083be994f56aae2c62468d3c703
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Left_02
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 627
+        width: 156
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3a99542ca9748f0bae53b96354f2ba7
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Left_03
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 627
+        width: 157
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 647ede4ee42649e78c97d7cfb207f204
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Left_04
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 627
+        width: 157
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54513572078a4a958e616c88773b5d60
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Left_05
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 627
+        width: 156
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 809045b653aa4841a0cb0b7e408e251b
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Left_06
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 627
+        width: 157
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cfad0c77361413ca6aa40fa92b53e57
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Left_07
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 627
+        width: 157
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 666fce18a0794c5ab62319c3316ffd71
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Right_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 314
+        width: 157
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7e7b9edacdd44548eb8556d565e529d
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Right_01
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 314
+        width: 157
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ffddfdc1db14a3e9c877493424023be
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Right_02
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 314
+        width: 156
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7e2d1c072ba4eb886cd4cc381b62c60
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Right_03
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 314
+        width: 157
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0080c72b1a0543089a10ba7a8663ae37
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Right_04
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 314
+        width: 157
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fb943c630dd4fa2b8cd3f39fb556525
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Right_05
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 314
+        width: 156
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b5bcccc9aad4c4bb39b656bd9d315f5
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Right_06
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 314
+        width: 157
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88955421bb594b16a371dd84be1cc2bd
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Right_07
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 314
+        width: 157
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a61053ac5567427a8e28d8666b95ab4d
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Up_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 157
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e1efab628724097bc8d4add45f47060
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Up_01
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 0
+        width: 157
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e03e972cf174249a456d34c90f61e25
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Up_02
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 0
+        width: 156
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66902f24e2f14f79b78407c82258368e
+      internalID: 21300052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Up_03
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 0
+        width: 157
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcd7eef6d58440a5bc64eb846455584f
+      internalID: 21300054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Up_04
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 0
+        width: 157
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19ced101c14e4fd7b59813f08ee03a4d
+      internalID: 21300056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Up_05
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 0
+        width: 156
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fa8d7feb5e94e7ab837eca61599367b
+      internalID: 21300058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Up_06
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 0
+        width: 157
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a450b28dca540f3a0768f4cd633432d
+      internalID: 21300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mummy_Up_07
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 0
+        width: 157
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acf50fd3c7db49a688d9e9bd50284b9f
+      internalID: 21300062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: f9836f29d2844aa6b70525d93e6554a5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Mummy_Down_00: 21300000
+      Mummy_Down_01: 21300002
+      Mummy_Down_02: 21300004
+      Mummy_Down_03: 21300006
+      Mummy_Down_04: 21300008
+      Mummy_Down_05: 21300010
+      Mummy_Down_06: 21300012
+      Mummy_Down_07: 21300014
+      Mummy_Left_00: 21300016
+      Mummy_Left_01: 21300018
+      Mummy_Left_02: 21300020
+      Mummy_Left_03: 21300022
+      Mummy_Left_04: 21300024
+      Mummy_Left_05: 21300026
+      Mummy_Left_06: 21300028
+      Mummy_Left_07: 21300030
+      Mummy_Right_00: 21300032
+      Mummy_Right_01: 21300034
+      Mummy_Right_02: 21300036
+      Mummy_Right_03: 21300038
+      Mummy_Right_04: 21300040
+      Mummy_Right_05: 21300042
+      Mummy_Right_06: 21300044
+      Mummy_Right_07: 21300046
+      Mummy_Up_00: 21300048
+      Mummy_Up_01: 21300050
+      Mummy_Up_02: 21300052
+      Mummy_Up_03: 21300054
+      Mummy_Up_04: 21300056
+      Mummy_Up_05: 21300058
+      Mummy_Up_06: 21300060
+      Mummy_Up_07: 21300062
+  userData: AI-generated ChronoShift character art
+  assetBundleName: 
+  assetBundleVariant: 

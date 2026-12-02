@@ -1,0 +1,1095 @@
+fileFormatVersion: 2
+guid: db6a2450e0ac47308e9f395bfcfd7dd6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: Boy_Pharaohs_Right_00
+  - first:
+      213: 21300002
+    second: Boy_Pharaohs_Right_01
+  - first:
+      213: 21300004
+    second: Boy_Pharaohs_Right_02
+  - first:
+      213: 21300006
+    second: Boy_Pharaohs_Right_03
+  - first:
+      213: 21300008
+    second: Boy_Pharaohs_Right_04
+  - first:
+      213: 21300010
+    second: Boy_Pharaohs_Right_05
+  - first:
+      213: 21300012
+    second: Boy_Pharaohs_Right_06
+  - first:
+      213: 21300014
+    second: Boy_Pharaohs_Right_07
+  - first:
+      213: 21300016
+    second: Boy_Pharaohs_Left_00
+  - first:
+      213: 21300018
+    second: Boy_Pharaohs_Left_01
+  - first:
+      213: 21300020
+    second: Boy_Pharaohs_Left_02
+  - first:
+      213: 21300022
+    second: Boy_Pharaohs_Left_03
+  - first:
+      213: 21300024
+    second: Boy_Pharaohs_Left_04
+  - first:
+      213: 21300026
+    second: Boy_Pharaohs_Left_05
+  - first:
+      213: 21300028
+    second: Boy_Pharaohs_Left_06
+  - first:
+      213: 21300030
+    second: Boy_Pharaohs_Left_07
+  - first:
+      213: 21300032
+    second: Boy_Pharaohs_Down_00
+  - first:
+      213: 21300034
+    second: Boy_Pharaohs_Down_01
+  - first:
+      213: 21300036
+    second: Boy_Pharaohs_Down_02
+  - first:
+      213: 21300038
+    second: Boy_Pharaohs_Down_03
+  - first:
+      213: 21300040
+    second: Boy_Pharaohs_Down_04
+  - first:
+      213: 21300042
+    second: Boy_Pharaohs_Down_05
+  - first:
+      213: 21300044
+    second: Boy_Pharaohs_Down_06
+  - first:
+      213: 21300046
+    second: Boy_Pharaohs_Down_07
+  - first:
+      213: 21300048
+    second: Boy_Pharaohs_Up_00
+  - first:
+      213: 21300050
+    second: Boy_Pharaohs_Up_01
+  - first:
+      213: 21300052
+    second: Boy_Pharaohs_Up_02
+  - first:
+      213: 21300054
+    second: Boy_Pharaohs_Up_03
+  - first:
+      213: 21300056
+    second: Boy_Pharaohs_Up_04
+  - first:
+      213: 21300058
+    second: Boy_Pharaohs_Up_05
+  - first:
+      213: 21300060
+    second: Boy_Pharaohs_Up_06
+  - first:
+      213: 21300062
+    second: Boy_Pharaohs_Up_07
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  maxTextureSize: 4096
+  compressionQuality: 100
+  textureFormat: 1
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot:
+    x: 0.5
+    y: 0.2
+  spritePixelsToUnits: 128
+  spriteBorder:
+    x: 0
+    y: 0
+    z: 0
+    w: 0
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Right_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 884
+        width: 141
+        height: 370
+      alignment: 9
+      pivot:
+        x: 0.44858156028368795
+        y: 0.07837837837837838
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f382057f1c54aeab3912892d1171723
+      internalID: 21300000
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Right_01
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 884
+        width: 155
+        height: 370
+      alignment: 9
+      pivot:
+        x: 0.5096774193548387
+        y: 0.07837837837837838
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b2e67a9e5124ebb888e3e162e7edcce
+      internalID: 21300002
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Right_02
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 884
+        width: 172
+        height: 370
+      alignment: 9
+      pivot:
+        x: 0.4694767441860465
+        y: 0.07837837837837838
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c738b106ef04bf7b3ca88ccc8105ec9
+      internalID: 21300004
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Right_03
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 884
+        width: 156
+        height: 370
+      alignment: 9
+      pivot:
+        x: 0.4198717948717949
+        y: 0.07837837837837838
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c55ce4b6fcfa4848a5833a96d1d265b8
+      internalID: 21300006
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Right_04
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 884
+        width: 142
+        height: 370
+      alignment: 9
+      pivot:
+        x: 0.4665492957746479
+        y: 0.07837837837837838
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82747f316a6b42eb991369a22ca7012d
+      internalID: 21300008
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Right_05
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 884
+        width: 197
+        height: 370
+      alignment: 9
+      pivot:
+        x: 0.41116751269035534
+        y: 0.07837837837837838
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a8aab62f4b34a9e9cf9755c9dd6c72e
+      internalID: 21300010
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Right_06
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 884
+        width: 125
+        height: 370
+      alignment: 9
+      pivot:
+        x: 0.326
+        y: 0.07837837837837838
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c89f537aa18405c9cc1ccb7b625766b
+      internalID: 21300012
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Right_07
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 884
+        width: 166
+        height: 370
+      alignment: 9
+      pivot:
+        x: 0.4367469879518072
+        y: 0.07837837837837838
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 650e6028fdd84d269cc82a0b4a194d9d
+      internalID: 21300014
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Left_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 596
+        width: 152
+        height: 288
+      alignment: 9
+      pivot:
+        x: 0.6101973684210527
+        y: 0.06597222222222222
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e21bc011c2094eae9805df801b8e4eba
+      internalID: 21300016
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Left_01
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 596
+        width: 180
+        height: 288
+      alignment: 9
+      pivot:
+        x: 0.5416666666666666
+        y: 0.06597222222222222
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b12d02919324a389012e3677c4c77da
+      internalID: 21300018
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Left_02
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 596
+        width: 148
+        height: 288
+      alignment: 9
+      pivot:
+        x: 0.5016891891891891
+        y: 0.06597222222222222
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbf548c8d3b74c619944973be576f473
+      internalID: 21300020
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Left_03
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 596
+        width: 143
+        height: 288
+      alignment: 9
+      pivot:
+        x: 0.5804195804195804
+        y: 0.06597222222222222
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07ec5ab2542c46718b8084f003456a78
+      internalID: 21300022
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Left_04
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 596
+        width: 149
+        height: 288
+      alignment: 9
+      pivot:
+        x: 0.6493288590604027
+        y: 0.06597222222222222
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4bcc952443c4f499db3eedf97fb8dd8
+      internalID: 21300024
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Left_05
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 596
+        width: 172
+        height: 288
+      alignment: 9
+      pivot:
+        x: 0.6075581395348837
+        y: 0.06597222222222222
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1a159e913ff4886a28246d23c05f830
+      internalID: 21300026
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Left_06
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 596
+        width: 188
+        height: 288
+      alignment: 9
+      pivot:
+        x: 0.4747340425531915
+        y: 0.06597222222222222
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 969f00093a5d48d89e43067ea4e310fa
+      internalID: 21300028
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Left_07
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 596
+        width: 122
+        height: 288
+      alignment: 9
+      pivot:
+        x: 0.47540983606557374
+        y: 0.06597222222222222
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f936d9805d364654901d1bb03842a7a3
+      internalID: 21300030
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Down_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 148
+        height: 276
+      alignment: 9
+      pivot:
+        x: 0.5033783783783784
+        y: 0.10144927536231885
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e68131ca2c0b4c48bac39c52889944e8
+      internalID: 21300032
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Down_01
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 320
+        width: 162
+        height: 276
+      alignment: 9
+      pivot:
+        x: 0.5138888888888888
+        y: 0.10144927536231885
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 530c3a021de7482cb2787552ffe86f8d
+      internalID: 21300034
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Down_02
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 320
+        width: 158
+        height: 276
+      alignment: 9
+      pivot:
+        x: 0.4936708860759494
+        y: 0.10144927536231885
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 446e0716d5374c09a5b74b14c489abba
+      internalID: 21300036
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Down_03
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 320
+        width: 164
+        height: 276
+      alignment: 9
+      pivot:
+        x: 0.4679878048780488
+        y: 0.10144927536231885
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b2c80209bb646259fbbabbc7f56c05a
+      internalID: 21300038
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Down_04
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 320
+        width: 141
+        height: 276
+      alignment: 9
+      pivot:
+        x: 0.4929078014184397
+        y: 0.10144927536231885
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7235b2a48be64fed9d564938a619e169
+      internalID: 21300040
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Down_05
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 320
+        width: 173
+        height: 276
+      alignment: 9
+      pivot:
+        x: 0.49277456647398843
+        y: 0.10144927536231885
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 538b5c422a804d0c80c5110c166f0f49
+      internalID: 21300042
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Down_06
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 320
+        width: 163
+        height: 276
+      alignment: 9
+      pivot:
+        x: 0.4233128834355828
+        y: 0.10144927536231885
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 162b3b8540134881b1096ef341fb20db
+      internalID: 21300044
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Down_07
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 320
+        width: 145
+        height: 276
+      alignment: 9
+      pivot:
+        x: 0.43275862068965515
+        y: 0.10144927536231885
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dc268a0a44742f783e3e9f799fea004
+      internalID: 21300046
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Up_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 163
+        height: 320
+      alignment: 9
+      pivot:
+        x: 0.549079754601227
+        y: 0.221875
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59ea2d06b6ac4cadac323df4bb8ea9d8
+      internalID: 21300048
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Up_01
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 0
+        width: 163
+        height: 320
+      alignment: 9
+      pivot:
+        x: 0.5107361963190185
+        y: 0.221875
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8b54a2402e445e7b53a1a78714ba1bc
+      internalID: 21300050
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Up_02
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 0
+        width: 165
+        height: 320
+      alignment: 9
+      pivot:
+        x: 0.4666666666666667
+        y: 0.221875
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3127253b4b6f4cf088d3602df2ebefe0
+      internalID: 21300052
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Up_03
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 0
+        width: 148
+        height: 320
+      alignment: 9
+      pivot:
+        x: 0.46452702702702703
+        y: 0.221875
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62688a884f3948cda25b20bddef654c4
+      internalID: 21300054
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Up_04
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 0
+        width: 144
+        height: 320
+      alignment: 9
+      pivot:
+        x: 0.5381944444444444
+        y: 0.221875
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a9c1ef261524ce5b39f74fb99c6eff1
+      internalID: 21300056
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Up_05
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 0
+        width: 181
+        height: 320
+      alignment: 9
+      pivot:
+        x: 0.4986187845303867
+        y: 0.221875
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b9a41c7ed3d4ff6ae520bf479bef080
+      internalID: 21300058
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Up_06
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 0
+        width: 124
+        height: 320
+      alignment: 9
+      pivot:
+        x: 0.532258064516129
+        y: 0.221875
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 413485c56adf4c489a3ef601ed9a2448
+      internalID: 21300060
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Pharaohs_Up_07
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 0
+        width: 166
+        height: 320
+      alignment: 9
+      pivot:
+        x: 0.5948795180722891
+        y: 0.221875
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c58b49de4b454a08a081a073f04ea77d
+      internalID: 21300062
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 98772ce36dba472e8eecf0cef072707c
+    internalID: 0
+    vertices: []
+    indices: null
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Boy_Pharaohs_Right_00: 21300000
+      Boy_Pharaohs_Right_01: 21300002
+      Boy_Pharaohs_Right_02: 21300004
+      Boy_Pharaohs_Right_03: 21300006
+      Boy_Pharaohs_Right_04: 21300008
+      Boy_Pharaohs_Right_05: 21300010
+      Boy_Pharaohs_Right_06: 21300012
+      Boy_Pharaohs_Right_07: 21300014
+      Boy_Pharaohs_Left_00: 21300016
+      Boy_Pharaohs_Left_01: 21300018
+      Boy_Pharaohs_Left_02: 21300020
+      Boy_Pharaohs_Left_03: 21300022
+      Boy_Pharaohs_Left_04: 21300024
+      Boy_Pharaohs_Left_05: 21300026
+      Boy_Pharaohs_Left_06: 21300028
+      Boy_Pharaohs_Left_07: 21300030
+      Boy_Pharaohs_Down_00: 21300032
+      Boy_Pharaohs_Down_01: 21300034
+      Boy_Pharaohs_Down_02: 21300036
+      Boy_Pharaohs_Down_03: 21300038
+      Boy_Pharaohs_Down_04: 21300040
+      Boy_Pharaohs_Down_05: 21300042
+      Boy_Pharaohs_Down_06: 21300044
+      Boy_Pharaohs_Down_07: 21300046
+      Boy_Pharaohs_Up_00: 21300048
+      Boy_Pharaohs_Up_01: 21300050
+      Boy_Pharaohs_Up_02: 21300052
+      Boy_Pharaohs_Up_03: 21300054
+      Boy_Pharaohs_Up_04: 21300056
+      Boy_Pharaohs_Up_05: 21300058
+      Boy_Pharaohs_Up_06: 21300060
+      Boy_Pharaohs_Up_07: 21300062
+  userData: AI-generated ChronoShift timeline expansion art
+  assetBundleName: null
+  assetBundleVariant: null

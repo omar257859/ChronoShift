@@ -1,0 +1,44 @@
+# ---- Unity: generated folders (Unity rebuilds these on every PC) ----
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# ---- Builds (share the .exe through GitHub Releases, not commits) ----
+/[Bb]uild/
+/[Bb]uilds/
+
+# ---- Automatic test output ----
+/TestReport/
+
+# ---- IDE / OS files ----
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+Thumbs.db
+Desktop.ini
+.DS_Store
+sysinfo.txt
+crashlytics-build.properties
+
+# Word lock files
+~$*.docx
