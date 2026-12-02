@@ -11,7 +11,7 @@ Full explanation: `ChronoShift_Level1_Guide.docx` and `ChronoShift_Build_From_Ze
 2. Get the project (in a short path, e.g. `D:\Projects`, NOT inside a very deep folder):
    ```
    git lfs install
-   git clone https://github.com/<owner>/ChronoShift.git
+   git clone https://github.com/omar257859/ChronoShift.git
    ```
 3. Unity Hub → **Add** → pick the `ChronoShift` folder. The first open takes a few minutes (Unity rebuilds `Library`).
 4. Optional, better scene merges — run once inside the project folder:
