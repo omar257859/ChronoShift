@@ -332,7 +332,6 @@ public static class ChronoShiftBuilder
         var bossIdle = SpriteNamed(Chars + "CursedPharaoh/CursedPharaoh.png", "CursedPharaoh_Right_00");
         var bossCtrl = AssetDatabase.LoadAssetAtPath<RuntimeAnimatorController>(Chars + "CursedPharaoh/CursedPharaoh.controller");
         var boss = BuildCharacter("CursedPharaoh", bossIdle, bossCtrl, 2.8f, 0.4f, enemyLayer, "Boss", OrderEnemy, 3f);
-        boss.transform.Find("Visual").localPosition += new Vector3(0f, 0.2f, 0f);   // walk frames sit lower in the sheet
         var bhp = boss.AddComponent<EnemyHealth>();
         bhp.displayName = "Cursed Pharaoh"; bhp.maxHealth = 200; bhp.health = 200; bhp.destroyOnDeath = false; bhp.knockbackForce = 0f;
         AddContactHitbox(boss, 2.8f, 0.4f);
@@ -406,8 +405,9 @@ public static class ChronoShiftBuilder
         var root = new GameObject(name);
         root.layer = layer;
         root.tag = tag;
-        // feet sunk 0.1 into the sand so the character stands ON the ground (not floating above it)
-        var visual = Obj("Visual", root.transform, new Vector3(-b.center.x * scale, -b.yMin * scale - 0.1f, 0f));
+        // every frame's pivot is on the feet (SpriteSheetCleaner), so y = -0.1 puts the feet
+        // 0.1 into the sand in ALL frames: the character stands ON the ground, never floats
+        var visual = Obj("Visual", root.transform, new Vector3(-b.center.x * scale, -0.1f, 0f));
         visual.transform.localScale = new Vector3(scale, scale, 1f);
         var sr = visual.AddComponent<SpriteRenderer>();
         sr.sprite = idle;
@@ -447,8 +447,6 @@ public static class ChronoShiftBuilder
         var idle = SpriteNamed(Chars + sheet + "/" + sheet + ".png", sheet + "_Right_00");
         var ctrl = AssetDatabase.LoadAssetAtPath<RuntimeAnimatorController>(Chars + sheet + "/" + sheet + ".controller");
         var go = BuildCharacter(sheet, idle, ctrl, height, widthFactor, enemyLayer, "Enemy", OrderEnemy, 3f);
-        // the mummy walk frames are drawn lower in the sheet than its idle frame: lift the picture a bit
-        if (sheet == "Mummy") go.transform.Find("Visual").localPosition += new Vector3(0f, 0.3f, 0f);
         var health = go.AddComponent<EnemyHealth>();
         health.displayName = displayName; health.maxHealth = hp; health.health = hp;
         AddContactHitbox(go, height, widthFactor);
