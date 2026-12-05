@@ -18,7 +18,10 @@ public class Projectile : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         sr = GetComponentInChildren<SpriteRenderer>();
         rb.velocity = direction.normalized * speed;
-        if (sr != null) sr.flipX = direction.x > 0f;   // the art points to the left
+        // the art points to the LEFT: turn it to face the flight direction (also diagonal shots)
+        float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
+        transform.rotation = Quaternion.Euler(0f, 0f, angle + 180f);
+        if (sr != null) sr.flipX = false;
         Destroy(gameObject, lifeTime);
     }
 

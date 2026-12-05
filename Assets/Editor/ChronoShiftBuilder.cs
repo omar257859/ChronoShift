@@ -13,12 +13,17 @@ using UnityEngine.UI;
 // (ChronoShiftCharacters, Timeline Expansion - Pharaohs, Modular Backgrounds - Pharaohs).
 // All positions come from LevelLayout.cs. Run it once; afterwards the scenes are normal
 // Unity scenes that can be edited by hand (running the tool again rebuilds them from scratch).
-public static class ChronoShiftBuilder
+public static partial class ChronoShiftBuilder
 {
     const string Art = "Assets/ChronoShiftArt/";
     const string BoyPath = Art + "Timeline/Pharaohs/Outfit/";
-    const string EnvAtlas = Art + "Timeline/Pharaohs/Environment/Pharaohs_Environment.png";
-    const string BgPng = Art + "Backgrounds/Pharaohs/PNG/Pharaohs_";
+    // the current level's art (Egypt by default; Level 5 switches them to Cyberpunk while it builds)
+    static string EnvAtlas = Art + "Timeline/Pharaohs/Environment/Pharaohs_Environment.png";
+    static string BgPng = Art + "Backgrounds/Pharaohs/PNG/Pharaohs_";
+    static string OutfitSheet = Art + "Timeline/Pharaohs/Outfit/Pharaohs_Outfit.png";
+    static string OutfitPrefix = "Boy_Pharaohs";
+    static string OutfitLabel = "EGYPT";
+    static Color EarthColor = new Color(0.42f, 0.25f, 0.13f);   // colour under the ground tiles
     const string Chars = Art + "Characters/";
     const string Gen = Art + "Generated/";
     const string PrefabDir = "Assets/Prefabs/";
@@ -161,6 +166,8 @@ public static class ChronoShiftBuilder
 
         // cut stray pieces of neighbour frames out of the character sheets (keeps names, IDs and pivots)
         SpriteSheetCleaner.CleanAll();
+        // 4-step run cycle with alternating legs (the sheets have the same leg forward in both run poses)
+        RunCycleFixer.FixAll();
 
         noFriction = AssetDatabase.LoadAssetAtPath<PhysicsMaterial2D>("Assets/Materials/NoFriction.physicsMaterial2D");
         if (noFriction == null)
@@ -388,6 +395,13 @@ public static class ChronoShiftBuilder
         p.speed = speed; p.damage = damage; p.lifeTime = life;
     }
 
+    static GameObject SavePrefabTo(GameObject go, string path)
+    {
+        var prefab = PrefabUtility.SaveAsPrefabAsset(go, path);
+        UnityEngine.Object.DestroyImmediate(go);
+        return prefab;
+    }
+
     static GameObject SavePrefab(GameObject go, string name)
     {
         var prefab = PrefabUtility.SaveAsPrefabAsset(go, PrefabDir + name + ".prefab");
@@ -442,10 +456,11 @@ public static class ChronoShiftBuilder
         box.offset = body.offset;
     }
 
-    static GameObject BuildEnemy<T>(string sheet, string displayName, float height, float widthFactor, int hp, Action<T> setup, string prefabName = null) where T : EnemyController
+    static GameObject BuildEnemy<T>(string sheet, string displayName, float height, float widthFactor, int hp, Action<T> setup, string prefabName = null, string charsDir = null, string prefabDir = null) where T : EnemyController
     {
-        var idle = SpriteNamed(Chars + sheet + "/" + sheet + ".png", sheet + "_Right_00");
-        var ctrl = AssetDatabase.LoadAssetAtPath<RuntimeAnimatorController>(Chars + sheet + "/" + sheet + ".controller");
+        string cd = charsDir ?? Chars;
+        var idle = SpriteNamed(cd + sheet + "/" + sheet + ".png", sheet + "_Right_00");
+        var ctrl = AssetDatabase.LoadAssetAtPath<RuntimeAnimatorController>(cd + sheet + "/" + sheet + ".controller");
         var go = BuildCharacter(sheet, idle, ctrl, height, widthFactor, enemyLayer, "Enemy", OrderEnemy, 3f);
         var health = go.AddComponent<EnemyHealth>();
         health.displayName = displayName; health.maxHealth = hp; health.health = hp;
@@ -467,6 +482,7 @@ public static class ChronoShiftBuilder
         ai.sr = go.GetComponentInChildren<SpriteRenderer>();
         setup(ai);
         go.AddComponent<SpriteJuice>().visual = go.transform.Find("Visual");   // breathing, walk bounce, hit squash, death fade
+        if (prefabDir != null) return SavePrefabTo(go, prefabDir + (prefabName ?? sheet) + ".prefab");
         return SavePrefab(go, prefabName ?? sheet);
     }
 
@@ -699,7 +715,7 @@ public static class ChronoShiftBuilder
         // dark earth under the tiles so the bottom of the screen is never empty
         var fill = MakeSprite("Earth", go.transform, Gs("Pixel.png"), new Vector3(0f, -b.height * gs - 4.5f + 0.2f, 0f), 1f, 29);
         fill.transform.localScale = new Vector3(width - 0.1f, 9f, 1f);
-        fill.color = new Color(0.42f, 0.25f, 0.13f);
+        fill.color = EarthColor;
     }
 
     static GameObject AddWall(Transform parent, string name, float x, bool invisible)
@@ -728,7 +744,7 @@ public static class ChronoShiftBuilder
         return go;
     }
 
-    static void BuildPlatform(Transform parent, LevelLayout.PlatformInfo p, int index)
+    static GameObject BuildPlatform(Transform parent, LevelLayout.PlatformInfo p, int index)
     {
         const float ps = 1.5f;   // platforms 1.5x bigger so they are easy to land on
         var go = Obj((p.cracked ? "CrackedPlatform " : "Platform ") + index, parent, new Vector3(p.x, p.top, 0f));
@@ -750,6 +766,7 @@ public static class ChronoShiftBuilder
             cp.solidCollider = box;
             cp.sr = sr;
         }
+        return go;
     }
 
     static void BuildSaw(Transform parent)
@@ -1138,7 +1155,7 @@ public static class ChronoShiftBuilder
             "Easy there, traveler... You are not dreaming. Well - not exactly.",
             "I am the Time Keeper. That strange game you started in your room has pulled you inside it.",
             "BOY: Inside the game?! How do I get out of here?",
-            "To escape this game, you must pass through SIX levels: Ancient Egypt, the Wild West, the Roman Empire, the Samurai Era, the Viking Era and the Cyberpunk Future.",
+            "To escape this game, you must pass through SIX levels: Ancient Egypt, the Wild West, the Roman Empire, the Samurai Era, the Cyberpunk Future and the Viking Era.",
             "In every level a powerful guardian protects one fragment of the Chrono Device. Defeat the guardian and collect its fragment.",
             "Bring all SIX fragments back to the Chrono Device. When it is whole again, it will open a portal home - and you will get your life back.",
             "Your first fragment is here in Egypt, guarded by the Cursed Pharaoh at his temple. Head east... and beware: something in the sand is already awake.",
@@ -1200,10 +1217,10 @@ public static class ChronoShiftBuilder
         // PLAYER panel
         var player = Framed("Player Panel", main, TL, new Vector2(40f, -190f), new Vector2(470f, 620f), Gold, new Color(0.06f, 0.08f, 0.2f), 4f).transform;
         HeaderBar(player, "PLAYER", 470f);
-        var boyFront = SpriteNamed(BoyPath + "Pharaohs_Outfit.png", "Boy_Pharaohs_Down_00");
+        var boyFront = SpriteNamed(OutfitSheet, OutfitPrefix + "_Down_00");
         Img("Portrait", player, Color.white, TC, new Vector2(0f, -75f), new Vector2(300f, 330f), boyFront);
-        InfoRow(player, "Outfit", "OUTFIT: EGYPT", SpriteNamed(BoyPath + "Pharaohs_Outfit.png", "Boy_Pharaohs_Right_00"), -420f);
-        InfoRow(player, "Weapon", "WEAPON: SWORD", SpriteNamed(BoyPath + "Pharaohs_Outfit.png", "Boy_Pharaohs_Right_05"), -515f);
+        InfoRow(player, "Outfit", "OUTFIT: " + OutfitLabel, SpriteNamed(OutfitSheet, OutfitPrefix + "_Right_00"), -420f);
+        InfoRow(player, "Weapon", "WEAPON: SWORD", SpriteNamed(OutfitSheet, OutfitPrefix + "_Right_05"), -515f);
 
         // CHRONO DEVICE panel
         var device = Framed("Chrono Device Panel", main, TL, new Vector2(545f, -190f), new Vector2(975f, 340f), Gold, new Color(0.06f, 0.08f, 0.2f), 4f).transform;
@@ -1271,10 +1288,10 @@ public static class ChronoShiftBuilder
             "Enemies: Roman Legionary (sword) and Roman Spearman (longer reach).\nTraps: stone platforms, arena spikes, iron saw, crusher, spear launcher.\nBoss: the Arena Champion in the Colosseum - holds the 3rd fragment."),
         new EraInfo("SAMURAI ERA", "Level4_Samurai", new Color(0.95f, 0.75f, 0.8f), new Color(0.35f, 0.45f, 0.25f),
             "Enemies: Rogue Samurai (katana) and Ninja Scout (throws shurikens).\nTraps: narrow wooden blocks, bamboo spikes, shuriken saw, crusher, arrow launcher.\nBoss: the Shadow Samurai in the castle courtyard - holds the 4th fragment."),
-        new EraInfo("VIKING ERA", "Level5_Vikings", new Color(0.78f, 0.86f, 0.95f), new Color(0.88f, 0.92f, 0.96f),
-            "Enemies: Viking Warrior (axe) and Viking Wolf (bites).\nTraps: snowy platforms, wooden spikes, swinging axes, falling rocks.\nBoss: the Viking Warlord in his fortress - holds the 5th fragment."),
-        new EraInfo("CYBERPUNK FUTURE", "Level6_Cyberpunk", new Color(0.12f, 0.08f, 0.22f), new Color(0.25f, 0.25f, 0.32f),
-            "Enemies: Cyberpunk Soldier (electric baton) and Security Drone (energy shots).\nTraps: metal platforms, electric spikes, neon saw, hydraulic crusher, laser emitter.\nBoss: the Rogue Cyber Commander in the laboratory - holds the 6th and final fragment."),
+        new EraInfo("CYBERPUNK FUTURE", "Level5_Cyberpunk", new Color(0.12f, 0.08f, 0.22f), new Color(0.25f, 0.25f, 0.32f),
+            "Enemies: Cyberpunk Soldier (electric baton) and Security Drone (energy shots).\nTraps: metal platforms, electric spikes, neon saw, hydraulic crusher, laser emitter.\nBoss: the Rogue Cyber Commander in the laboratory - holds the 5th fragment."),
+        new EraInfo("VIKING ERA", "Level6_Vikings", new Color(0.78f, 0.86f, 0.95f), new Color(0.88f, 0.92f, 0.96f),
+            "Enemies: Viking Warrior (axe) and Viking Wolf (bites).\nTraps: snowy platforms, wooden spikes, swinging axes, falling rocks.\nBoss: the Viking Warlord in his fortress - holds the 6th and final fragment.\nAfter this level: the final cutscene (the boy restores the Chrono Device and wakes up)."),
     };
 
     // creates Level2..Level6 ONLY if the scene does not exist yet (never overwrites a teammate's work)

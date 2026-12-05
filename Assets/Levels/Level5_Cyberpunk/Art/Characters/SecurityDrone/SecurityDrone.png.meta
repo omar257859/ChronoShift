@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: b8f44fd569aa4c76876c11df64632290
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: SecurityDrone_Down_00
+  - first:
+      213: 21300002
+    second: SecurityDrone_Down_01
+  - first:
+      213: 21300004
+    second: SecurityDrone_Down_02
+  - first:
+      213: 21300006
+    second: SecurityDrone_Down_03
+  - first:
+      213: 21300008
+    second: SecurityDrone_Down_04
+  - first:
+      213: 21300010
+    second: SecurityDrone_Down_05
+  - first:
+      213: 21300012
+    second: SecurityDrone_Down_06
+  - first:
+      213: 21300014
+    second: SecurityDrone_Down_07
+  - first:
+      213: 21300016
+    second: SecurityDrone_Left_00
+  - first:
+      213: 21300018
+    second: SecurityDrone_Left_01
+  - first:
+      213: 21300020
+    second: SecurityDrone_Left_02
+  - first:
+      213: 21300022
+    second: SecurityDrone_Left_03
+  - first:
+      213: 21300024
+    second: SecurityDrone_Left_04
+  - first:
+      213: 21300026
+    second: SecurityDrone_Left_05
+  - first:
+      213: 21300028
+    second: SecurityDrone_Left_06
+  - first:
+      213: 21300030
+    second: SecurityDrone_Left_07
+  - first:
+      213: 21300032
+    second: SecurityDrone_Right_00
+  - first:
+      213: 21300034
+    second: SecurityDrone_Right_01
+  - first:
+      213: 21300036
+    second: SecurityDrone_Right_02
+  - first:
+      213: 21300038
+    second: SecurityDrone_Right_03
+  - first:
+      213: 21300040
+    second: SecurityDrone_Right_04
+  - first:
+      213: 21300042
+    second: SecurityDrone_Right_05
+  - first:
+      213: 21300044
+    second: SecurityDrone_Right_06
+  - first:
+      213: 21300046
+    second: SecurityDrone_Right_07
+  - first:
+      213: 21300048
+    second: SecurityDrone_Up_00
+  - first:
+      213: 21300050
+    second: SecurityDrone_Up_01
+  - first:
+      213: 21300052
+    second: SecurityDrone_Up_02
+  - first:
+      213: 21300054
+    second: SecurityDrone_Up_03
+  - first:
+      213: 21300056
+    second: SecurityDrone_Up_04
+  - first:
+      213: 21300058
+    second: SecurityDrone_Up_05
+  - first:
+      213: 21300060
+    second: SecurityDrone_Up_06
+  - first:
+      213: 21300062
+    second: SecurityDrone_Up_07
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 100
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.2}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SecurityDrone_Down_00
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 940
+        width: 148
+        height: 151
+      alignment: 9
+      pivot: {x: 0.4695946, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c3f2917ca81475f952f8294f46943d1
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Down_01
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 940
+        width: 142
+        height: 146
+      alignment: 9
+      pivot: {x: 0.45422536, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca955562e2ec4e1aa4f74c4a683229d5
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Down_02
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 940
+        width: 138
+        height: 146
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4feec61257d7490787c49eba647feda5
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Down_03
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 940
+        width: 135
+        height: 144
+      alignment: 9
+      pivot: {x: 0.46296296, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1721183f119d416aae04cc514ef1069d
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Down_04
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 940
+        width: 136
+        height: 147
+      alignment: 9
+      pivot: {x: 0.4742647, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d5ce3ef3c7c45579a654fba92e21d9c
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Down_05
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 940
+        width: 137
+        height: 151
+      alignment: 9
+      pivot: {x: 0.4890511, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0471b59fa5446a083937cd1b50f24bf
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Down_06
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 940
+        width: 146
+        height: 142
+      alignment: 9
+      pivot: {x: 0.46232876, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 927f20326a9c4a239993379f73cc10a7
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Down_07
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 940
+        width: 149
+        height: 132
+      alignment: 9
+      pivot: {x: 0.52684563, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6478573724d242a39109f56f037f7409
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Left_00
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 691
+        width: 140
+        height: 137
+      alignment: 9
+      pivot: {x: 0.45357144, y: 0.01459854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14d23f399c8e442eb495ec0af43cec3f
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Left_01
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 687
+        width: 133
+        height: 141
+      alignment: 9
+      pivot: {x: 0.43984962, y: 0.014184397}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8773224f83e1401ea5bb40a57186af7f
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Left_02
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 691
+        width: 127
+        height: 137
+      alignment: 9
+      pivot: {x: 0.4566929, y: 0.01459854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efea00f65bf749b18e17b319061f67c0
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Left_03
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 691
+        width: 132
+        height: 137
+      alignment: 9
+      pivot: {x: 0.49621212, y: 0.01459854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62b6076ea8124311888ad030e596d507
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Left_04
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 694
+        width: 137
+        height: 134
+      alignment: 9
+      pivot: {x: 0.4270073, y: 0.014925373}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f199c1537924bc7bada1538817f7be0
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Left_05
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 691
+        width: 156
+        height: 138
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014492754}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24056438499546ee9cd0ad0b0603b14f
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Left_06
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 694
+        width: 135
+        height: 140
+      alignment: 9
+      pivot: {x: 0.4185185, y: 0.014285714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce57b410d10641c193917a5045af2e90
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Left_07
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 686
+        width: 145
+        height: 145
+      alignment: 9
+      pivot: {x: 0.54137933, y: 0.013793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30fdc2b7b2f0484f848da85748725cd8
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Right_00
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 425
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.014705882}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1b36f7add60411a8e56f77a44b59a74
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Right_01
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 425
+        width: 136
+        height: 137
+      alignment: 9
+      pivot: {x: 0.4227941, y: 0.01459854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2454d74cd4048b5b63b79db0e9dbbc4
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Right_02
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 424
+        width: 131
+        height: 138
+      alignment: 9
+      pivot: {x: 0.4351145, y: 0.014492754}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a65ae1a246b54b78bbec7be960dd8cd1
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Right_03
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 426
+        width: 129
+        height: 137
+      alignment: 9
+      pivot: {x: 0.46899223, y: 0.01459854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef1ca1875b3048b4b8f23c18b8910e48
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Right_04
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 425
+        width: 139
+        height: 137
+      alignment: 9
+      pivot: {x: 0.45683452, y: 0.01459854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08715f5a561c45728b8fb052bc9c51cc
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Right_05
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 423
+        width: 143
+        height: 139
+      alignment: 9
+      pivot: {x: 0.45454547, y: 0.01438849}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a00c5bd2c123455fbffaa43e2d19a432
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Right_06
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 423
+        width: 152
+        height: 140
+      alignment: 9
+      pivot: {x: 0.51644737, y: 0.014285714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffbd4a1440ea435bb33453be056a328d
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Right_07
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 414
+        width: 146
+        height: 146
+      alignment: 9
+      pivot: {x: 0.510274, y: 0.01369863}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 974c4b6d423a4c578e69066290989b89
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Up_00
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 173
+        width: 148
+        height: 134
+      alignment: 9
+      pivot: {x: 0.4695946, y: 0.014925373}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bed73adab7994aa4b8d5d9d0977dbe54
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Up_01
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 173
+        width: 144
+        height: 132
+      alignment: 9
+      pivot: {x: 0.4826389, y: 0.015151516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b6e146be102483f908bcf09ec2e347f
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Up_02
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 174
+        width: 145
+        height: 132
+      alignment: 9
+      pivot: {x: 0.47586206, y: 0.015151516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 023a03577ac24c3b943fc88b394586b9
+      internalID: 21300052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Up_03
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 177
+        width: 137
+        height: 126
+      alignment: 9
+      pivot: {x: 0.48540145, y: 0.015873017}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9a192949363430c847c7d207055095d
+      internalID: 21300054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Up_04
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 163
+        width: 140
+        height: 142
+      alignment: 9
+      pivot: {x: 0.50357145, y: 0.014084507}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 932b867230b143d99a351efdb6b1da87
+      internalID: 21300056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Up_05
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 178
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.49305555, y: 0.014705882}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 392931209e654906b2dfd5d27357747b
+      internalID: 21300058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Up_06
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 164
+        width: 147
+        height: 144
+      alignment: 9
+      pivot: {x: 0.50680274, y: 0.013888889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57b5eba63de842a1af8d506c10fa9b1a
+      internalID: 21300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityDrone_Up_07
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 145
+        width: 146
+        height: 130
+      alignment: 9
+      pivot: {x: 0.510274, y: 0.015384615}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93b4bd9c7f924dd2bb17b6670dc0655f
+      internalID: 21300062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: a2881c9f01d8494a9ada95cb5f7e7d8a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      SecurityDrone_Up_03: 21300054
+      SecurityDrone_Left_02: 21300020
+      SecurityDrone_Down_07: 21300014
+      SecurityDrone_Left_00: 21300016
+      SecurityDrone_Up_05: 21300058
+      SecurityDrone_Down_03: 21300006
+      SecurityDrone_Right_06: 21300044
+      SecurityDrone_Down_01: 21300002
+      SecurityDrone_Right_04: 21300040
+      SecurityDrone_Left_07: 21300030
+      SecurityDrone_Left_01: 21300018
+      SecurityDrone_Right_03: 21300038
+      SecurityDrone_Up_02: 21300052
+      SecurityDrone_Down_02: 21300004
+      SecurityDrone_Left_03: 21300022
+      SecurityDrone_Up_06: 21300060
+      SecurityDrone_Up_01: 21300050
+      SecurityDrone_Right_07: 21300046
+      SecurityDrone_Left_05: 21300026
+      SecurityDrone_Up_04: 21300056
+      SecurityDrone_Down_06: 21300012
+      SecurityDrone_Up_07: 21300062
+      SecurityDrone_Right_02: 21300036
+      SecurityDrone_Left_04: 21300024
+      SecurityDrone_Down_05: 21300010
+      SecurityDrone_Down_00: 21300000
+      SecurityDrone_Up_00: 21300048
+      SecurityDrone_Right_01: 21300034
+      SecurityDrone_Right_00: 21300032
+      SecurityDrone_Right_05: 21300042
+      SecurityDrone_Left_06: 21300028
+      SecurityDrone_Down_04: 21300008
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: AI-generated ChronoShift character art
+  assetBundleName: 
+  assetBundleVariant: 

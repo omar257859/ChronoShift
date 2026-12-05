@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: affd7709af43417bb96ae4119b879a16
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: Boy_Cyberpunk_Right_00
+  - first:
+      213: 21300002
+    second: Boy_Cyberpunk_Right_01
+  - first:
+      213: 21300004
+    second: Boy_Cyberpunk_Right_02
+  - first:
+      213: 21300006
+    second: Boy_Cyberpunk_Right_03
+  - first:
+      213: 21300008
+    second: Boy_Cyberpunk_Right_04
+  - first:
+      213: 21300010
+    second: Boy_Cyberpunk_Right_05
+  - first:
+      213: 21300012
+    second: Boy_Cyberpunk_Right_06
+  - first:
+      213: 21300014
+    second: Boy_Cyberpunk_Right_07
+  - first:
+      213: 21300016
+    second: Boy_Cyberpunk_Left_00
+  - first:
+      213: 21300018
+    second: Boy_Cyberpunk_Left_01
+  - first:
+      213: 21300020
+    second: Boy_Cyberpunk_Left_02
+  - first:
+      213: 21300022
+    second: Boy_Cyberpunk_Left_03
+  - first:
+      213: 21300024
+    second: Boy_Cyberpunk_Left_04
+  - first:
+      213: 21300026
+    second: Boy_Cyberpunk_Left_05
+  - first:
+      213: 21300028
+    second: Boy_Cyberpunk_Left_06
+  - first:
+      213: 21300030
+    second: Boy_Cyberpunk_Left_07
+  - first:
+      213: 21300032
+    second: Boy_Cyberpunk_Down_00
+  - first:
+      213: 21300034
+    second: Boy_Cyberpunk_Down_01
+  - first:
+      213: 21300036
+    second: Boy_Cyberpunk_Down_02
+  - first:
+      213: 21300038
+    second: Boy_Cyberpunk_Down_03
+  - first:
+      213: 21300040
+    second: Boy_Cyberpunk_Down_04
+  - first:
+      213: 21300042
+    second: Boy_Cyberpunk_Down_05
+  - first:
+      213: 21300044
+    second: Boy_Cyberpunk_Down_06
+  - first:
+      213: 21300046
+    second: Boy_Cyberpunk_Down_07
+  - first:
+      213: 21300048
+    second: Boy_Cyberpunk_Up_00
+  - first:
+      213: 21300050
+    second: Boy_Cyberpunk_Up_01
+  - first:
+      213: 21300052
+    second: Boy_Cyberpunk_Up_02
+  - first:
+      213: 21300054
+    second: Boy_Cyberpunk_Up_03
+  - first:
+      213: 21300056
+    second: Boy_Cyberpunk_Up_04
+  - first:
+      213: 21300058
+    second: Boy_Cyberpunk_Up_05
+  - first:
+      213: 21300060
+    second: Boy_Cyberpunk_Up_06
+  - first:
+      213: 21300062
+    second: Boy_Cyberpunk_Up_07
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 100
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.2}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Right_00
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 912
+        width: 122
+        height: 200
+      alignment: 9
+      pivot: {x: 0.4918033, y: 0.01}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0df8febdcf2046e098e92ab28b92cd9a
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Right_01
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 912
+        width: 136
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5128676, y: 0.01}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f452cda2b81471d8e08f5f2eae177b9
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Right_02
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 912
+        width: 130
+        height: 200
+      alignment: 9
+      pivot: {x: 0.48076922, y: 0.01}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdcec8bb826e4e2c879b6d64e1821ef7
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Right_03
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 950
+        width: 113
+        height: 192
+      alignment: 9
+      pivot: {x: 0.3738938, y: 0.010416667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea5d077c83c7485a929400c2098eb207
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Right_04
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 912
+        width: 134
+        height: 201
+      alignment: 9
+      pivot: {x: 0.51492536, y: 0.0099502485}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25fac5f710de445f927b869fe51c19b4
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Right_05
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 905
+        width: 176
+        height: 190
+      alignment: 9
+      pivot: {x: 0.453125, y: 0.010526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b48d37c3241f472597c85326e8187af5
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Right_06
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 904
+        width: 131
+        height: 190
+      alignment: 9
+      pivot: {x: 0.46183205, y: 0.010526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8e576360045466bbe819da1ee47f3d1
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Right_07
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 903
+        width: 162
+        height: 112
+      alignment: 9
+      pivot: {x: 0.50771606, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bc4a2eac63c46e383ad3e8af3fd3a45
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Left_00
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 611
+        width: 122
+        height: 203
+      alignment: 9
+      pivot: {x: 0.6229508, y: 0.009852217}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4f7ebc3ed984c91b83eee8e8ee54376
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Left_01
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 611
+        width: 132
+        height: 203
+      alignment: 9
+      pivot: {x: 0.47537878, y: 0.009852217}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c16ab60b9f134c99aee84a11d565e797
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Left_02
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 612
+        width: 134
+        height: 202
+      alignment: 9
+      pivot: {x: 0.49626866, y: 0.00990099}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf16de632ca44921b849859eaa586262
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Left_03
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 660
+        width: 112
+        height: 195
+      alignment: 9
+      pivot: {x: 0.63616073, y: 0.010256411}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1c1fcd6b1f24fd7b22cdc4aa8382ee8
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Left_04
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 620
+        width: 124
+        height: 204
+      alignment: 9
+      pivot: {x: 0.57258064, y: 0.009803922}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 498bf68b9b8649838f9dee1e25ad390b
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Left_05
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 610
+        width: 181
+        height: 193
+      alignment: 9
+      pivot: {x: 0.5732044, y: 0.010362694}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62339e0fd9a84661832911be7b2ea54b
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Left_06
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 611
+        width: 126
+        height: 188
+      alignment: 9
+      pivot: {x: 0.51984125, y: 0.010638298}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcc4059786ef4733985a84562163100b
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Left_07
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 605
+        width: 159
+        height: 113
+      alignment: 9
+      pivot: {x: 0.5424528, y: 0.017699115}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a4e68a2015f45cebec7abbca3837fb5
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Down_00
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 332
+        width: 123
+        height: 198
+      alignment: 9
+      pivot: {x: 0.52642274, y: 0.01010101}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7813dea08d44667aad17f3adf445303
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Down_01
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 332
+        width: 108
+        height: 201
+      alignment: 9
+      pivot: {x: 0.49537036, y: 0.0099502485}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1577a1dbca94af79c7c1234643f001c
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Down_02
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 333
+        width: 113
+        height: 200
+      alignment: 9
+      pivot: {x: 0.47123894, y: 0.01}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bffebb5a7f644390a5b43aee8a542295
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Down_03
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 366
+        width: 116
+        height: 206
+      alignment: 9
+      pivot: {x: 0.43965518, y: 0.009708738}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfccd403419e4d0cb56657274353b5ca
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Down_04
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 329
+        width: 108
+        height: 199
+      alignment: 9
+      pivot: {x: 0.5717593, y: 0.010050251}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48b358b444ad4c3982c4528e89770f47
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Down_05
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 328
+        width: 171
+        height: 192
+      alignment: 9
+      pivot: {x: 0.51754385, y: 0.010416667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61e4d32a2c2b4410bd92fb16eab7c00b
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Down_06
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 325
+        width: 152
+        height: 191
+      alignment: 9
+      pivot: {x: 0.48848686, y: 0.010471204}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87d261f6c73943119e22a435db8d489e
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Down_07
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 324
+        width: 155
+        height: 111
+      alignment: 9
+      pivot: {x: 0.5096774, y: 0.018018018}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e761883f33274bc7bed821cdb23c3c33
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Up_00
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 47
+        width: 127
+        height: 201
+      alignment: 9
+      pivot: {x: 0.42519686, y: 0.0099502485}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98255f59ca9642768cf573efb9d320c3
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Up_01
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 44
+        width: 111
+        height: 204
+      alignment: 9
+      pivot: {x: 0.5292793, y: 0.009803922}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e68a330481ed49e798e10fb061d8f554
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Up_02
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 54
+        width: 110
+        height: 195
+      alignment: 9
+      pivot: {x: 0.49545455, y: 0.010256411}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf99f3bf10c04f3d90b4b649391bc838
+      internalID: 21300052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Up_03
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 78
+        width: 117
+        height: 213
+      alignment: 9
+      pivot: {x: 0.4551282, y: 0.0093896715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78cd8d880b0f4bbcba93c1a4dd601d59
+      internalID: 21300054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Up_04
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 48
+        width: 112
+        height: 198
+      alignment: 9
+      pivot: {x: 0.5535714, y: 0.01010101}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e2f69be49a54c72bdb113cac47da46a
+      internalID: 21300056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Up_05
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 44
+        width: 178
+        height: 195
+      alignment: 9
+      pivot: {x: 0.4199438, y: 0.010256411}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec6003611fed4ebab0d2af64371a73eb
+      internalID: 21300058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Up_06
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 44
+        width: 115
+        height: 187
+      alignment: 9
+      pivot: {x: 0.46521738, y: 0.010695187}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70f153d0663e41abbb71da4621798f85
+      internalID: 21300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Cyberpunk_Up_07
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 33
+        width: 156
+        height: 123
+      alignment: 9
+      pivot: {x: 0.49519232, y: 0.016260162}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7056aa4784245d9b341d16f3217c0c8
+      internalID: 21300062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 653e8a9285424f4ab0295e35719e49ee
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Boy_Cyberpunk_Up_02: 21300052
+      Boy_Cyberpunk_Right_02: 21300004
+      Boy_Cyberpunk_Left_02: 21300020
+      Boy_Cyberpunk_Left_07: 21300030
+      Boy_Cyberpunk_Down_01: 21300034
+      Boy_Cyberpunk_Down_04: 21300040
+      Boy_Cyberpunk_Right_05: 21300010
+      Boy_Cyberpunk_Up_01: 21300050
+      Boy_Cyberpunk_Left_00: 21300016
+      Boy_Cyberpunk_Up_05: 21300058
+      Boy_Cyberpunk_Down_05: 21300042
+      Boy_Cyberpunk_Down_07: 21300046
+      Boy_Cyberpunk_Right_07: 21300014
+      Boy_Cyberpunk_Left_03: 21300022
+      Boy_Cyberpunk_Down_02: 21300036
+      Boy_Cyberpunk_Left_04: 21300024
+      Boy_Cyberpunk_Up_04: 21300056
+      Boy_Cyberpunk_Down_03: 21300038
+      Boy_Cyberpunk_Down_00: 21300032
+      Boy_Cyberpunk_Up_03: 21300054
+      Boy_Cyberpunk_Up_06: 21300060
+      Boy_Cyberpunk_Right_04: 21300008
+      Boy_Cyberpunk_Down_06: 21300044
+      Boy_Cyberpunk_Up_00: 21300048
+      Boy_Cyberpunk_Left_01: 21300018
+      Boy_Cyberpunk_Right_01: 21300002
+      Boy_Cyberpunk_Right_03: 21300006
+      Boy_Cyberpunk_Left_06: 21300028
+      Boy_Cyberpunk_Right_06: 21300012
+      Boy_Cyberpunk_Left_05: 21300026
+      Boy_Cyberpunk_Up_07: 21300062
+      Boy_Cyberpunk_Right_00: 21300000
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: AI-generated ChronoShift timeline expansion art
+  assetBundleName: null
+  assetBundleVariant: null

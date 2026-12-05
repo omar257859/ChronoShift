@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: 479351198dc644268937fd7e74d6aa9e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: CyberpunkSoldier_Down_00
+  - first:
+      213: 21300002
+    second: CyberpunkSoldier_Down_01
+  - first:
+      213: 21300004
+    second: CyberpunkSoldier_Down_02
+  - first:
+      213: 21300006
+    second: CyberpunkSoldier_Down_03
+  - first:
+      213: 21300008
+    second: CyberpunkSoldier_Down_04
+  - first:
+      213: 21300010
+    second: CyberpunkSoldier_Down_05
+  - first:
+      213: 21300012
+    second: CyberpunkSoldier_Down_06
+  - first:
+      213: 21300014
+    second: CyberpunkSoldier_Down_07
+  - first:
+      213: 21300016
+    second: CyberpunkSoldier_Left_00
+  - first:
+      213: 21300018
+    second: CyberpunkSoldier_Left_01
+  - first:
+      213: 21300020
+    second: CyberpunkSoldier_Left_02
+  - first:
+      213: 21300022
+    second: CyberpunkSoldier_Left_03
+  - first:
+      213: 21300024
+    second: CyberpunkSoldier_Left_04
+  - first:
+      213: 21300026
+    second: CyberpunkSoldier_Left_05
+  - first:
+      213: 21300028
+    second: CyberpunkSoldier_Left_06
+  - first:
+      213: 21300030
+    second: CyberpunkSoldier_Left_07
+  - first:
+      213: 21300032
+    second: CyberpunkSoldier_Right_00
+  - first:
+      213: 21300034
+    second: CyberpunkSoldier_Right_01
+  - first:
+      213: 21300036
+    second: CyberpunkSoldier_Right_02
+  - first:
+      213: 21300038
+    second: CyberpunkSoldier_Right_03
+  - first:
+      213: 21300040
+    second: CyberpunkSoldier_Right_04
+  - first:
+      213: 21300042
+    second: CyberpunkSoldier_Right_05
+  - first:
+      213: 21300044
+    second: CyberpunkSoldier_Right_06
+  - first:
+      213: 21300046
+    second: CyberpunkSoldier_Right_07
+  - first:
+      213: 21300048
+    second: CyberpunkSoldier_Up_00
+  - first:
+      213: 21300050
+    second: CyberpunkSoldier_Up_01
+  - first:
+      213: 21300052
+    second: CyberpunkSoldier_Up_02
+  - first:
+      213: 21300054
+    second: CyberpunkSoldier_Up_03
+  - first:
+      213: 21300056
+    second: CyberpunkSoldier_Up_04
+  - first:
+      213: 21300058
+    second: CyberpunkSoldier_Up_05
+  - first:
+      213: 21300060
+    second: CyberpunkSoldier_Up_06
+  - first:
+      213: 21300062
+    second: CyberpunkSoldier_Up_07
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 100
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.2}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Down_00
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 940
+        width: 113
+        height: 172
+      alignment: 9
+      pivot: {x: 0.53539824, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 495aa6454ed348e4ba170481049ed112
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Down_01
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 940
+        width: 117
+        height: 173
+      alignment: 9
+      pivot: {x: 0.65384614, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e298f1bff150448e947f43054a8bb792
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Down_02
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 940
+        width: 102
+        height: 168
+      alignment: 9
+      pivot: {x: 0.7647059, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 911ac44f3634453bbd0f93c97c45954b
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Down_03
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 940
+        width: 87
+        height: 171
+      alignment: 9
+      pivot: {x: 0.90229887, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7f074fe23464e91aef95f97ff40eb42
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Down_04
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 940
+        width: 78
+        height: 160
+      alignment: 9
+      pivot: {x: 1.0064102, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e16f4f70fbdd434c80b185379b8116ba
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Down_05
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 940
+        width: 156
+        height: 167
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38f4dcbe8dbe439e84e6248c816cfb4e
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Down_06
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 940
+        width: 108
+        height: 150
+      alignment: 9
+      pivot: {x: 0.7268519, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daf7bfabd9ea46d895d6c6d07442a51e
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Down_07
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 940
+        width: 149
+        height: 83
+      alignment: 9
+      pivot: {x: 0.52684563, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab6d83887f174963aba42283ea046e94
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Left_00
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 637
+        width: 93
+        height: 206
+      alignment: 9
+      pivot: {x: 0.5860215, y: 0.009708738}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 051a62ac92bf46b488af85bc293baf4f
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Left_01
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 637
+        width: 112
+        height: 206
+      alignment: 9
+      pivot: {x: 0.70089287, y: 0.009708738}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: affad940465a4ee0b373660cb55a4629
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Left_02
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 641
+        width: 104
+        height: 202
+      alignment: 9
+      pivot: {x: 0.75, y: 0.00990099}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db6e5ba9dd2245d3bf0ff09de48b3c7c
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Left_03
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 637
+        width: 80
+        height: 206
+      alignment: 9
+      pivot: {x: 0.98125, y: 0.009708738}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38de96e16f004c31811ee5b15785f2b2
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Left_04
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 663
+        width: 62
+        height: 170
+      alignment: 9
+      pivot: {x: 1.266129, y: 0.011764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00e0b50e41804ac987114415b4758e00
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Left_05
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 657
+        width: 156
+        height: 181
+      alignment: 9
+      pivot: {x: 0.5, y: 0.011049724}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7abcb83b8e74ce9ab284d0b16a91dad
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Left_06
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 634
+        width: 120
+        height: 187
+      alignment: 9
+      pivot: {x: 0.65416664, y: 0.010695187}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ef56258b2694546b7b01e942d5c3ccc
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Left_07
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 627
+        width: 154
+        height: 104
+      alignment: 9
+      pivot: {x: 0.50974023, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f880fd81e0d846ea828690040beea742
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Right_00
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 363
+        width: 97
+        height: 206
+      alignment: 9
+      pivot: {x: 0.5515464, y: 0.009708738}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 681e5b8426c845f3965fa3381e1193af
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Right_01
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 363
+        width: 115
+        height: 207
+      alignment: 9
+      pivot: {x: 0.6391304, y: 0.009661836}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 375e92b361e14f4d92dee4e682f8c88b
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Right_02
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 363
+        width: 105
+        height: 205
+      alignment: 9
+      pivot: {x: 0.74285716, y: 0.009756098}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cc2071818bb4bc7a4362abfea3cd754
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Right_03
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 363
+        width: 97
+        height: 207
+      alignment: 9
+      pivot: {x: 0.80927837, y: 0.009661836}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bde036cf73d6447f9724944569cacf85
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Right_04
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 341
+        width: 157
+        height: 269
+      alignment: 9
+      pivot: {x: 0.5, y: 0.007434944}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d16d1a1f6774f1cb889a341c329d509
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Right_05
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 383
+        width: 156
+        height: 173
+      alignment: 9
+      pivot: {x: 0.5, y: 0.011560693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed142b06c40d49dbbc2976f209b00fbd
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Right_06
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 338
+        width: 134
+        height: 204
+      alignment: 9
+      pivot: {x: 0.41417912, y: 0.009803922}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15639dadc36a4899a6fd2b0c2e105435
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Right_07
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 330
+        width: 149
+        height: 102
+      alignment: 9
+      pivot: {x: 0.52684563, y: 0.019607844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bee4f8c3e5d34baf8b9c18a028ddc45c
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Up_00
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 97
+        width: 112
+        height: 191
+      alignment: 9
+      pivot: {x: 0.55803573, y: 0.010471204}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9eac01e92347402db940aea83c5ce66a
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Up_01
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 78
+        width: 113
+        height: 207
+      alignment: 9
+      pivot: {x: 0.6946903, y: 0.009661836}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 411eab22d01d404bbe6c2fbff240e1a3
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Up_02
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 89
+        width: 97
+        height: 198
+      alignment: 9
+      pivot: {x: 0.8041237, y: 0.01010101}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc1150e8f8fd483badf721e00a5d69d5
+      internalID: 21300052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Up_03
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 83
+        width: 80
+        height: 206
+      alignment: 9
+      pivot: {x: 0.98125, y: 0.009708738}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e67fd32e7bcc4995a04ddd4b06be3bf1
+      internalID: 21300054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Up_04
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 68
+        width: 83
+        height: 246
+      alignment: 9
+      pivot: {x: 0.94578314, y: 0.008130081}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae4c2fdfcaa441d4a29feef086bf8ed6
+      internalID: 21300056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Up_05
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 76
+        width: 149
+        height: 211
+      alignment: 9
+      pivot: {x: 0.52348995, y: 0.009478673}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b888aa6728744c6ae0e6f7363720a77
+      internalID: 21300058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Up_06
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 77
+        width: 157
+        height: 180
+      alignment: 9
+      pivot: {x: 0.5, y: 0.011111111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 930f9291703c420a9da1b3899ec46eac
+      internalID: 21300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberpunkSoldier_Up_07
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 51
+        width: 150
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5233333, y: 0.013888889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 259f1d06671042daa7685ebd57fa90e5
+      internalID: 21300062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: f1b9b8c13e3e47d49f66007c9b046a9f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      CyberpunkSoldier_Left_01: 21300018
+      CyberpunkSoldier_Down_00: 21300000
+      CyberpunkSoldier_Up_03: 21300054
+      CyberpunkSoldier_Right_07: 21300046
+      CyberpunkSoldier_Right_06: 21300044
+      CyberpunkSoldier_Down_02: 21300004
+      CyberpunkSoldier_Down_06: 21300012
+      CyberpunkSoldier_Left_05: 21300026
+      CyberpunkSoldier_Up_05: 21300058
+      CyberpunkSoldier_Right_03: 21300038
+      CyberpunkSoldier_Up_07: 21300062
+      CyberpunkSoldier_Right_02: 21300036
+      CyberpunkSoldier_Down_03: 21300006
+      CyberpunkSoldier_Down_07: 21300014
+      CyberpunkSoldier_Down_05: 21300010
+      CyberpunkSoldier_Up_00: 21300048
+      CyberpunkSoldier_Up_01: 21300050
+      CyberpunkSoldier_Left_07: 21300030
+      CyberpunkSoldier_Up_06: 21300060
+      CyberpunkSoldier_Up_04: 21300056
+      CyberpunkSoldier_Left_02: 21300020
+      CyberpunkSoldier_Down_04: 21300008
+      CyberpunkSoldier_Left_03: 21300022
+      CyberpunkSoldier_Right_05: 21300042
+      CyberpunkSoldier_Left_04: 21300024
+      CyberpunkSoldier_Right_04: 21300040
+      CyberpunkSoldier_Left_06: 21300028
+      CyberpunkSoldier_Left_00: 21300016
+      CyberpunkSoldier_Right_01: 21300034
+      CyberpunkSoldier_Right_00: 21300032
+      CyberpunkSoldier_Down_01: 21300002
+      CyberpunkSoldier_Up_02: 21300052
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: AI-generated ChronoShift character art
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: 3e9a71f66c7c46649c1b8875f0dd73c1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: RogueCyberCommander_Down_00
+  - first:
+      213: 21300002
+    second: RogueCyberCommander_Down_01
+  - first:
+      213: 21300004
+    second: RogueCyberCommander_Down_02
+  - first:
+      213: 21300006
+    second: RogueCyberCommander_Down_03
+  - first:
+      213: 21300008
+    second: RogueCyberCommander_Down_04
+  - first:
+      213: 21300010
+    second: RogueCyberCommander_Down_05
+  - first:
+      213: 21300012
+    second: RogueCyberCommander_Down_06
+  - first:
+      213: 21300014
+    second: RogueCyberCommander_Down_07
+  - first:
+      213: 21300016
+    second: RogueCyberCommander_Left_00
+  - first:
+      213: 21300018
+    second: RogueCyberCommander_Left_01
+  - first:
+      213: 21300020
+    second: RogueCyberCommander_Left_02
+  - first:
+      213: 21300022
+    second: RogueCyberCommander_Left_03
+  - first:
+      213: 21300024
+    second: RogueCyberCommander_Left_04
+  - first:
+      213: 21300026
+    second: RogueCyberCommander_Left_05
+  - first:
+      213: 21300028
+    second: RogueCyberCommander_Left_06
+  - first:
+      213: 21300030
+    second: RogueCyberCommander_Left_07
+  - first:
+      213: 21300032
+    second: RogueCyberCommander_Right_00
+  - first:
+      213: 21300034
+    second: RogueCyberCommander_Right_01
+  - first:
+      213: 21300036
+    second: RogueCyberCommander_Right_02
+  - first:
+      213: 21300038
+    second: RogueCyberCommander_Right_03
+  - first:
+      213: 21300040
+    second: RogueCyberCommander_Right_04
+  - first:
+      213: 21300042
+    second: RogueCyberCommander_Right_05
+  - first:
+      213: 21300044
+    second: RogueCyberCommander_Right_06
+  - first:
+      213: 21300046
+    second: RogueCyberCommander_Right_07
+  - first:
+      213: 21300048
+    second: RogueCyberCommander_Up_00
+  - first:
+      213: 21300050
+    second: RogueCyberCommander_Up_01
+  - first:
+      213: 21300052
+    second: RogueCyberCommander_Up_02
+  - first:
+      213: 21300054
+    second: RogueCyberCommander_Up_03
+  - first:
+      213: 21300056
+    second: RogueCyberCommander_Up_04
+  - first:
+      213: 21300058
+    second: RogueCyberCommander_Up_05
+  - first:
+      213: 21300060
+    second: RogueCyberCommander_Up_06
+  - first:
+      213: 21300062
+    second: RogueCyberCommander_Up_07
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 100
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.2}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RogueCyberCommander_Down_00
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 940
+        width: 135
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5074074, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8590b6a3d53f4105b5a061c018d83029
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Down_01
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 940
+        width: 124
+        height: 147
+      alignment: 9
+      pivot: {x: 0.49596775, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02a4d9cfca4e4c8684762dc3177e1cc5
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Down_02
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 940
+        width: 147
+        height: 148
+      alignment: 9
+      pivot: {x: 0.46938777, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9c5527348e6488dae1028aa842d300c
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Down_03
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 940
+        width: 121
+        height: 151
+      alignment: 9
+      pivot: {x: 0.4752066, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ec602c64e824da58688bd59459298f4
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Down_04
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 940
+        width: 157
+        height: 206
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8b48dbb46dd435ebd7e336be61127fc
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Down_05
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 940
+        width: 136
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5735294, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2ee774f5aa643e88f74ca349cb08fa0
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Down_06
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 940
+        width: 141
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5567376, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c24350518401443d9cd493e738f6f605
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Down_07
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 940
+        width: 140
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5607143, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c579fc277c34cfe9c71ec6ac43738f3
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Left_00
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 627
+        width: 126
+        height: 192
+      alignment: 9
+      pivot: {x: 0.4722222, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce1fe0926b2b473d9b22b18563732c82
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Left_01
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 627
+        width: 140
+        height: 190
+      alignment: 9
+      pivot: {x: 0.4892857, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04770c889cdd4a7ba7ce3a853b2323cd
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Left_02
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 627
+        width: 138
+        height: 192
+      alignment: 9
+      pivot: {x: 0.4347826, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cbeb77956ea4698b8302f61ba33e338
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Left_03
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 627
+        width: 132
+        height: 191
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04a9a2fc7f754049a96ca57bae82d4e8
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Left_04
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 627
+        width: 140
+        height: 229
+      alignment: 9
+      pivot: {x: 0.5607143, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84dfd6b4ff09477d8cd908858e6bb3ec
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Left_05
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 627
+        width: 156
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a5763f102d7406fb5302632f5deafe1
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Left_06
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 627
+        width: 157
+        height: 179
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33ba44d31cf549e8a09e153a9110e95a
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Left_07
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 869
+        width: 155
+        height: 71
+      alignment: 9
+      pivot: {x: 0.5064516, y: 0.028169014}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f85fbebc40cc4f67beebd4dc8c615a88
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Right_00
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 344
+        width: 113
+        height: 202
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00990099}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06c2452dd83c4ff1a502bb625c97c3cc
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Right_01
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 357
+        width: 133
+        height: 191
+      alignment: 9
+      pivot: {x: 0.56766915, y: 0.010471204}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43fb8b26d5f64780a3371bfebac08f5a
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Right_02
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 353
+        width: 131
+        height: 193
+      alignment: 9
+      pivot: {x: 0.5954198, y: 0.010362694}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aadbac0523284b299f38318b7743e676
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Right_03
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 347
+        width: 133
+        height: 199
+      alignment: 9
+      pivot: {x: 0.56766915, y: 0.010050251}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b7da1f773994a318e78c2dcc4453059
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Right_04
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 342
+        width: 135
+        height: 254
+      alignment: 9
+      pivot: {x: 0.58148146, y: 0.007874016}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36650d864c974c048e3fbccf3ceb1cb1
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Right_05
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 338
+        width: 156
+        height: 204
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009803922}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 316faac8cb4f468a96c8994786fea600
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Right_06
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 345
+        width: 121
+        height: 196
+      alignment: 9
+      pivot: {x: 0.6487603, y: 0.010204081}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cb17b255a7b43d5a321c627a0c87909
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Right_07
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 322
+        width: 151
+        height: 107
+      alignment: 9
+      pivot: {x: 0.51986754, y: 0.018691588}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a29abe3ef8343738fc89950d3523e12
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Up_00
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 68
+        width: 133
+        height: 206
+      alignment: 9
+      pivot: {x: 0.462406, y: 0.009708738}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e85010df0340426abdf89060b8bf4f53
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Up_01
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 70
+        width: 132
+        height: 206
+      alignment: 9
+      pivot: {x: 0.5037879, y: 0.009708738}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e53af5c34fb44c29ddf44c57c5e4ff2
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Up_02
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 65
+        width: 136
+        height: 208
+      alignment: 9
+      pivot: {x: 0.50735295, y: 0.009615385}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95665174dd5342d98825e7eb96fdb19c
+      internalID: 21300052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Up_03
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 67
+        width: 127
+        height: 209
+      alignment: 9
+      pivot: {x: 0.507874, y: 0.009569378}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0454e6d6a04e4696a87a25959e0b3841
+      internalID: 21300054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Up_04
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 59
+        width: 145
+        height: 255
+      alignment: 9
+      pivot: {x: 0.54137933, y: 0.007843138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69d27743918a4a26891282bfbf2bb428
+      internalID: 21300056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Up_05
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 62
+        width: 151
+        height: 224
+      alignment: 9
+      pivot: {x: 0.50993377, y: 0.008928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe8090771b7546759aa6edacf4cf0fb2
+      internalID: 21300058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Up_06
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 65
+        width: 156
+        height: 197
+      alignment: 9
+      pivot: {x: 0.49679488, y: 0.010152284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdda5868b1934ead8fef602e84806c56
+      internalID: 21300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueCyberCommander_Up_07
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 59
+        width: 149
+        height: 117
+      alignment: 9
+      pivot: {x: 0.52684563, y: 0.017094018}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7ab970a44e44c1c827832b69b9df6dc
+      internalID: 21300062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 168550c705fd4205b0729abc8c54322e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      RogueCyberCommander_Down_02: 21300004
+      RogueCyberCommander_Left_02: 21300020
+      RogueCyberCommander_Up_03: 21300054
+      RogueCyberCommander_Right_04: 21300040
+      RogueCyberCommander_Up_02: 21300052
+      RogueCyberCommander_Down_00: 21300000
+      RogueCyberCommander_Right_06: 21300044
+      RogueCyberCommander_Left_00: 21300016
+      RogueCyberCommander_Right_01: 21300034
+      RogueCyberCommander_Right_07: 21300046
+      RogueCyberCommander_Left_03: 21300022
+      RogueCyberCommander_Down_05: 21300010
+      RogueCyberCommander_Down_07: 21300014
+      RogueCyberCommander_Right_02: 21300036
+      RogueCyberCommander_Up_04: 21300056
+      RogueCyberCommander_Up_00: 21300048
+      RogueCyberCommander_Up_05: 21300058
+      RogueCyberCommander_Left_05: 21300026
+      RogueCyberCommander_Right_05: 21300042
+      RogueCyberCommander_Left_01: 21300018
+      RogueCyberCommander_Up_01: 21300050
+      RogueCyberCommander_Down_06: 21300012
+      RogueCyberCommander_Down_01: 21300002
+      RogueCyberCommander_Left_06: 21300028
+      RogueCyberCommander_Left_07: 21300030
+      RogueCyberCommander_Left_04: 21300024
+      RogueCyberCommander_Right_00: 21300032
+      RogueCyberCommander_Right_03: 21300038
+      RogueCyberCommander_Down_04: 21300008
+      RogueCyberCommander_Up_06: 21300060
+      RogueCyberCommander_Down_03: 21300006
+      RogueCyberCommander_Up_07: 21300062
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: AI-generated ChronoShift character art
+  assetBundleName: 
+  assetBundleVariant: 

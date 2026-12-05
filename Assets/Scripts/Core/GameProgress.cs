@@ -7,9 +7,9 @@ public static class GameProgress
 {
     public const int TotalFragments = 6;
 
-    // Index 0 = Ancient Egypt (Level 1), 1 = Wild West, 2 = Roman Empire, 3 = Samurai, 4 = Vikings, 5 = Cyberpunk
-    public static readonly string[] EraNames = { "EGYPT", "WILD WEST", "ROMAN EMPIRE", "SAMURAI ERA", "VIKING ERA", "CYBERPUNK" };
-    public static readonly string[] BossNames = { "Cursed Pharaoh", "Corrupt Sheriff", "Arena Champion", "Shadow Samurai", "Viking Warlord", "Rogue Cyber Commander" };
+    // Index 0 = Ancient Egypt (Level 1), 1 = Wild West, 2 = Roman Empire, 3 = Samurai, 4 = Cyberpunk, 5 = Vikings (final)
+    public static readonly string[] EraNames = { "EGYPT", "WILD WEST", "ROMAN EMPIRE", "SAMURAI ERA", "CYBERPUNK", "VIKING ERA" };
+    public static readonly string[] BossNames = { "Cursed Pharaoh", "Corrupt Sheriff", "Arena Champion", "Shadow Samurai", "Rogue Cyber Commander", "Viking Warlord" };
 
     static string Key(int index)
     {

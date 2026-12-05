@@ -20,6 +20,11 @@ public static class SpriteSheetCleaner
         "Assets/ChronoShiftArt/Characters/DesertScorpion/DesertScorpion.png",
         "Assets/ChronoShiftArt/Characters/CursedPharaoh/CursedPharaoh.png",
         "Assets/ChronoShiftArt/Timeline/Pharaohs/Outfit/Pharaohs_Outfit.png",
+        // Level 5 - Cyberpunk
+        "Assets/Levels/Level5_Cyberpunk/Art/Outfit/Cyberpunk_Outfit.png",
+        "Assets/Levels/Level5_Cyberpunk/Art/Characters/CyberpunkSoldier/CyberpunkSoldier.png",
+        "Assets/Levels/Level5_Cyberpunk/Art/Characters/SecurityDrone/SecurityDrone.png",
+        "Assets/Levels/Level5_Cyberpunk/Art/Characters/RogueCyberCommander/RogueCyberCommander.png",
     };
 
     const int AlphaMin = 40;      // a pixel counts if it is at least this opaque
@@ -58,6 +63,7 @@ public static class SpriteSheetCleaner
     {
         "Assets/Prefabs/Player.prefab", "Assets/Prefabs/Mummy.prefab", "Assets/Prefabs/CursedMummy.prefab",
         "Assets/Prefabs/DesertScorpion.prefab", "Assets/Prefabs/CursedPharaoh.prefab",
+        "Assets/Levels/Level5_Cyberpunk/Prefabs/CyberpunkSoldier.prefab", "Assets/Levels/Level5_Cyberpunk/Prefabs/RogueCyberCommander.prefab",
     };
 
     public static int FixPrefabFeet()

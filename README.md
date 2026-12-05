@@ -15,8 +15,8 @@ Every level is its **own scene** and its **own folder**, so nobody edits the sam
 | 2 | Wild West | `Scenes/Level2` | `Assets/Levels/Level2_WildWest` | #2 | Template |
 | 3 | Roman Empire | `Scenes/Level3` | `Assets/Levels/Level3_RomanEmpire` | #3 | Template |
 | 4 | Samurai Era | `Scenes/Level4` | `Assets/Levels/Level4_Samurai` | #4 | Template |
-| 5 | Viking Era | `Scenes/Level5` | `Assets/Levels/Level5_Vikings` | #5 | Template |
-| 6 | Cyberpunk Future | `Scenes/Level6` | `Assets/Levels/Level6_Cyberpunk` | #6 (final) | Template |
+| 5 | Cyberpunk Future | `Scenes/Level5` | `Assets/Levels/Level5_Cyberpunk` | #5 | Done |
+| 6 | Viking Era | `Scenes/Level6` | `Assets/Levels/Level6_Vikings` | #6 (final + ending) | Template |
 
 Levels 2–6 already work as small **templates**: the player, camera, HUD, inventory, pause menu, a fragment and a portal
 are set up, and the portal leads to the next level. Replace the placeholder ground with your level.

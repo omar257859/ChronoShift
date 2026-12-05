@@ -78,6 +78,9 @@ public class PlayerController : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         stats = GetComponent<PlayerStats>();
+        // never let the physics body "sleep": a trap that switches ON under a player who stands still
+        // (electric spikes, laser gates) must still detect him
+        rb.sleepMode = RigidbodySleepMode2D.NeverSleep;
         if (anim == null) anim = GetComponentInChildren<Animator>();
         if (sr == null) sr = GetComponentInChildren<SpriteRenderer>();
         visual = anim.transform;

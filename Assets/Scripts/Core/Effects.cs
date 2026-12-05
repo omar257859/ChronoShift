@@ -38,11 +38,17 @@ public class Effects : MonoBehaviour
     // golden sparks when something is hit
     public static void Hit(Vector3 position)
     {
+        Spark(position, new Color(1f, 0.85f, 0.3f, 1f), 5);
+    }
+
+    // sparks of any colour (cyan electricity, pink energy...)
+    public static void Spark(Vector3 position, Color color, int count)
+    {
         if (Instance == null || Instance.puffSprite == null) return;
-        for (int i = 0; i < 5; i++)
+        for (int i = 0; i < count; i++)
         {
             Vector2 vel = Random.insideUnitCircle.normalized * Random.Range(2f, 4f);
-            Spawn(Instance.puffSprite, position, Random.Range(0.25f, 0.4f), new Color(1f, 0.85f, 0.3f, 1f), 0.25f, vel, -0.8f, 0f, 53);
+            Spawn(Instance.puffSprite, position, Random.Range(0.25f, 0.4f), color, 0.25f, vel, -0.8f, 0f, 53);
         }
     }
 

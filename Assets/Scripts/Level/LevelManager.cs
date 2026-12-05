@@ -12,7 +12,7 @@ public class LevelManager : MonoBehaviour
     public GameObject CurrentCheckpoint;     //Lab 5: the last checkpoint the player touched
 
     [Header("This level")]
-    public int fragmentIndex = 0;            //0 Egypt, 1 Wild West, 2 Roman Empire, 3 Samurai, 4 Vikings, 5 Cyberpunk
+    public int fragmentIndex = 0;            //0 Egypt, 1 Wild West, 2 Roman Empire, 3 Samurai, 4 Cyberpunk, 5 Vikings (final)
     public string nextScene = "Level2";      //scene the portal leads to ("" = last level)
     public string mainMenuScene = "MainMenu";
     public string levelTitle = "LEVEL 1  -  ANCIENT EGYPT";

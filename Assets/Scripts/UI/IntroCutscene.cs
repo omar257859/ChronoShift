@@ -40,6 +40,11 @@ public class IntroCutscene : MonoBehaviour
         startTime = Time.time;
 
         // automatic test: go straight to Level 1
+        if (Array.IndexOf(Environment.GetCommandLineArgs(), "-autotest5") >= 0)
+        {
+            SceneManager.LoadScene("Level5");
+            return;
+        }
         if (Array.IndexOf(Environment.GetCommandLineArgs(), "-autotest") >= 0)
         {
             SceneManager.LoadScene("Level1");

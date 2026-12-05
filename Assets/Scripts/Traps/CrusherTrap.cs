@@ -7,6 +7,7 @@ public class CrusherTrap : MonoBehaviour
     public float upY = 5f;                //height when safe
     public float downY = 1f;              //height when it hits the ground
     public float safeTime = 1.8f;
+    public float startDelay = 0f;         //lets several crushers slam one after the other (a "wave")
     public float warningTime = 1.0f;
     public float slamSpeed = 18f;
     public float downTime = 0.6f;
@@ -22,7 +23,7 @@ public class CrusherTrap : MonoBehaviour
 
     void Start()
     {
-        timer = safeTime;
+        timer = safeTime + startDelay;
         SetY(upY);
     }
 
