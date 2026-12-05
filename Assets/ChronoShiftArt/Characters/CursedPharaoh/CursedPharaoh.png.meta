@@ -104,7 +104,29 @@ TextureImporter:
     mipMapMode: 0
     enableMipMap: 0
     sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
   isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
   textureSettings:
     serializedVersion: 2
     filterMode: 0
@@ -114,9 +136,8 @@ TextureImporter:
     wrapV: 1
     wrapW: 1
   nPOTScale: 0
-  maxTextureSize: 4096
+  lightmap: 0
   compressionQuality: 100
-  textureFormat: 1
   spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 0
@@ -127,11 +148,45 @@ TextureImporter:
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
   alphaIsTransparency: 1
+  spriteTessellationDetail: -1
   textureType: 8
   textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
   platformSettings:
   - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
     maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
@@ -149,14 +204,13 @@ TextureImporter:
       name: CursedPharaoh_Down_00
       rect:
         serializedVersion: 2
-        x: 0
+        x: 17
         y: 940
-        width: 157
-        height: 314
+        width: 138
+        height: 221
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4456522, y: 0.28416285}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -171,14 +225,13 @@ TextureImporter:
       name: CursedPharaoh_Down_01
       rect:
         serializedVersion: 2
-        x: 157
+        x: 183
         y: 940
-        width: 157
-        height: 314
+        width: 131
+        height: 220
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.40076336, y: 0.28545448}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -193,14 +246,13 @@ TextureImporter:
       name: CursedPharaoh_Down_02
       rect:
         serializedVersion: 2
-        x: 314
+        x: 341
         y: 940
-        width: 156
-        height: 314
+        width: 129
+        height: 218
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.39534885, y: 0.28807333}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -217,12 +269,11 @@ TextureImporter:
         serializedVersion: 2
         x: 470
         y: 940
-        width: 157
-        height: 314
+        width: 135
+        height: 217
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.58148146, y: 0.28940088}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -240,11 +291,10 @@ TextureImporter:
         x: 627
         y: 940
         width: 157
-        height: 314
+        height: 278
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5, y: 0.22589923}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -261,12 +311,11 @@ TextureImporter:
         serializedVersion: 2
         x: 784
         y: 940
-        width: 156
-        height: 314
+        width: 143
+        height: 206
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.54545456, y: 0.3048543}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -284,11 +333,10 @@ TextureImporter:
         x: 940
         y: 940
         width: 157
-        height: 314
+        height: 198
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5, y: 0.31717166}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -305,12 +353,11 @@ TextureImporter:
         serializedVersion: 2
         x: 1097
         y: 940
-        width: 157
-        height: 314
+        width: 152
+        height: 119
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.51644737, y: 0.527731}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -325,14 +372,13 @@ TextureImporter:
       name: CursedPharaoh_Left_00
       rect:
         serializedVersion: 2
-        x: 0
-        y: 627
-        width: 157
-        height: 313
+        x: 27
+        y: 632
+        width: 130
+        height: 232
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.39615384, y: 0.24827576}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -347,14 +393,13 @@ TextureImporter:
       name: CursedPharaoh_Left_01
       rect:
         serializedVersion: 2
-        x: 157
-        y: 627
-        width: 157
-        height: 313
+        x: 185
+        y: 635
+        width: 129
+        height: 227
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.39147288, y: 0.24052852}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -369,14 +414,13 @@ TextureImporter:
       name: CursedPharaoh_Left_02
       rect:
         serializedVersion: 2
-        x: 314
-        y: 627
-        width: 156
-        height: 313
+        x: 343
+        y: 635
+        width: 112
+        height: 228
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4375, y: 0.23947358}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -391,14 +435,13 @@ TextureImporter:
       name: CursedPharaoh_Left_03
       rect:
         serializedVersion: 2
-        x: 470
-        y: 627
-        width: 157
-        height: 313
+        x: 472
+        y: 638
+        width: 122
+        height: 228
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.6270492, y: 0.22631568}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -414,13 +457,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 627
-        y: 627
+        y: 630
         width: 157
-        height: 313
+        height: 289
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5, y: 0.20622829}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -436,13 +478,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 784
-        y: 627
+        y: 630
         width: 156
-        height: 313
+        height: 215
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5, y: 0.2772092}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -458,13 +499,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 940
-        y: 627
+        y: 632
         width: 157
-        height: 313
+        height: 206
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5, y: 0.27961153}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -481,12 +521,11 @@ TextureImporter:
         serializedVersion: 2
         x: 1097
         y: 627
-        width: 157
-        height: 313
+        width: 150
+        height: 150
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5233333, y: 0.41733316}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -501,14 +540,13 @@ TextureImporter:
       name: CursedPharaoh_Right_00
       rect:
         serializedVersion: 2
-        x: 0
-        y: 314
-        width: 157
-        height: 313
+        x: 27
+        y: 341
+        width: 130
+        height: 227
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.39615384, y: 0.15682822}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -523,14 +561,13 @@ TextureImporter:
       name: CursedPharaoh_Right_01
       rect:
         serializedVersion: 2
-        x: 157
-        y: 314
-        width: 157
-        height: 313
+        x: 184
+        y: 341
+        width: 130
+        height: 227
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.39615384, y: 0.15682822}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -545,14 +582,13 @@ TextureImporter:
       name: CursedPharaoh_Right_02
       rect:
         serializedVersion: 2
-        x: 314
-        y: 314
-        width: 156
-        height: 313
+        x: 334
+        y: 358
+        width: 136
+        height: 207
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.42647058, y: 0.089855105}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -567,14 +603,13 @@ TextureImporter:
       name: CursedPharaoh_Right_03
       rect:
         serializedVersion: 2
-        x: 470
-        y: 314
-        width: 157
-        height: 313
+        x: 492
+        y: 341
+        width: 132
+        height: 225
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4280303, y: 0.15822224}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -589,14 +624,13 @@ TextureImporter:
       name: CursedPharaoh_Right_04
       rect:
         serializedVersion: 2
-        x: 627
-        y: 314
-        width: 157
-        height: 313
+        x: 648
+        y: 341
+        width: 136
+        height: 273
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4227941, y: 0.13040295}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -612,13 +646,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 784
-        y: 314
+        y: 342
         width: 156
-        height: 313
+        height: 206
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5, y: 0.1679612}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -634,13 +667,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 940
-        y: 314
-        width: 157
-        height: 313
+        y: 339
+        width: 146
+        height: 208
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5376712, y: 0.18076926}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -656,13 +688,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1097
-        y: 314
-        width: 157
-        height: 313
+        y: 322
+        width: 153
+        height: 163
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5130719, y: 0.33496937}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -677,14 +708,13 @@ TextureImporter:
       name: CursedPharaoh_Up_00
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 157
-        height: 314
+        x: 20
+        y: 56
+        width: 127
+        height: 223
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4606299, y: 0.03049327}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -699,14 +729,13 @@ TextureImporter:
       name: CursedPharaoh_Up_01
       rect:
         serializedVersion: 2
-        x: 157
-        y: 0
-        width: 157
-        height: 314
+        x: 172
+        y: 44
+        width: 135
+        height: 234
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.47037038, y: 0.080341876}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -721,14 +750,13 @@ TextureImporter:
       name: CursedPharaoh_Up_02
       rect:
         serializedVersion: 2
-        x: 314
-        y: 0
-        width: 156
-        height: 314
+        x: 321
+        y: 44
+        width: 128
+        height: 227
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5546875, y: 0.08281938}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -744,13 +772,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 470
-        y: 0
-        width: 157
-        height: 314
+        y: 48
+        width: 126
+        height: 227
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.6230159, y: 0.065198235}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -765,14 +792,13 @@ TextureImporter:
       name: CursedPharaoh_Up_04
       rect:
         serializedVersion: 2
-        x: 627
-        y: 0
-        width: 157
-        height: 314
+        x: 632
+        y: 46
+        width: 152
+        height: 268
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.48355263, y: 0.06268656}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -788,13 +814,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 784
-        y: 0
+        y: 51
         width: 156
-        height: 314
+        height: 223
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5, y: 0.052914795}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -810,13 +835,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 940
-        y: 0
-        width: 157
-        height: 314
+        y: 51
+        width: 154
+        height: 220
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.50974023, y: 0.05363636}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -832,13 +856,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1097
-        y: 0
-        width: 157
-        height: 314
+        y: 50
+        width: 154
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.50974023, y: 0.07619047}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -860,38 +883,41 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      CursedPharaoh_Down_00: 21300000
-      CursedPharaoh_Down_01: 21300002
-      CursedPharaoh_Down_02: 21300004
-      CursedPharaoh_Down_03: 21300006
-      CursedPharaoh_Down_04: 21300008
-      CursedPharaoh_Down_05: 21300010
-      CursedPharaoh_Down_06: 21300012
-      CursedPharaoh_Down_07: 21300014
-      CursedPharaoh_Left_00: 21300016
-      CursedPharaoh_Left_01: 21300018
-      CursedPharaoh_Left_02: 21300020
-      CursedPharaoh_Left_03: 21300022
-      CursedPharaoh_Left_04: 21300024
-      CursedPharaoh_Left_05: 21300026
       CursedPharaoh_Left_06: 21300028
-      CursedPharaoh_Left_07: 21300030
-      CursedPharaoh_Right_00: 21300032
-      CursedPharaoh_Right_01: 21300034
+      CursedPharaoh_Left_00: 21300016
+      CursedPharaoh_Up_04: 21300056
       CursedPharaoh_Right_02: 21300036
-      CursedPharaoh_Right_03: 21300038
-      CursedPharaoh_Right_04: 21300040
-      CursedPharaoh_Right_05: 21300042
-      CursedPharaoh_Right_06: 21300044
+      CursedPharaoh_Down_00: 21300000
       CursedPharaoh_Right_07: 21300046
-      CursedPharaoh_Up_00: 21300048
-      CursedPharaoh_Up_01: 21300050
+      CursedPharaoh_Right_05: 21300042
+      CursedPharaoh_Down_04: 21300008
+      CursedPharaoh_Down_03: 21300006
+      CursedPharaoh_Left_07: 21300030
+      CursedPharaoh_Left_05: 21300026
       CursedPharaoh_Up_02: 21300052
       CursedPharaoh_Up_03: 21300054
-      CursedPharaoh_Up_04: 21300056
-      CursedPharaoh_Up_05: 21300058
-      CursedPharaoh_Up_06: 21300060
       CursedPharaoh_Up_07: 21300062
+      CursedPharaoh_Down_01: 21300002
+      CursedPharaoh_Down_06: 21300012
+      CursedPharaoh_Right_01: 21300034
+      CursedPharaoh_Left_02: 21300020
+      CursedPharaoh_Left_03: 21300022
+      CursedPharaoh_Right_03: 21300038
+      CursedPharaoh_Down_02: 21300004
+      CursedPharaoh_Left_01: 21300018
+      CursedPharaoh_Up_05: 21300058
+      CursedPharaoh_Left_04: 21300024
+      CursedPharaoh_Up_01: 21300050
+      CursedPharaoh_Down_05: 21300010
+      CursedPharaoh_Right_06: 21300044
+      CursedPharaoh_Right_00: 21300032
+      CursedPharaoh_Right_04: 21300040
+      CursedPharaoh_Up_00: 21300048
+      CursedPharaoh_Up_06: 21300060
+      CursedPharaoh_Down_07: 21300014
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
   userData: AI-generated ChronoShift character art
   assetBundleName: 
   assetBundleVariant: 

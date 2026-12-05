@@ -11,6 +11,11 @@ public class DeadlyDrop : MonoBehaviour
             PlayerStats ps = other.GetComponent<PlayerStats>();
             if (ps != null) ps.FallDeath();
         }
+        else if (other.GetComponentInParent<StalkerEnemy>() != null)
+        {
+            // the Cursed Mummy does not die in a pit: it sinks into the sand and comes back
+            other.GetComponentInParent<StalkerEnemy>().FellIntoPit();
+        }
         else if (other.GetComponentInParent<EnemyHealth>() != null)
         {
             Destroy(other.GetComponentInParent<EnemyHealth>().gameObject);

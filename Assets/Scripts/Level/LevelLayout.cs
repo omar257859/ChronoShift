@@ -51,6 +51,11 @@ public static class LevelLayout
     public const float SawLeftX = 76.5f, SawRightX = 84.5f;
     public const float CrusherX = 94.5f;
 
+    // story + hunter
+    public const float NpcX = 4.5f;               // Time Keeper (talks the first time the player comes close)
+    public const float StalkerX = 27f;            // Cursed Mummy rises here...
+    public const float StalkerActivateX = 22f;    // ...when the player passes this x, then hunts him until it dies
+
     // boss area
     public const float CheckpointX = 120f;
     public const float ArenaGateX = 123f;

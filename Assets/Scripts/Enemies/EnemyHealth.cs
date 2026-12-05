@@ -55,6 +55,8 @@ public class EnemyHealth : MonoBehaviour
         AudioManager.Play("hit");
         Effects.Hit(transform.position + Vector3.up * 1.1f);
         CameraFollow.Shake(0.06f, 0.1f);
+        SpriteJuice juice = GetComponent<SpriteJuice>();
+        if (juice != null) juice.Hit();
 
         if (rb != null && knockbackForce > 0f)
         {

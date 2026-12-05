@@ -2,50 +2,78 @@
 
 2D action-adventure platformer (university project). **Unity 2021.3.10f1** — use exactly this version.
 
-Level 1 (Ancient Egypt) is done: open `Assets/Scenes/Intro` and press Play.
+Six levels, one Chrono Device fragment in each. Open `Assets/Scenes/Intro` and press Play.
 Full explanation: `ChronoShift_Level1_Guide.docx` and `ChronoShift_Build_From_Zero_Guide.docx`.
+
+## Who builds what
+
+Every level is its **own scene** and its **own folder**, so nobody edits the same files.
+
+| Level | Era | Scene | Your folder | Fragment | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Ancient Egypt | `Scenes/Level1` | (Level 1 owner) | #1 | Done |
+| 2 | Wild West | `Scenes/Level2` | `Assets/Levels/Level2_WildWest` | #2 | Template |
+| 3 | Roman Empire | `Scenes/Level3` | `Assets/Levels/Level3_RomanEmpire` | #3 | Template |
+| 4 | Samurai Era | `Scenes/Level4` | `Assets/Levels/Level4_Samurai` | #4 | Template |
+| 5 | Viking Era | `Scenes/Level5` | `Assets/Levels/Level5_Vikings` | #5 | Template |
+| 6 | Cyberpunk Future | `Scenes/Level6` | `Assets/Levels/Level6_Cyberpunk` | #6 (final) | Template |
+
+Levels 2–6 already work as small **templates**: the player, camera, HUD, inventory, pause menu, a fragment and a portal
+are set up, and the portal leads to the next level. Replace the placeholder ground with your level.
+Read the `README.md` inside your level folder (it lists your era's enemies, traps and boss from the GDD).
+
+### What you reuse (do not copy, just use)
+- `Prefabs/Player` — the boy (drag it into your scene; keep one per scene)
+- `Scripts/Enemies/EnemyController` — make your enemies inherit from it (like `MummyEnemy : EnemyController`)
+- `Scripts/Enemies/EnemyHealth`, `Projectile`, `Scripts/Traps/Hazard` (damage 15), `CrusherTrap`, `SawTrap`, `DartLauncher`
+- `Scripts/Level/LevelManager` — already in your scene: set **Boss**, **Arena Gate**, the messages
+- `Scripts/Level/NPCDialogue` + `UI/DialogueUI` — if your level needs an NPC that talks
+- Your boss: a script that implements **`IBoss`** (`Activate()`, `ResetBoss()`) and calls
+  `FindObjectOfType<LevelManager>().BossDefeated()` when its HP reaches 0. Look at `CursedPharaohBoss.cs`.
 
 ## First time on a new PC
 
-1. Install **Git for Windows** (it includes Git LFS) and **Unity Hub** + editor **2021.3.10f1**.
-2. Get the project (in a short path, e.g. `D:\Projects`, NOT inside a very deep folder):
-   ```
-   git lfs install
-   git clone https://github.com/omar257859/ChronoShift.git
-   ```
-3. Unity Hub → **Add** → pick the `ChronoShift` folder. The first open takes a few minutes (Unity rebuilds `Library`).
-4. Optional, better scene merges — run once inside the project folder:
-   ```
-   git config merge.unityyamlmerge.name "Unity SmartMerge"
-   git config merge.unityyamlmerge.driver "'C:/Program Files/Unity/Hub/Editor/2021.3.10f1/Editor/Data/Tools/UnityYAMLMerge.exe' merge -p %O %B %A %A"
-   ```
+1. Install **Unity Hub** + editor **2021.3.10f1**, and **GitHub Desktop** (or Git for Windows).
+2. Accept the GitHub invite, then **GitHub Desktop → File → Clone repository → ChronoShift**,
+   to a short path such as `D:\Projects` (not Desktop, not a deep folder).
+3. Unity Hub → **Add** → the `ChronoShift` folder. The first open takes 5–10 minutes (Unity rebuilds `Library`).
 
 ## Every day
 
-```
-git pull                      # 1. before you start: get your friends' work
-# ... work in Unity, save the scene (Ctrl+S) ...
-git add -A
-git commit -m "what I did"    # 2. save your work locally
-git pull                      # 3. get anything new before sending
-git push                      # 4. send your work to GitHub
-```
+| When | GitHub Desktop | Command line |
+| --- | --- | --- |
+| Before you start | **Fetch origin → Pull origin** | `git pull` |
+| Work in Unity, save (Ctrl+S) | | |
+| When you finish a part | write a summary → **Commit to main** | `git add -A` then `git commit -m "Level2: saloon platforms"` |
+| Send it | **Push origin** (Pull first if it asks) | `git pull` then `git push` |
 
-## Team rules (avoid conflicts)
+Push often (every hour or after each finished part), not once a week.
 
-- **One person per scene at a time.** Scenes (`.unity`) are big text files and are hard to merge. Say in the group chat: "I'm working on Level2".
-- Each level gets **its own scene** (`Level2`, `Level3`, ...) so people rarely touch the same file.
-- Always commit the **`.meta` file** together with its asset (Git does this automatically with `git add -A`).
+## Team rules (no conflicts)
+
+- **Only edit your own scene and your own folder.** Shared scripts in `Assets/Scripts`: tell the group before changing one.
+- Do **not** change `Intro`, `MainMenu`, `Level1` or `ProjectSettings` unless you agreed with the group.
+- Never run **ChronoShift → Level 1 owner → Rebuild ...** (it rebuilds Level1 and the menus from scratch).
+- Safe tools for everyone: **ChronoShift → Team → Create Missing Level Scenes** and **Update Build Settings**.
+- Always commit the `.meta` file with its asset (GitHub Desktop / `git add -A` do it automatically).
 - Never commit `Library/`, `Builds/`, `Temp/` (already in `.gitignore`).
-- `ChronoShift > Build Level 1 + Main Menu` **rebuilds Level1 and MainMenu from scratch** — only run it if you mean to.
-- Put the game `.exe` (zip of `Builds/Windows`) in **GitHub → Releases**, not in a commit.
+- Test your level from the Main Menu: the **LEVELS 1–6** buttons open any level directly.
+- Share the playable game (zip of `Builds/Windows`) in **GitHub → Releases**, not in a commit.
+
+## If GitHub Desktop says "conflict"
+
+- On **your** scene: choose **Use my version**.
+- On a scene that is not yours: choose **Use the version from main**, then tell the owner.
+- On a script: open it, keep the right lines, delete the `<<<<<<<`, `=======`, `>>>>>>>` lines, then commit.
 
 ## Folders
 
 | Folder | What |
 | --- | --- |
-| `Assets/Scripts` | All game code (Player, Enemies, Traps, Level, UI, Core, Testing) |
-| `Assets/Editor` | `ChronoShiftBuilder.cs` — menu ChronoShift > Build ... |
+| `Assets/Scripts` | Shared game code (Player, Enemies, Traps, Level, UI, Core, Testing) |
+| `Assets/Levels/LevelN_*` | Each teammate's own level files (Scripts, Art, Prefabs, Audio) |
+| `Assets/Scenes` | Intro, MainMenu, Level1 … Level6 |
+| `Assets/Prefabs` | Shared prefabs (Player, enemies, traps) |
 | `Assets/ChronoShiftArt` | Team art packs (characters, Egypt environment, backgrounds) |
-| `Assets/Prefabs`, `Assets/Scenes` | Prefabs and scenes (Intro, MainMenu, Level1) |
+| `Assets/Editor` | `ChronoShiftBuilder.cs` — the ChronoShift menu |
 | `Assets/Audio`, `Assets/Video` | Music / sound effects, intro video (`Intro.mp4`) |

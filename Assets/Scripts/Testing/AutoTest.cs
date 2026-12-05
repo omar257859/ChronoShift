@@ -150,6 +150,12 @@ public class AutoTest : MonoBehaviour
         if (ps.isDead) yield return RecoverFromDeath();
     }
 
+    void SetStalkerActive(bool on)
+    {
+        foreach (StalkerEnemy s in Resources.FindObjectsOfTypeAll<StalkerEnemy>())
+            if (s.gameObject.scene.IsValid()) s.gameObject.SetActive(on);
+    }
+
     // the bot died during a test: bring it back without reloading the level
     IEnumerator RecoverFromDeath()
     {
@@ -179,6 +185,7 @@ public class AutoTest : MonoBehaviour
         GameProgress.ResetProgress();
         yield return Wait(1.0f);
         Refs();
+        SetStalkerActive(false);      // the hunter gets its own test (section 6b), it would disturb the others
 
         // ---------- 1. start of the level ----------
         Log("");
@@ -233,6 +240,33 @@ public class AutoTest : MonoBehaviour
             Application.Quit();
             yield break;
         }
+
+        // ---------- 1b. the Time Keeper NPC ----------
+        Log("");
+        Log("== 1b. Time Keeper NPC ==");
+        NPCDialogue npc = FindObjectOfType<NPCDialogue>();
+        Check("Time Keeper NPC is in the level", npc != null);
+        Teleport(LevelLayout.NpcX - 1.5f, 0f);
+        for (float t = 0; t < 2f && !DialogueUI.IsOpen; t += Time.unscaledDeltaTime) yield return null;
+        Check("Conversation starts when the player walks up to the NPC", DialogueUI.IsOpen);
+        Check("Game is paused during the conversation", Time.timeScale == 0f);
+        yield return Wait(1.2f);
+        yield return Shot("05_npc_dialogue");
+        string firstLine = DialogueUI.Instance.bodyText.text;
+        bool mentionsSix = false;
+        for (int i = 0; i < 30 && DialogueUI.IsOpen; i++)
+        {
+            DialogueUI.Instance.Advance();      // finish the line (or go to the next one)
+            if (DialogueUI.IsOpen && DialogueUI.Instance.bodyText.text.Contains("SIX")) mentionsSix = true;
+            if (DialogueUI.IsOpen) DialogueUI.Instance.Advance();
+            if (DialogueUI.IsOpen && DialogueUI.Instance.bodyText.text.Contains("SIX")) mentionsSix = true;
+            yield return Wait(0.05f);
+        }
+        Check("NPC explains the 6 levels / 6 fragments", mentionsSix);
+        Check("Conversation closes and the game continues", !DialogueUI.IsOpen && Time.timeScale == 1f && npc.HasTalked);
+        yield return Wait(0.3f);
+        Teleport(0f, 0f);
+        yield return Wait(0.4f);
 
         // ---------- 2. movement ----------
         Log("");
@@ -380,6 +414,47 @@ public class AutoTest : MonoBehaviour
         ps.godMode = false;
         yield return Heal();
 
+        // ---------- 6b. the Cursed Mummy hunts the player until it is killed ----------
+        Log("");
+        Log("== 6b. Cursed Mummy (hunter) ==");
+        SetStalkerActive(true);
+        StalkerEnemy hunter = FindObjectOfType<StalkerEnemy>();
+        ps.godMode = true;
+        Teleport(LevelLayout.StalkerActivateX + 1f, 0f);
+        for (float t = 0; t < 3f && !hunter.IsHunting; t += Time.unscaledDeltaTime) yield return null;
+        Check("Cursed Mummy rises from the sand when the player passes x=22", hunter.IsHunting);
+        yield return Shot("25_cursed_mummy");
+        float distBefore = Mathf.Abs(hunter.transform.position.x - pc.transform.position.x);
+        Teleport(LevelLayout.StalkerX + 4f, 0f);                  // walk past it: it must turn and come after us
+        yield return Wait(1.2f);
+        float after = Mathf.Abs(hunter.transform.position.x - pc.transform.position.x);
+        Check("It walks after the player", after < distBefore + 0.5f, "distance " + distBefore.ToString("F1") + " -> " + after.ToString("F1"));
+        Teleport(60f, 0f);                                        // run far away, across a pit
+        bool reappeared = false;
+        for (float t = 0; t < 6f && !reappeared; t += Time.unscaledDeltaTime)
+        {
+            if (hunter.IsHunting && Mathf.Abs(hunter.transform.position.x - pc.transform.position.x) < 9f) reappeared = true;
+            yield return null;
+        }
+        Check("Far away / across a pit: it sinks and rises again behind the player", reappeared,
+              "mummy x " + hunter.transform.position.x.ToString("F1") + ", player x " + pc.transform.position.x.ToString("F1"));
+        EnemyHealth hunterHp = hunter.GetComponent<EnemyHealth>();
+        Check("Cursed Mummy has HP 75 (3 hits)", hunterHp.health == 75, "HP " + hunterHp.health);
+        int hunterHits = 0;
+        for (int i = 0; i < 8 && !hunterHp.isDead; i++)
+        {
+            int hpBefore2 = hunterHp.health;
+            Teleport(hunter.transform.position.x - 1.0f, hunter.transform.position.y);
+            pc.facingRight = true;
+            yield return Wait(0.05f);
+            pc.botAttack = true;
+            yield return Wait(0.5f);
+            if (hunterHp.health < hpBefore2) hunterHits++;
+        }
+        Check("Only killing it stops the hunt (dies after 3 sword hits)", hunterHp.isDead && hunterHits == 3, "landed hits " + hunterHits);
+        ps.godMode = false;
+        yield return Heal();
+
         // ---------- 7. falling = retry level with HP 100 ----------
         Log("");
         Log("== 7. Falling into a pit -> Retry level ==");
@@ -397,6 +472,7 @@ public class AutoTest : MonoBehaviour
         Check("Retry: level restarted, HP 100", ps.health == 100 && !ps.isDead, "HP " + ps.health);
         Check("Retry: player back at the start", Mathf.Abs(pc.transform.position.x - LevelLayout.PlayerStart.x) < 1f);
         Check("Retry: enemies are back", GameObject.Find("Scorpion_1") != null);
+        SetStalkerActive(false);      // keep the (new) hunter out of the checkpoint / boss tests
 
         // ---------- 8. checkpoint ----------
         Log("");
@@ -531,7 +607,19 @@ public class AutoTest : MonoBehaviour
         Teleport(LevelLayout.PortalX, 0f);
         yield return Wait(0.8f);
         Check("Entering the active portal completes the level", lm.LevelCompleted && ui.IsLevelCompleteVisible);
+        Check("NEXT LEVEL button is shown (Level2 is in the build)", ui.nextLevelButton != null && ui.nextLevelButton.activeSelf);
         yield return Shot("80_level_complete");
+
+        // ---------- 13. Level 2 template (ready for the team) ----------
+        Log("");
+        Log("== 13. Next level ==");
+        ui.OnNextLevelButton();
+        yield return Wait(2f);
+        LevelManager lm2 = FindObjectOfType<LevelManager>();
+        Check("NEXT LEVEL loads Level2", UnityEngine.SceneManagement.SceneManager.GetActiveScene().name == "Level2");
+        Check("Level2 is set up for fragment #2 (Wild West)", lm2 != null && lm2.fragmentIndex == 1 && lm2.nextScene == "Level3");
+        Check("Fragments carried over: HUD shows 1 / 6", FindObjectOfType<UIManager>().fragmentText.text.Contains("1 / 6"));
+        yield return Shot("90_level2_template");
 
         Log("");
         Log("RESULT: " + passed + " passed, " + failed + " failed");

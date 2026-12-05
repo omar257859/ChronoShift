@@ -104,7 +104,29 @@ TextureImporter:
     mipMapMode: 0
     enableMipMap: 0
     sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
   isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
   textureSettings:
     serializedVersion: 2
     filterMode: 0
@@ -114,9 +136,8 @@ TextureImporter:
     wrapV: 1
     wrapW: 1
   nPOTScale: 0
-  maxTextureSize: 4096
+  lightmap: 0
   compressionQuality: 100
-  textureFormat: 1
   spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 0
@@ -127,11 +148,45 @@ TextureImporter:
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
   alphaIsTransparency: 1
+  spriteTessellationDetail: -1
   textureType: 8
   textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
   platformSettings:
   - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
     maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
@@ -149,14 +204,13 @@ TextureImporter:
       name: DesertScorpion_Down_00
       rect:
         serializedVersion: 2
-        x: 0
+        x: 19
         y: 940
-        width: 157
-        height: 314
+        width: 129
+        height: 177
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.46124032, y: 0.3548022}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -171,14 +225,13 @@ TextureImporter:
       name: DesertScorpion_Down_01
       rect:
         serializedVersion: 2
-        x: 157
+        x: 175
         y: 940
-        width: 157
-        height: 314
+        width: 133
+        height: 178
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4548872, y: 0.35280892}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -193,14 +246,13 @@ TextureImporter:
       name: DesertScorpion_Down_02
       rect:
         serializedVersion: 2
-        x: 314
+        x: 329
         y: 940
-        width: 156
-        height: 314
+        width: 130
+        height: 177
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4846154, y: 0.3548022}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -215,14 +267,13 @@ TextureImporter:
       name: DesertScorpion_Down_03
       rect:
         serializedVersion: 2
-        x: 470
+        x: 482
         y: 940
-        width: 157
-        height: 314
+        width: 130
+        height: 177
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.51153845, y: 0.3548022}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -237,14 +288,13 @@ TextureImporter:
       name: DesertScorpion_Down_04
       rect:
         serializedVersion: 2
-        x: 627
+        x: 632
         y: 940
-        width: 157
-        height: 314
+        width: 144
+        height: 197
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5104167, y: 0.31878167}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -261,12 +311,11 @@ TextureImporter:
         serializedVersion: 2
         x: 784
         y: 940
-        width: 156
-        height: 314
+        width: 152
+        height: 165
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5131579, y: 0.380606}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -281,14 +330,13 @@ TextureImporter:
       name: DesertScorpion_Down_06
       rect:
         serializedVersion: 2
-        x: 940
+        x: 957
         y: 940
-        width: 157
-        height: 314
+        width: 135
+        height: 167
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.45555556, y: 0.37604782}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -303,14 +351,13 @@ TextureImporter:
       name: DesertScorpion_Down_07
       rect:
         serializedVersion: 2
-        x: 1097
+        x: 1099
         y: 940
-        width: 157
-        height: 314
+        width: 147
+        height: 86
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.52040815, y: 0.7302324}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -325,14 +372,13 @@ TextureImporter:
       name: DesertScorpion_Left_00
       rect:
         serializedVersion: 2
-        x: 0
-        y: 627
-        width: 157
-        height: 313
+        x: 10
+        y: 668
+        width: 147
+        height: 165
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4659864, y: 0.13090894}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -347,14 +393,13 @@ TextureImporter:
       name: DesertScorpion_Left_01
       rect:
         serializedVersion: 2
-        x: 157
-        y: 627
-        width: 157
-        height: 313
+        x: 169
+        y: 669
+        width: 145
+        height: 163
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4586207, y: 0.12638022}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -369,14 +414,13 @@ TextureImporter:
       name: DesertScorpion_Left_02
       rect:
         serializedVersion: 2
-        x: 314
-        y: 627
-        width: 156
-        height: 313
+        x: 324
+        y: 665
+        width: 146
+        height: 167
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.46575344, y: 0.14730525}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -391,14 +435,13 @@ TextureImporter:
       name: DesertScorpion_Left_03
       rect:
         serializedVersion: 2
-        x: 470
-        y: 627
-        width: 157
-        height: 313
+        x: 476
+        y: 665
+        width: 151
+        height: 167
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.48013246, y: 0.14730525}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -413,14 +456,13 @@ TextureImporter:
       name: DesertScorpion_Left_04
       rect:
         serializedVersion: 2
-        x: 627
-        y: 627
-        width: 157
-        height: 313
+        x: 631
+        y: 665
+        width: 146
+        height: 184
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.510274, y: 0.13369551}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -436,13 +478,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 784
-        y: 627
-        width: 156
-        height: 313
+        y: 665
+        width: 153
+        height: 162
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.50980395, y: 0.1518517}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -457,14 +498,13 @@ TextureImporter:
       name: DesertScorpion_Left_06
       rect:
         serializedVersion: 2
-        x: 940
-        y: 627
-        width: 157
-        height: 313
+        x: 957
+        y: 666
+        width: 137
+        height: 173
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4489051, y: 0.13641605}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -479,14 +519,13 @@ TextureImporter:
       name: DesertScorpion_Left_07
       rect:
         serializedVersion: 2
-        x: 1097
-        y: 627
-        width: 157
-        height: 313
+        x: 1099
+        y: 651
+        width: 146
+        height: 106
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.52397263, y: 0.3641507}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -501,14 +540,13 @@ TextureImporter:
       name: DesertScorpion_Right_00
       rect:
         serializedVersion: 2
-        x: 0
-        y: 314
-        width: 157
-        height: 313
+        x: 15
+        y: 392
+        width: 142
+        height: 167
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4471831, y: -0.09221553}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -523,14 +561,13 @@ TextureImporter:
       name: DesertScorpion_Right_01
       rect:
         serializedVersion: 2
-        x: 157
-        y: 314
-        width: 157
-        height: 313
+        x: 174
+        y: 390
+        width: 140
+        height: 170
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.43928573, y: -0.07882349}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -545,14 +582,13 @@ TextureImporter:
       name: DesertScorpion_Right_02
       rect:
         serializedVersion: 2
-        x: 314
-        y: 314
-        width: 156
-        height: 313
+        x: 331
+        y: 386
+        width: 139
+        height: 178
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4388489, y: -0.052808955}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -567,14 +603,13 @@ TextureImporter:
       name: DesertScorpion_Right_03
       rect:
         serializedVersion: 2
-        x: 470
-        y: 314
-        width: 157
-        height: 313
+        x: 486
+        y: 390
+        width: 141
+        height: 174
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4432624, y: -0.07701146}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -589,14 +624,13 @@ TextureImporter:
       name: DesertScorpion_Right_04
       rect:
         serializedVersion: 2
-        x: 627
-        y: 314
-        width: 157
-        height: 313
+        x: 645
+        y: 390
+        width: 139
+        height: 185
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4352518, y: -0.0724324}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -611,14 +645,13 @@ TextureImporter:
       name: DesertScorpion_Right_05
       rect:
         serializedVersion: 2
-        x: 784
-        y: 314
-        width: 156
-        height: 313
+        x: 808
+        y: 387
+        width: 132
+        height: 162
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4090909, y: -0.064197496}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -633,14 +666,13 @@ TextureImporter:
       name: DesertScorpion_Right_06
       rect:
         serializedVersion: 2
-        x: 940
-        y: 314
-        width: 157
-        height: 313
+        x: 984
+        y: 368
+        width: 113
+        height: 193
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.30530974, y: 0.044559617}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -656,13 +688,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1097
-        y: 314
-        width: 157
-        height: 313
+        y: 358
+        width: 148
+        height: 120
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5304054, y: 0.15500005}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -677,14 +708,13 @@ TextureImporter:
       name: DesertScorpion_Up_00
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 157
-        height: 314
+        x: 22
+        y: 98
+        width: 131
+        height: 177
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.43129772, y: -0.19887006}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -699,14 +729,13 @@ TextureImporter:
       name: DesertScorpion_Up_01
       rect:
         serializedVersion: 2
-        x: 157
-        y: 0
-        width: 157
-        height: 314
+        x: 177
+        y: 103
+        width: 133
+        height: 172
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.43984962, y: -0.23372093}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -721,14 +750,13 @@ TextureImporter:
       name: DesertScorpion_Up_02
       rect:
         serializedVersion: 2
-        x: 314
-        y: 0
-        width: 156
-        height: 314
+        x: 331
+        y: 99
+        width: 124
+        height: 177
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4919355, y: -0.20451978}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -743,14 +771,13 @@ TextureImporter:
       name: DesertScorpion_Up_03
       rect:
         serializedVersion: 2
-        x: 470
-        y: 0
-        width: 157
-        height: 314
+        x: 483
+        y: 101
+        width: 129
+        height: 173
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.50775194, y: -0.22080925}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -765,14 +792,13 @@ TextureImporter:
       name: DesertScorpion_Up_04
       rect:
         serializedVersion: 2
-        x: 627
-        y: 0
-        width: 157
-        height: 314
+        x: 634
+        y: 100
+        width: 150
+        height: 201
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.47666666, y: -0.18507463}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -787,14 +813,13 @@ TextureImporter:
       name: DesertScorpion_Up_05
       rect:
         serializedVersion: 2
-        x: 784
-        y: 0
-        width: 156
-        height: 314
+        x: 796
+        y: 98
+        width: 144
+        height: 178
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.45833334, y: -0.19775282}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -809,14 +834,13 @@ TextureImporter:
       name: DesertScorpion_Up_06
       rect:
         serializedVersion: 2
-        x: 940
-        y: 0
-        width: 157
-        height: 314
+        x: 957
+        y: 108
+        width: 140
+        height: 166
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.43928573, y: -0.27228916}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -832,13 +856,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1097
-        y: 0
-        width: 157
-        height: 314
+        y: 79
+        width: 148
+        height: 100
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5304054, y: -0.162}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -860,38 +883,41 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      DesertScorpion_Down_00: 21300000
-      DesertScorpion_Down_01: 21300002
-      DesertScorpion_Down_02: 21300004
-      DesertScorpion_Down_03: 21300006
       DesertScorpion_Down_04: 21300008
-      DesertScorpion_Down_05: 21300010
-      DesertScorpion_Down_06: 21300012
       DesertScorpion_Down_07: 21300014
-      DesertScorpion_Left_00: 21300016
-      DesertScorpion_Left_01: 21300018
-      DesertScorpion_Left_02: 21300020
-      DesertScorpion_Left_03: 21300022
-      DesertScorpion_Left_04: 21300024
-      DesertScorpion_Left_05: 21300026
-      DesertScorpion_Left_06: 21300028
-      DesertScorpion_Left_07: 21300030
-      DesertScorpion_Right_00: 21300032
-      DesertScorpion_Right_01: 21300034
-      DesertScorpion_Right_02: 21300036
-      DesertScorpion_Right_03: 21300038
-      DesertScorpion_Right_04: 21300040
       DesertScorpion_Right_05: 21300042
-      DesertScorpion_Right_06: 21300044
-      DesertScorpion_Right_07: 21300046
-      DesertScorpion_Up_00: 21300048
+      DesertScorpion_Down_01: 21300002
+      DesertScorpion_Left_00: 21300016
       DesertScorpion_Up_01: 21300050
-      DesertScorpion_Up_02: 21300052
+      DesertScorpion_Down_00: 21300000
+      DesertScorpion_Down_03: 21300006
+      DesertScorpion_Right_02: 21300036
+      DesertScorpion_Left_02: 21300020
+      DesertScorpion_Left_05: 21300026
       DesertScorpion_Up_03: 21300054
+      DesertScorpion_Left_06: 21300028
+      DesertScorpion_Left_04: 21300024
+      DesertScorpion_Down_05: 21300010
+      DesertScorpion_Right_00: 21300032
+      DesertScorpion_Left_01: 21300018
+      DesertScorpion_Left_07: 21300030
+      DesertScorpion_Down_02: 21300004
+      DesertScorpion_Down_06: 21300012
+      DesertScorpion_Right_06: 21300044
+      DesertScorpion_Right_04: 21300040
+      DesertScorpion_Right_03: 21300038
+      DesertScorpion_Up_02: 21300052
       DesertScorpion_Up_04: 21300056
-      DesertScorpion_Up_05: 21300058
-      DesertScorpion_Up_06: 21300060
       DesertScorpion_Up_07: 21300062
+      DesertScorpion_Up_06: 21300060
+      DesertScorpion_Right_01: 21300034
+      DesertScorpion_Right_07: 21300046
+      DesertScorpion_Left_03: 21300022
+      DesertScorpion_Up_05: 21300058
+      DesertScorpion_Up_00: 21300048
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
   userData: AI-generated ChronoShift character art
   assetBundleName: 
   assetBundleVariant: 

@@ -46,6 +46,16 @@ public class Effects : MonoBehaviour
         }
     }
 
+    // blue afterimage of a character (used while the player dodges)
+    public static void Ghost(SpriteRenderer source, Vector3 position, Vector3 scale)
+    {
+        if (Instance == null || source == null || source.sprite == null) return;
+        GameObject go = Spawn(source.sprite, position, 1f, new Color(0.45f, 0.75f, 1f, 0.55f), 0.25f, Vector2.zero, 0f, 0f, source.sortingOrder - 1);
+        go.transform.localScale = scale;
+        SpriteRenderer sr = go.GetComponent<SpriteRenderer>();
+        sr.flipX = source.flipX;
+    }
+
     static GameObject Spawn(Sprite sprite, Vector3 pos, float size, Color color, float life, Vector2 velocity, float growth, float spin, int order)
     {
         GameObject go = new GameObject("FX");

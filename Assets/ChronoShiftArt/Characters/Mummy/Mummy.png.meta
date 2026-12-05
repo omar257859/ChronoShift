@@ -104,7 +104,29 @@ TextureImporter:
     mipMapMode: 0
     enableMipMap: 0
     sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
   isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
   textureSettings:
     serializedVersion: 2
     filterMode: 0
@@ -114,9 +136,8 @@ TextureImporter:
     wrapV: 1
     wrapW: 1
   nPOTScale: 0
-  maxTextureSize: 4096
+  lightmap: 0
   compressionQuality: 100
-  textureFormat: 1
   spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 0
@@ -127,11 +148,45 @@ TextureImporter:
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
   alphaIsTransparency: 1
+  spriteTessellationDetail: -1
   textureType: 8
   textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
   platformSettings:
   - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
     maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
@@ -149,14 +204,13 @@ TextureImporter:
       name: Mummy_Down_00
       rect:
         serializedVersion: 2
-        x: 0
+        x: 26
         y: 940
-        width: 157
-        height: 314
+        width: 130
+        height: 208
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.40384614, y: 0.301923}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -171,14 +225,13 @@ TextureImporter:
       name: Mummy_Down_01
       rect:
         serializedVersion: 2
-        x: 157
+        x: 186
         y: 940
-        width: 157
-        height: 314
+        width: 119
+        height: 209
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4159664, y: 0.3004784}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -193,14 +246,13 @@ TextureImporter:
       name: Mummy_Down_02
       rect:
         serializedVersion: 2
-        x: 314
+        x: 331
         y: 940
-        width: 156
-        height: 314
+        width: 124
+        height: 209
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4919355, y: 0.3004784}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -215,14 +267,13 @@ TextureImporter:
       name: Mummy_Down_03
       rect:
         serializedVersion: 2
-        x: 470
+        x: 480
         y: 940
-        width: 157
-        height: 314
+        width: 129
+        height: 209
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.53100777, y: 0.3004784}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -237,14 +288,13 @@ TextureImporter:
       name: Mummy_Down_04
       rect:
         serializedVersion: 2
-        x: 627
+        x: 630
         y: 940
-        width: 157
-        height: 314
+        width: 141
+        height: 229
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.535461, y: 0.27423576}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -262,11 +312,10 @@ TextureImporter:
         x: 784
         y: 940
         width: 156
-        height: 314
+        height: 200
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5, y: 0.31399995}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -281,14 +330,13 @@ TextureImporter:
       name: Mummy_Down_06
       rect:
         serializedVersion: 2
-        x: 940
+        x: 943
         y: 940
-        width: 157
-        height: 314
+        width: 154
+        height: 202
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.49025974, y: 0.31089103}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -305,12 +353,11 @@ TextureImporter:
         serializedVersion: 2
         x: 1097
         y: 940
-        width: 157
-        height: 314
+        width: 151
+        height: 108
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.51986754, y: 0.5814814}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -325,14 +372,13 @@ TextureImporter:
       name: Mummy_Left_00
       rect:
         serializedVersion: 2
-        x: 0
-        y: 627
-        width: 157
-        height: 313
+        x: 44
+        y: 660
+        width: 103
+        height: 218
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.33495146, y: 0.13577971}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -347,14 +393,13 @@ TextureImporter:
       name: Mummy_Left_01
       rect:
         serializedVersion: 2
-        x: 157
-        y: 627
-        width: 157
-        height: 313
+        x: 186
+        y: 657
+        width: 122
+        height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4057377, y: 0.14684674}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -369,14 +414,13 @@ TextureImporter:
       name: Mummy_Left_02
       rect:
         serializedVersion: 2
-        x: 314
-        y: 627
-        width: 156
-        height: 313
+        x: 341
+        y: 657
+        width: 121
+        height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4214876, y: 0.14684674}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -391,14 +435,13 @@ TextureImporter:
       name: Mummy_Left_03
       rect:
         serializedVersion: 2
-        x: 470
-        y: 627
-        width: 157
-        height: 313
+        x: 495
+        y: 662
+        width: 118
+        height: 217
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.45338982, y: 0.12718883}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -414,13 +457,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 627
-        y: 627
+        y: 654
         width: 157
-        height: 313
+        height: 236
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5, y: 0.15084736}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -436,13 +478,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 784
-        y: 627
+        y: 660
         width: 156
-        height: 313
+        height: 206
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5, y: 0.1436892}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -457,14 +498,13 @@ TextureImporter:
       name: Mummy_Left_06
       rect:
         serializedVersion: 2
-        x: 940
-        y: 627
-        width: 157
-        height: 313
+        x: 957
+        y: 641
+        width: 140
+        height: 225
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.43928573, y: 0.21599989}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -480,13 +520,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1097
-        y: 627
-        width: 157
-        height: 313
+        y: 638
+        width: 152
+        height: 101
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.51644737, y: 0.51089084}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -501,14 +540,13 @@ TextureImporter:
       name: Mummy_Right_00
       rect:
         serializedVersion: 2
-        x: 0
-        y: 314
-        width: 157
-        height: 313
+        x: 32
+        y: 384
+        width: 106
+        height: 221
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.43867925, y: -0.033484135}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -523,14 +561,13 @@ TextureImporter:
       name: Mummy_Right_01
       rect:
         serializedVersion: 2
-        x: 157
-        y: 314
-        width: 157
-        height: 313
+        x: 166
+        y: 389
+        width: 138
+        height: 218
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5036232, y: -0.056880705}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -545,14 +582,13 @@ TextureImporter:
       name: Mummy_Right_02
       rect:
         serializedVersion: 2
-        x: 314
-        y: 314
-        width: 156
-        height: 313
+        x: 335
+        y: 390
+        width: 119
+        height: 215
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4789916, y: -0.062325552}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -567,14 +603,13 @@ TextureImporter:
       name: Mummy_Right_03
       rect:
         serializedVersion: 2
-        x: 470
-        y: 314
-        width: 157
-        height: 313
+        x: 482
+        y: 397
+        width: 130
+        height: 210
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.51153845, y: -0.09714283}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -589,14 +624,13 @@ TextureImporter:
       name: Mummy_Right_04
       rect:
         serializedVersion: 2
-        x: 627
-        y: 314
-        width: 157
-        height: 313
+        x: 637
+        y: 366
+        width: 144
+        height: 256
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.47569445, y: 0.041406274}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -611,14 +645,13 @@ TextureImporter:
       name: Mummy_Right_05
       rect:
         serializedVersion: 2
-        x: 784
-        y: 314
-        width: 156
-        height: 313
+        x: 786
+        y: 378
+        width: 154
+        height: 218
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4935065, y: -0.00642199}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -634,13 +667,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 940
-        y: 314
+        y: 383
         width: 157
-        height: 313
+        height: 205
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5, y: -0.031219482}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -656,13 +688,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1097
-        y: 314
-        width: 157
-        height: 313
+        y: 350
+        width: 151
+        height: 105
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.51986754, y: 0.2533334}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -677,14 +708,13 @@ TextureImporter:
       name: Mummy_Up_00
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 157
-        height: 314
+        x: 24
+        y: 86
+        width: 132
+        height: 221
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.41287878, y: -0.10497738}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -699,14 +729,13 @@ TextureImporter:
       name: Mummy_Up_01
       rect:
         serializedVersion: 2
-        x: 157
-        y: 0
-        width: 157
-        height: 314
+        x: 178
+        y: 84
+        width: 130
+        height: 226
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.44230768, y: -0.09380531}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -721,14 +750,13 @@ TextureImporter:
       name: Mummy_Up_02
       rect:
         serializedVersion: 2
-        x: 314
-        y: 0
-        width: 156
-        height: 314
+        x: 326
+        y: 83
+        width: 127
+        height: 226
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.51968503, y: -0.08938053}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -743,14 +771,13 @@ TextureImporter:
       name: Mummy_Up_03
       rect:
         serializedVersion: 2
-        x: 470
-        y: 0
-        width: 157
-        height: 314
+        x: 476
+        y: 86
+        width: 134
+        height: 223
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5410448, y: -0.10403588}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -766,13 +793,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 627
-        y: 0
-        width: 157
-        height: 314
+        y: 82
+        width: 144
+        height: 232
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5451389, y: -0.08275862}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -788,13 +814,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 784
-        y: 0
+        y: 89
         width: 156
-        height: 314
+        height: 205
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5, y: -0.12780488}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -809,14 +834,13 @@ TextureImporter:
       name: Mummy_Up_06
       rect:
         serializedVersion: 2
-        x: 940
-        y: 0
-        width: 157
-        height: 314
+        x: 945
+        y: 74
+        width: 152
+        height: 230
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.48355263, y: -0.048695654}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -832,13 +856,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1097
-        y: 0
-        width: 157
-        height: 314
+        y: 66
+        width: 151
+        height: 113
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.51986754, y: -0.028318591}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -860,38 +883,41 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      Mummy_Down_00: 21300000
-      Mummy_Down_01: 21300002
-      Mummy_Down_02: 21300004
-      Mummy_Down_03: 21300006
-      Mummy_Down_04: 21300008
       Mummy_Down_05: 21300010
-      Mummy_Down_06: 21300012
-      Mummy_Down_07: 21300014
-      Mummy_Left_00: 21300016
-      Mummy_Left_01: 21300018
-      Mummy_Left_02: 21300020
-      Mummy_Left_03: 21300022
-      Mummy_Left_04: 21300024
+      Mummy_Down_02: 21300004
+      Mummy_Right_06: 21300044
+      Mummy_Up_03: 21300054
+      Mummy_Down_04: 21300008
       Mummy_Left_05: 21300026
-      Mummy_Left_06: 21300028
-      Mummy_Left_07: 21300030
-      Mummy_Right_00: 21300032
-      Mummy_Right_01: 21300034
+      Mummy_Right_05: 21300042
+      Mummy_Up_01: 21300050
+      Mummy_Left_02: 21300020
+      Mummy_Right_07: 21300046
       Mummy_Right_02: 21300036
       Mummy_Right_03: 21300038
-      Mummy_Right_04: 21300040
-      Mummy_Right_05: 21300042
-      Mummy_Right_06: 21300044
-      Mummy_Right_07: 21300046
+      Mummy_Left_03: 21300022
+      Mummy_Left_07: 21300030
       Mummy_Up_00: 21300048
-      Mummy_Up_01: 21300050
+      Mummy_Down_01: 21300002
+      Mummy_Down_03: 21300006
+      Mummy_Left_01: 21300018
       Mummy_Up_02: 21300052
-      Mummy_Up_03: 21300054
-      Mummy_Up_04: 21300056
-      Mummy_Up_05: 21300058
-      Mummy_Up_06: 21300060
+      Mummy_Down_06: 21300012
+      Mummy_Left_04: 21300024
       Mummy_Up_07: 21300062
+      Mummy_Up_06: 21300060
+      Mummy_Down_07: 21300014
+      Mummy_Right_00: 21300032
+      Mummy_Right_01: 21300034
+      Mummy_Down_00: 21300000
+      Mummy_Right_04: 21300040
+      Mummy_Left_06: 21300028
+      Mummy_Up_04: 21300056
+      Mummy_Left_00: 21300016
+      Mummy_Up_05: 21300058
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
   userData: AI-generated ChronoShift character art
   assetBundleName: 
   assetBundleVariant: 

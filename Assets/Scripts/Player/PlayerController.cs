@@ -67,6 +67,8 @@ public class PlayerController : MonoBehaviour
     private bool wasGrounded = true;
     private float dustTimer;
     private float airTime;
+    private float ghostTimer;
+    private float attackHitTimer = -1f;       // sword wind-up: the hit lands a moment after the key press
 
     public bool IsGrounded { get { return grounded; } }
     public bool IsDodging { get { return dodgeTimer > 0f; } }
@@ -104,12 +106,22 @@ public class PlayerController : MonoBehaviour
             if (dustTimer <= 0f) { Effects.Dust(transform.position, 1, 0.3f); dustTimer = 0.18f; }
         }
 
+        // afterimages while dodging
+        if (dodgeTimer > 0f)
+        {
+            ghostTimer -= Time.deltaTime;
+            if (ghostTimer <= 0f) { Effects.Ghost(sr, visual.position, visual.lossyScale); ghostTimer = 0.04f; }
+        }
+
         squash = Vector2.Lerp(squash, Vector2.one, Time.deltaTime * 12f);
         float bob = running ? Mathf.Abs(Mathf.Sin(Time.time * 16f)) * 0.07f : 0f;
         float tilt = running ? (facingRight ? -4f : 4f) : 0f;
+        bool idle = grounded && !running && attackAnimTimer <= 0f && hurtTimer <= 0f && (stats == null || !stats.isDead);
+        float breath = idle ? Mathf.Sin(Time.time * 2.6f) * 0.018f : 0f;          // breathing while standing
+        if (!grounded) tilt = Mathf.Clamp(-rb.velocity.x * 0.6f, -6f, 6f);         // lean into the jump
 
         visual.localPosition = visualBasePos + new Vector3(0f, bob, 0f);
-        visual.localScale = new Vector3(visualBaseScale.x * squash.x, visualBaseScale.y * squash.y, 1f);
+        visual.localScale = new Vector3(visualBaseScale.x * squash.x, visualBaseScale.y * (squash.y + breath), 1f);
         visual.localRotation = Quaternion.Lerp(visual.localRotation, Quaternion.Euler(0f, 0f, tilt), Time.deltaTime * 10f);
     }
 
@@ -129,6 +141,11 @@ public class PlayerController : MonoBehaviour
         dodgeCooldownTimer -= Time.deltaTime;
         hurtTimer -= Time.deltaTime;
         coyoteTimer = grounded ? 0.1f : coyoteTimer - Time.deltaTime;
+        if (attackHitTimer >= 0f)
+        {
+            attackHitTimer -= Time.deltaTime;
+            if (attackHitTimer < 0f && (stats == null || !stats.isDead)) AttackHit();
+        }
 
         bool control = CanControl();
 
@@ -218,12 +235,17 @@ public class PlayerController : MonoBehaviour
     }
 
     // Sword attack: every enemy inside the box in front of the player loses attackDamage HP
+    // Two animation poses: wind-up (sword raised, 0.07 s) then the strike, when the hit lands.
     void Attack()
     {
         attackCooldownTimer = attackCooldown;
-        attackAnimTimer = 0.25f;
-        AudioManager.Play("sword");
+        attackAnimTimer = 0.32f;
+        attackHitTimer = 0.07f;
+    }
 
+    void AttackHit()
+    {
+        AudioManager.Play("sword");
         Vector2 center = AttackCenter();
         Effects.Slash(center + new Vector2(0f, 0.1f), facingRight);
         squash = new Vector2(1.1f, 0.93f);
@@ -253,7 +275,7 @@ public class PlayerController : MonoBehaviour
         string state;
         if (stats != null && stats.isDead) state = "Death_";
         else if (hurtTimer > 0f) state = "Hurt_";
-        else if (attackAnimTimer > 0f) state = "Attack_";
+        else if (attackAnimTimer > 0f) state = attackHitTimer >= 0f ? "JumpRise_" : "Attack_";   // sword raised, then strike
         else if (!grounded && rb.velocity.y > 0.1f) state = "JumpRise_";
         else if (!grounded && rb.velocity.y < -0.1f) state = "JumpFall_";
         else if (Mathf.Abs(rb.velocity.x) > 0.1f) state = "Run_";
@@ -261,10 +283,10 @@ public class PlayerController : MonoBehaviour
 
         PlayAnim(state + dir);
 
-        // half transparent while dodging (= invulnerable)
+        // half transparent while dodging (= invulnerable), red tint when hurt
         if (sr != null)
         {
-            Color c = sr.color;
+            Color c = hurtTimer > 0f ? new Color(1f, 0.45f, 0.45f) : Color.white;
             c.a = IsDodging ? 0.45f : 1f;
             sr.color = c;
         }
@@ -279,7 +301,7 @@ public class PlayerController : MonoBehaviour
 
     public void ResetState()
     {
-        dodgeTimer = 0f; hurtTimer = 0f; attackAnimTimer = 0f;
+        dodgeTimer = 0f; hurtTimer = 0f; attackAnimTimer = 0f; attackHitTimer = -1f;
         currentAnim = "";
         if (rb != null) rb.velocity = Vector2.zero;
     }

@@ -32,12 +32,12 @@ public static class ChronoShiftBuilder
     static int groundLayer, playerLayer, enemyLayer;
 
     // ====================================================================== menu items
-    [MenuItem("ChronoShift/Build Level 1 + Main Menu", false, 1)]
+    [MenuItem("ChronoShift/Level 1 owner/Rebuild Level 1 + Menus (overwrites!)", false, 1)]
     public static void BuildAllMenu()
     {
         if (!Application.isBatchMode && File.Exists(SceneDir + "Level1.unity"))
         {
-            if (!EditorUtility.DisplayDialog("ChronoShift", "This rebuilds Assets/Scenes/Level1 and MainMenu from scratch.\nManual changes in those two scenes will be lost. Continue?", "Rebuild", "Cancel"))
+            if (!EditorUtility.DisplayDialog("ChronoShift", "This rebuilds Level1, MainMenu and Intro from scratch (Level 1 owner only).\nManual changes in those three scenes will be lost.\nLevel2..Level6 are NOT touched. Continue?", "Rebuild", "Cancel"))
                 return;
         }
         BuildAll();
@@ -47,8 +47,36 @@ public static class ChronoShiftBuilder
     [MenuItem("ChronoShift/Build Windows Game (.exe)", false, 2)]
     public static void BuildPlayerMenu()
     {
+        UpdateBuildSettings();
         BuildPlayer();
         EditorUtility.RevealInFinder("Builds/Windows/ChronoShift.exe");
+    }
+
+    // ---- team tools: safe for everyone, they never overwrite an existing scene ----
+    [MenuItem("ChronoShift/Team/Create Missing Level Scenes (2-6)", false, 20)]
+    public static void CreateMissingLevelsMenu()
+    {
+        Setup();
+        int made = CreateMissingLevelScenes();
+        UpdateBuildSettings();
+        EditorUtility.DisplayDialog("ChronoShift", made == 0 ? "All level scenes already exist. Nothing was changed." : made + " template scene(s) created in Assets/Scenes.", "OK");
+    }
+
+    [MenuItem("ChronoShift/Team/Update Build Settings (scene order)", false, 21)]
+    public static void UpdateBuildSettingsMenu()
+    {
+        UpdateBuildSettings();
+        EditorUtility.DisplayDialog("ChronoShift", "Build Settings: Intro, MainMenu, Level1 ... Level6 (the ones that exist).", "OK");
+    }
+
+    // Intro -> MainMenu -> Level1..Level6 (only the scenes that exist)
+    public static void UpdateBuildSettings()
+    {
+        var list = new List<EditorBuildSettingsScene>();
+        string[] names = { "Intro", "MainMenu", "Level1", "Level2", "Level3", "Level4", "Level5", "Level6" };
+        foreach (string n in names)
+            if (File.Exists(SceneDir + n + ".unity")) list.Add(new EditorBuildSettingsScene(SceneDir + n + ".unity", true));
+        EditorBuildSettings.scenes = list.ToArray();
     }
 
     // command line: Unity.exe -batchmode -executeMethod ChronoShiftBuilder.BatchBuild
@@ -74,12 +102,8 @@ public static class ChronoShiftBuilder
         BuildIntro();
         BuildMainMenu();
         BuildLevel1();
-        EditorBuildSettings.scenes = new[]
-        {
-            new EditorBuildSettingsScene(SceneDir + "Intro.unity", true),
-            new EditorBuildSettingsScene(SceneDir + "MainMenu.unity", true),
-            new EditorBuildSettingsScene(SceneDir + "Level1.unity", true),
-        };
+        CreateMissingLevelScenes();     // Level2..Level6 templates, only if they do not exist yet
+        UpdateBuildSettings();
         AssetDatabase.SaveAssets();
         Debug.Log("ChronoShift: Level 1 built.");
     }
@@ -93,7 +117,7 @@ public static class ChronoShiftBuilder
         PlayerSettings.resizableWindow = true;
         var options = new BuildPlayerOptions
         {
-            scenes = new[] { SceneDir + "Intro.unity", SceneDir + "MainMenu.unity", SceneDir + "Level1.unity" },
+            scenes = Array.ConvertAll(EditorBuildSettings.scenes, s => s.path),
             locationPathName = "Builds/Windows/ChronoShift.exe",
             target = BuildTarget.StandaloneWindows64,
             options = BuildOptions.None
@@ -134,6 +158,9 @@ public static class ChronoShiftBuilder
         ImportSprite(Gen + "GoldLaser.png", 100, FilterMode.Bilinear);
         ImportSprite(Gen + "Glow.png", 64, FilterMode.Bilinear);
         ImportSprite(Gen + "SwordSlash.png", 100, FilterMode.Bilinear);
+
+        // cut stray pieces of neighbour frames out of the character sheets (keeps names, IDs and pivots)
+        SpriteSheetCleaner.CleanAll();
 
         noFriction = AssetDatabase.LoadAssetAtPath<PhysicsMaterial2D>("Assets/Materials/NoFriction.physicsMaterial2D");
         if (noFriction == null)
@@ -242,6 +269,7 @@ public static class ChronoShiftBuilder
     }
 
     // ====================================================================== prefabs
+    static GameObject stalkerPrefab;
     static GameObject playerPrefab, mummyPrefab, scorpionPrefab, bossPrefab, dartPrefab, laserPrefab, dartLauncherPrefab, spikesPrefab;
 
     static void BuildPrefabs()
@@ -284,6 +312,22 @@ public static class ChronoShiftBuilder
             e.attackWindup = 0.5f; e.attackRecovery = 0.8f; e.attackCooldown = 1.2f; e.damage = 10;
         });
 
+        // --- the Cursed Mummy: hunts the player through the whole level until it is killed ---
+        stalkerPrefab = BuildEnemy<StalkerEnemy>("Mummy", "Cursed Mummy", 2.45f, 0.45f, 75, e =>
+        {
+            e.maxSpeed = 3.4f; e.chaseSpeed = 3.4f; e.attackRange = 1.3f; e.detectRange = 999f;
+            e.attackWindup = 0.4f; e.attackRecovery = 0.6f; e.attackCooldown = 1.0f; e.damage = 10;
+            e.groundMask = 1 << groundLayer;
+            e.activateX = LevelLayout.StalkerActivateX;
+            // dark purple aura + red eyes so it looks different from the normal mummies
+            var aura = MakeSprite("Cursed Aura", e.transform, Gs("Glow.png"), new Vector3(0f, 1.2f, 0f), 1f, OrderEnemy - 1);
+            aura.transform.localScale = new Vector3(2.4f, 3.2f, 1f);
+            aura.color = new Color(0.45f, 0.1f, 0.6f, 0.55f);
+            var eyes = MakeSprite("Red Eyes", e.transform, Gs("Glow.png"), new Vector3(0.05f, 2.05f, 0f), 1f, OrderEnemy + 1);
+            eyes.transform.localScale = new Vector3(0.6f, 0.3f, 1f);
+            eyes.color = new Color(1f, 0.15f, 0.1f, 0.9f);
+        }, "CursedMummy");
+
         // --- boss ---
         var bossIdle = SpriteNamed(Chars + "CursedPharaoh/CursedPharaoh.png", "CursedPharaoh_Right_00");
         var bossCtrl = AssetDatabase.LoadAssetAtPath<RuntimeAnimatorController>(Chars + "CursedPharaoh/CursedPharaoh.controller");
@@ -292,6 +336,7 @@ public static class ChronoShiftBuilder
         var bhp = boss.AddComponent<EnemyHealth>();
         bhp.displayName = "Cursed Pharaoh"; bhp.maxHealth = 200; bhp.health = 200; bhp.destroyOnDeath = false; bhp.knockbackForce = 0f;
         AddContactHitbox(boss, 2.8f, 0.4f);
+        boss.AddComponent<SpriteJuice>().visual = boss.transform.Find("Visual");
         var bossAi = boss.AddComponent<CursedPharaohBoss>();
         bossAi.laserPrefab = laserPrefab;
         bossAi.contactDamage = 10;
@@ -397,7 +442,7 @@ public static class ChronoShiftBuilder
         box.offset = body.offset;
     }
 
-    static GameObject BuildEnemy<T>(string sheet, string displayName, float height, float widthFactor, int hp, Action<T> setup) where T : EnemyController
+    static GameObject BuildEnemy<T>(string sheet, string displayName, float height, float widthFactor, int hp, Action<T> setup, string prefabName = null) where T : EnemyController
     {
         var idle = SpriteNamed(Chars + sheet + "/" + sheet + ".png", sheet + "_Right_00");
         var ctrl = AssetDatabase.LoadAssetAtPath<RuntimeAnimatorController>(Chars + sheet + "/" + sheet + ".controller");
@@ -423,7 +468,8 @@ public static class ChronoShiftBuilder
         ai.anim = go.GetComponentInChildren<Animator>();
         ai.sr = go.GetComponentInChildren<SpriteRenderer>();
         setup(ai);
-        return SavePrefab(go, sheet);
+        go.AddComponent<SpriteJuice>().visual = go.transform.Find("Visual");   // breathing, walk bounce, hit squash, death fade
+        return SavePrefab(go, prefabName ?? sheet);
     }
 
     // ====================================================================== LEVEL 1
@@ -505,6 +551,12 @@ public static class ChronoShiftBuilder
         PlaceEnemy(mummyPrefab, enemyRoot, "Mummy_1", LevelLayout.Mummy1);
         PlaceEnemy(scorpionPrefab, enemyRoot, "Scorpion_2", LevelLayout.Scorpion2);
         PlaceEnemy(mummyPrefab, enemyRoot, "Mummy_2", LevelLayout.Mummy2);
+        var stalker = (GameObject)PrefabUtility.InstantiatePrefab(stalkerPrefab, enemyRoot);
+        stalker.name = "Cursed Mummy (hunter)";
+        stalker.transform.position = new Vector3(LevelLayout.StalkerX, 0.05f, 0f);
+
+        // ---------- the Time Keeper NPC (story at the start) ----------
+        BuildTimeKeeper(level);
 
         // ---------- boss area ----------
         var bossArea = Obj("Boss Area", level, Vector3.zero).transform;
@@ -546,7 +598,15 @@ public static class ChronoShiftBuilder
         // ---------- managers ----------
         var managers = new GameObject("Managers").transform;
         var lm = Obj("LevelManager", managers, Vector3.zero).AddComponent<LevelManager>();
-        lm.boss = boss.GetComponent<CursedPharaohBoss>();
+        lm.boss = boss;
+        lm.fragmentIndex = 0;
+        lm.nextScene = "Level2";
+        lm.levelTitle = "LEVEL 1  -  ANCIENT EGYPT";
+        lm.levelStory = "The boy wakes up near the pyramids, wearing Egyptian clothes. The damaged Chrono Device beside him has six empty sockets.\n\n" +
+                        "OBJECTIVE: follow the Chrono Device signal to the temple, defeat the Cursed Pharaoh and recover the first fragment.\n\n" +
+                        "Talk to the Time Keeper first. Watch out for scorpions, mummies, spikes, darts, the saw and the crusher.";
+        lm.bossIntroMessage = "THE CURSED PHARAOH AWAKENS!\nStay out of his staff range and strike after each attack.";
+        lm.fragmentHintMessage = "The Cursed Pharaoh is defeated!\nThe Chrono Device fragment fell in front of the temple steps - grab it!";
         lm.arenaGate = gate;
         lm.fragment = fragment;
         lm.portal = portal;
@@ -812,7 +872,7 @@ public static class ChronoShiftBuilder
         float[] palms = { -3f, 20.5f, 33.5f, 57.5f, 86f, 99.5f, 118f };
         for (int i = 0; i < palms.Length; i++)
             SpriteOnGround("Palm " + i, Obj("Palm " + i, deco, new Vector3(palms[i], -0.05f, 0f)).transform, i % 2 == 0 ? palm : palm2, i % 2 == 0 ? 0.75f : 1.1f, 10);
-        float[] pillars = { 4f, 45.5f, 67f, 102.5f };
+        float[] pillars = { 7.5f, 45.5f, 67f, 102.5f };
         for (int i = 0; i < pillars.Length; i++)
             SpriteOnGround("Pillar " + i, Obj("Pillar " + i, deco, new Vector3(pillars[i], -0.05f, 0f)).transform, pillar, 0.6f, 9);
         float[] obelisks = { 128.5f, 146f };
@@ -949,7 +1009,7 @@ public static class ChronoShiftBuilder
     }
 
     // ====================================================================== Level UI
-    static void BuildLevelUI(PlayerStats player)
+    static void BuildLevelUI(PlayerStats player, int levelNumber = 1)
     {
         var canvas = MakeCanvas("Canvas (UI)");
         var ui = canvas.gameObject.AddComponent<UIManager>();
@@ -1014,18 +1074,78 @@ public static class ChronoShiftBuilder
 
         // ---- level complete ----
         ui.levelCompletePanel = Panel("Level Complete Panel", canvas, out box, new Vector2(1100f, 680f));
-        Txt("Title", box, "LEVEL 1 COMPLETE", 76, Gold, TextAnchor.MiddleCenter, TC, new Vector2(0f, -50f), new Vector2(1060f, 100f), true);
+        Txt("Title", box, "LEVEL " + levelNumber + " COMPLETE", 76, Gold, TextAnchor.MiddleCenter, TC, new Vector2(0f, -50f), new Vector2(1060f, 100f), true);
         Img("Fragment", box, Color.white, TC, new Vector2(0f, -160f), new Vector2(110f, 110f), Gs("ChronoFragment.png"));
         ui.levelCompleteBody = Txt("Body", box, "", 34, Color.white, TextAnchor.UpperCenter, TC, new Vector2(0f, -290f), new Vector2(1000f, 250f));
-        var again = Btn("Play Again Button", box, "PLAY AGAIN", NavyLight, BC, new Vector2(-240f, 45f), new Vector2(420f, 90f));
+        var again = Btn("Play Again Button", box, "PLAY AGAIN", NavyLight, BC, new Vector2(-350f, 45f), new Vector2(320f, 90f), 36);
         UnityEventTools.AddPersistentListener(again.onClick, ui.OnPlayAgainButton);
-        var menu2 = Btn("Main Menu Button", box, "MAIN MENU", RedBtn, BC, new Vector2(240f, 45f), new Vector2(420f, 90f));
+        var menu2 = Btn("Main Menu Button", box, "MAIN MENU", NavyLight, BC, new Vector2(0f, 45f), new Vector2(320f, 90f), 36);
         UnityEventTools.AddPersistentListener(menu2.onClick, ui.OnMainMenuButton);
+        var nextBtn = Btn("Next Level Button", box, "NEXT LEVEL", RedBtn, BC, new Vector2(350f, 45f), new Vector2(320f, 90f), 36);
+        UnityEventTools.AddPersistentListener(nextBtn.onClick, ui.OnNextLevelButton);
+        ui.nextLevelButton = nextBtn.gameObject;
+
+        // ---- NPC dialogue box ----
+        BuildDialogueUI(canvas);
 
         // ---- inventory + pause ----
         var inv = BuildInventory(canvas);
         var pause = BuildPause(canvas, inv);
         inv.pauseMenu = pause;
+    }
+
+    // NPC conversation box at the bottom of the screen: portrait, name, typed text
+    static void BuildDialogueUI(Transform canvas)
+    {
+        var d = canvas.gameObject.AddComponent<DialogueUI>();
+        // at the TOP of the screen, so the NPC and the player stay visible while they talk
+        var inner = Framed("Dialogue Panel", canvas, new Vector2(0.5f, 1f), new Vector2(0f, -150f), new Vector2(1560f, 270f), Gold, Navy, 5f);
+        d.panel = inner.transform.parent.gameObject;
+        var pf = Img("Portrait Frame", inner.transform, Gold, new Vector2(0f, 0.5f), new Vector2(24f, 0f), new Vector2(220f, 220f));
+        StretchImg("Inner", pf.transform, new Color(0.09f, 0.12f, 0.3f), 4f);
+        d.portrait = Img("Portrait", pf.transform, Color.white, new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(190f, 205f), Gs("Glow.png"));
+        d.speakerText = Txt("Speaker", inner.transform, "TIME KEEPER", 40, Gold, TextAnchor.MiddleLeft, new Vector2(0f, 1f), new Vector2(272f, -22f), new Vector2(900f, 56f), true);
+        d.bodyText = Txt("Text", inner.transform, "", 34, Color.white, TextAnchor.UpperLeft, new Vector2(0f, 1f), new Vector2(272f, -86f), new Vector2(1240f, 150f));
+        d.continueText = Txt("Continue", inner.transform, "SPACE  >", 26, Color.white, TextAnchor.LowerRight, new Vector2(1f, 0f), new Vector2(-26f, 16f), new Vector2(400f, 40f));
+    }
+
+    // The Time Keeper: a ghost of the boy from the present (Player sheet = the boy in his modern clothes)
+    static void BuildTimeKeeper(Transform parent)
+    {
+        var idle = SpriteNamed(Chars + "Player/Player.png", "Player_Right_00");
+        var ctrl = AssetDatabase.LoadAssetAtPath<RuntimeAnimatorController>(Chars + "Player/Player.controller");
+        Rect b = OpaqueBounds(idle);
+        float scale = 1.9f / b.height;
+        var root = Obj("Time Keeper (NPC)", parent, new Vector3(LevelLayout.NpcX, 0.25f, 0f));
+        var glow = MakeSprite("Glow", root.transform, Gs("Glow.png"), new Vector3(0f, 1.0f, 0f), 2.6f, OrderEnemy - 2);
+        glow.color = new Color(0.55f, 0.95f, 1f, 0.3f);
+        var visual = Obj("Visual", root.transform, new Vector3(-b.center.x * scale, -b.yMin * scale, 0f));
+        visual.transform.localScale = new Vector3(scale, scale, 1f);
+        var sr = visual.AddComponent<SpriteRenderer>();
+        sr.sprite = idle;
+        sr.sortingOrder = OrderEnemy - 1;
+        sr.color = new Color(0.6f, 0.88f, 1f, 0.85f);        // ghostly blue
+        var anim = visual.AddComponent<Animator>();
+        anim.runtimeAnimatorController = ctrl;
+        anim.updateMode = AnimatorUpdateMode.UnscaledTime;
+        var npc = root.AddComponent<NPCDialogue>();
+        npc.npcName = "Time Keeper";
+        npc.npcPortrait = SpriteNamed(Chars + "Player/Player.png", "Player_Down_00");
+        npc.playerPortrait = SpriteNamed(BoyPath + "Pharaohs_Outfit.png", "Boy_Pharaohs_Down_00");
+        npc.anim = anim;
+        npc.visual = visual.transform;
+        npc.glow = glow;
+        npc.lines = new[]
+        {
+            "Easy there, traveler... You are not dreaming. Well - not exactly.",
+            "I am the Time Keeper. That strange game you started in your room has pulled you inside it.",
+            "BOY: Inside the game?! How do I get out of here?",
+            "To escape this game, you must pass through SIX levels: Ancient Egypt, the Wild West, the Roman Empire, the Samurai Era, the Viking Era and the Cyberpunk Future.",
+            "In every level a powerful guardian protects one fragment of the Chrono Device. Defeat the guardian and collect its fragment.",
+            "Bring all SIX fragments back to the Chrono Device. When it is whole again, it will open a portal home - and you will get your life back.",
+            "Your first fragment is here in Egypt, guarded by the Cursed Pharaoh at his temple. Head east... and beware: something in the sand is already awake.",
+            "BOY: Six levels, six fragments... OK. Let's go home!"
+        };
     }
 
     static PauseMenu BuildPause(Transform canvas, InventoryUI inv)
@@ -1136,6 +1256,145 @@ public static class ChronoShiftBuilder
         Txt("Text", row, text, 32, Color.white, TextAnchor.MiddleLeft, new Vector2(0f, 0.5f), new Vector2(90f, 0f), new Vector2(320f, 70f));
     }
 
+    // ====================================================================== LEVEL TEMPLATES (2-6) for the team
+    struct EraInfo
+    {
+        public string era, folder, story; public Color sky, ground;
+        public EraInfo(string era, string folder, Color sky, Color ground, string story) { this.era = era; this.folder = folder; this.sky = sky; this.ground = ground; this.story = story; }
+    }
+
+    // GDD order: Egypt, Wild West, Roman Empire, Samurai, Vikings, Cyberpunk (GameProgress.EraNames)
+    static readonly EraInfo[] Eras =
+    {
+        new EraInfo("ANCIENT EGYPT", "Level1_AncientEgypt", Color.cyan, Color.yellow, ""),
+        new EraInfo("WILD WEST", "Level2_WildWest", new Color(0.95f, 0.72f, 0.45f), new Color(0.55f, 0.36f, 0.2f),
+            "Enemies: Outlaw Cowboy (pistol from range) and Desert Snake (bites on contact).\nTraps: wooden platforms, bear traps, dynamite, spiked log.\nBoss: the Corrupt Sheriff on his horse - holds the 2nd fragment."),
+        new EraInfo("ROMAN EMPIRE", "Level3_RomanEmpire", new Color(0.62f, 0.78f, 0.95f), new Color(0.6f, 0.58f, 0.55f),
+            "Enemies: Roman Legionary (sword) and Roman Spearman (longer reach).\nTraps: stone platforms, arena spikes, iron saw, crusher, spear launcher.\nBoss: the Arena Champion in the Colosseum - holds the 3rd fragment."),
+        new EraInfo("SAMURAI ERA", "Level4_Samurai", new Color(0.95f, 0.75f, 0.8f), new Color(0.35f, 0.45f, 0.25f),
+            "Enemies: Rogue Samurai (katana) and Ninja Scout (throws shurikens).\nTraps: narrow wooden blocks, bamboo spikes, shuriken saw, crusher, arrow launcher.\nBoss: the Shadow Samurai in the castle courtyard - holds the 4th fragment."),
+        new EraInfo("VIKING ERA", "Level5_Vikings", new Color(0.78f, 0.86f, 0.95f), new Color(0.88f, 0.92f, 0.96f),
+            "Enemies: Viking Warrior (axe) and Viking Wolf (bites).\nTraps: snowy platforms, wooden spikes, swinging axes, falling rocks.\nBoss: the Viking Warlord in his fortress - holds the 5th fragment."),
+        new EraInfo("CYBERPUNK FUTURE", "Level6_Cyberpunk", new Color(0.12f, 0.08f, 0.22f), new Color(0.25f, 0.25f, 0.32f),
+            "Enemies: Cyberpunk Soldier (electric baton) and Security Drone (energy shots).\nTraps: metal platforms, electric spikes, neon saw, hydraulic crusher, laser emitter.\nBoss: the Rogue Cyber Commander in the laboratory - holds the 6th and final fragment."),
+    };
+
+    // creates Level2..Level6 ONLY if the scene does not exist yet (never overwrites a teammate's work)
+    public static int CreateMissingLevelScenes()
+    {
+        if (playerPrefab == null) playerPrefab = AssetDatabase.LoadAssetAtPath<GameObject>(PrefabDir + "Player.prefab");
+        int made = 0;
+        for (int n = 2; n <= 6; n++)
+        {
+            CreateLevelFolder(n);
+            if (File.Exists(SceneDir + "Level" + n + ".unity")) continue;
+            BuildLevelTemplate(n);
+            made++;
+        }
+        AssetDatabase.Refresh();
+        return made;
+    }
+
+    // Assets/Levels/LevelN_Era/{Scripts,Art,Prefabs,Audio} + README: each teammate keeps their files in their own folder
+    static void CreateLevelFolder(int n)
+    {
+        var e = Eras[n - 1];
+        string root = "Assets/Levels/" + e.folder;
+        foreach (string sub in new[] { "Scripts", "Art", "Prefabs", "Audio" })
+        {
+            Directory.CreateDirectory(root + "/" + sub);
+            string keep = root + "/" + sub + "/.gitkeep";
+            if (!File.Exists(keep)) File.WriteAllText(keep, "");
+        }
+        string readme = root + "/README.md";
+        if (!File.Exists(readme))
+        {
+            File.WriteAllText(readme,
+                "# Level " + n + " - " + e.era + "\n\n" +
+                "Scene: `Assets/Scenes/Level" + n + ".unity` (fragment index " + (n - 1) + ").\n\n" +
+                "## From the GDD\n\n" + e.story.Replace("\n", "\n\n") + "\n\n" +
+                "## Rules\n\n" +
+                "- Put ALL your new files in this folder (Scripts, Art, Prefabs, Audio). Do not edit other levels' folders.\n" +
+                "- Your scene is `Level" + n + "`. Only you edit it.\n" +
+                "- Reuse the shared scripts in `Assets/Scripts` (PlayerController, EnemyController, EnemyHealth, Hazard, LevelManager, ...).\n" +
+                "  If you need to CHANGE a shared script, tell the group first.\n" +
+                "- Your boss script must implement `IBoss` (Activate, ResetBoss) and call `FindObjectOfType<LevelManager>().BossDefeated()` when it dies.\n" +
+                "  Then drag the boss into LevelManager > Boss. The fragment and portal are already set up.\n" +
+                "- Never run `ChronoShift > Level 1 owner > Rebuild ...` (it rebuilds Level 1 and the menus).\n");
+        }
+    }
+
+    // a small playable template: ground, player, camera, UI, fragment + portal at the end
+    static void BuildLevelTemplate(int n)
+    {
+        var e = Eras[n - 1];
+        var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+        const float length = 60f;
+
+        var camGo = new GameObject("Main Camera");
+        camGo.tag = "MainCamera";
+        var cam = camGo.AddComponent<Camera>();
+        cam.orthographic = true;
+        cam.orthographicSize = 5f;
+        cam.clearFlags = CameraClearFlags.SolidColor;
+        cam.backgroundColor = e.sky;
+        camGo.AddComponent<AudioListener>();
+        camGo.transform.position = new Vector3(3f, 3.4f, -10f);
+        var follow = camGo.AddComponent<CameraFollow>();
+        follow.minX = -6f + 8.9f; follow.maxX = length - 8.9f;
+        follow.minY = 3.4f; follow.maxY = 5.5f;
+
+        var level = new GameObject("Level " + n + " - " + e.era + " (TEMPLATE - replace with your level)").transform;
+        var ground = Obj("Ground (placeholder)", level, new Vector3(length * 0.5f - 3f, 0f, 0f));
+        ground.layer = groundLayer;
+        var box = ground.AddComponent<BoxCollider2D>();
+        box.size = new Vector2(length + 6f, 8f);
+        box.offset = new Vector2(0f, -4f);
+        box.sharedMaterial = noFriction;
+        var gsr = MakeSprite("Ground Sprite", ground.transform, Gs("Pixel.png"), new Vector3(0f, -4f, 0f), 1f, 30);
+        gsr.transform.localScale = new Vector3(length + 6f, 8f, 1f);
+        gsr.color = e.ground;
+        AddWall(level, "Left Boundary", -6f, true);
+        AddWall(level, "Right Boundary", length, true);
+        var drop = Obj("DeadlyDrop", level, new Vector3(length * 0.5f, -4f, 0f));
+        var dbox = drop.AddComponent<BoxCollider2D>();
+        dbox.isTrigger = true; dbox.size = new Vector2(length + 40f, 1f);
+        drop.AddComponent<DeadlyDrop>();
+
+        var area = Obj("Boss Area (add your boss here)", level, Vector3.zero).transform;
+        var fragment = BuildFragment(area);
+        fragment.fragmentIndex = n - 1;
+        fragment.transform.position = new Vector3(length - 10f, 0f, 0f);
+        var portal = BuildPortal(area);
+        portal.transform.position = new Vector3(length - 4f, 0f, 0f);
+
+        var player = (GameObject)PrefabUtility.InstantiatePrefab(playerPrefab);
+        player.transform.position = new Vector3(0f, 0.05f, 0f);
+        follow.Target = player.transform;
+
+        var managers = new GameObject("Managers").transform;
+        var lm = Obj("LevelManager", managers, Vector3.zero).AddComponent<LevelManager>();
+        lm.fragmentIndex = n - 1;
+        lm.nextScene = n < 6 ? "Level" + (n + 1) : "";
+        lm.levelTitle = "LEVEL " + n + "  -  " + e.era;
+        lm.levelStory = "TEMPLATE SCENE - this level is being built by the team.\n\n" + e.story +
+                        "\n\nFor now: walk right, take the fragment and enter the portal.";
+        lm.bossIntroMessage = "THE GUARDIAN AWAKENS!";
+        lm.fragmentHintMessage = "The guardian is defeated! Grab the Chrono Device fragment!";
+        lm.fragment = fragment;
+        lm.portal = portal;
+        lm.cameraFollow = follow;
+        var am = Obj("AudioManager", managers, Vector3.zero).AddComponent<AudioManager>();
+        am.swordSound = AssetDatabase.LoadAssetAtPath<AudioClip>("Assets/Audio/Sword_Slice.mp3");
+        var fx = Obj("Effects", managers, Vector3.zero).AddComponent<Effects>();
+        fx.puffSprite = Gs("Glow.png");
+        fx.slashSprite = Gs("SwordSlash.png");
+
+        BuildLevelUI(player.GetComponent<PlayerStats>(), n);
+        EditorSceneManager.SaveScene(scene, SceneDir + "Level" + n + ".unity");
+        Debug.Log("ChronoShift: template Level" + n + " created");
+    }
+
     // ====================================================================== MAIN MENU
     static void BuildMainMenu()
     {
@@ -1171,6 +1430,14 @@ public static class ChronoShiftBuilder
         var quit = Btn("Quit Button", menu, "QUIT", NavyLight, C, new Vector2(0f, -305f), new Vector2(520f, 80f), 36);
         UnityEventTools.AddPersistentListener(quit.onClick, mm.Quit);
         mm.progressText = Txt("Progress", menu, "Chrono Device fragments: 0 / 6", 34, Gold, TextAnchor.MiddleCenter, BC, new Vector2(0f, 40f), new Vector2(900f, 50f), true);
+
+        // level select: 1..6 (handy for the team to test their own level)
+        Txt("Levels Label", menu, "LEVELS", 28, Color.white, TextAnchor.MiddleRight, C, new Vector2(-420f, 112f), new Vector2(200f, 50f), true);
+        for (int i = 0; i < 6; i++)
+        {
+            var lb = Btn("Level " + (i + 1) + " Button", menu, (i + 1).ToString(), i == 0 ? RedBtn : NavyLight, C, new Vector2(-262f + i * 105f, 112f), new Vector2(88f, 64f), 34);
+            UnityEventTools.AddIntPersistentListener(lb.onClick, mm.LoadLevel, i + 1);
+        }
 
         EditorSceneManager.SaveScene(scene, SceneDir + "MainMenu.unity");
     }

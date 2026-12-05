@@ -26,7 +26,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2795087174997338979}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.17737557, y: 0.5130317, z: 0}
+  m_LocalPosition: {x: -0.17737557, y: 0.5130318, z: 0}
   m_LocalScale: {x: 1.6217195, y: 1.6217195, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -79,7 +79,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1.2265625, y: 2.4453125}
+  m_Size: {x: 1.015625, y: 1.7734375}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -175,6 +175,7 @@ GameObject:
   - component: {fileID: 7949054672185402779}
   - component: {fileID: 8963069888313844727}
   - component: {fileID: 6841498061461712261}
+  - component: {fileID: 2303210671713823606}
   - component: {fileID: 5850435576649207842}
   m_Layer: 8
   m_Name: CursedPharaoh
@@ -269,6 +270,21 @@ MonoBehaviour:
   healthBarRoot: {fileID: 0}
   healthBarFill: {fileID: 0}
   hurtTimer: 0
+--- !u!114 &2303210671713823606
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5680896139004989421}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a9ec7ebdf2d8644483ee000f36e5815, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  visual: {fileID: 6012470815740901077}
+  walkBob: 0.06
+  breathe: 0.02
 --- !u!114 &5850435576649207842
 MonoBehaviour:
   m_ObjectHideFlags: 0

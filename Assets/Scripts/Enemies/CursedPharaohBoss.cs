@@ -10,7 +10,7 @@ using UnityEngine;
 //  * Under 50% HP he gets angry: moves faster, recovers faster and fires two bolts.
 [RequireComponent(typeof(Rigidbody2D))]
 [RequireComponent(typeof(EnemyHealth))]
-public class CursedPharaohBoss : MonoBehaviour
+public class CursedPharaohBoss : MonoBehaviour, IBoss
 {
     [Header("Stats")]
     public int staffDamage = 20;          //flowchart: "Boss hit: player -20 HP"
@@ -222,7 +222,7 @@ public class CursedPharaohBoss : MonoBehaviour
     {
         isActive = false;
         LevelManager lm = FindObjectOfType<LevelManager>();
-        if (lm != null) lm.BossDefeated(this);
+        if (lm != null) lm.BossDefeated();
     }
 
     // touching the Pharaoh hurts (trigger collider on a child)

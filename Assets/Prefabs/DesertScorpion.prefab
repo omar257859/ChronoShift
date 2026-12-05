@@ -110,7 +110,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1620970493303326766}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.05869565, y: -0.21999998, z: 0}
+  m_LocalPosition: {x: -0.05869565, y: -0.21999995, z: 0}
   m_LocalScale: {x: 0.8347826, y: 0.8347826, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -163,7 +163,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1.2265625, y: 2.4453125}
+  m_Size: {x: 1.109375, y: 1.3046875}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -293,6 +293,7 @@ GameObject:
   - component: {fileID: 1560923834740947866}
   - component: {fileID: 5957610314715204280}
   - component: {fileID: 8007982600152188842}
+  - component: {fileID: 300187141817609503}
   m_Layer: 8
   m_Name: DesertScorpion
   m_TagString: Enemy
@@ -413,6 +414,21 @@ MonoBehaviour:
   anim: {fileID: 2541484196724821561}
   sr: {fileID: 6779842022397663473}
   lungeSpeed: 5
+--- !u!114 &300187141817609503
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6344096049635580525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a9ec7ebdf2d8644483ee000f36e5815, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  visual: {fileID: 3705415688434237439}
+  walkBob: 0.06
+  breathe: 0.02
 --- !u!1 &7148901982293466712
 GameObject:
   m_ObjectHideFlags: 0

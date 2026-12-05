@@ -99,10 +99,12 @@ public class UIManager : MonoBehaviour
         return (storyPanel != null && storyPanel.activeSelf)
             || (gameOverPanel != null && gameOverPanel.activeSelf)
             || (levelCompletePanel != null && levelCompletePanel.activeSelf)
-            || Time.frameCount - storyClosedFrame < 2;
+            || Time.frameCount - storyClosedFrame < 2
+            || DialogueUI.BlocksInput;
     }
 
-    public bool IsStoryOpen { get { return storyPanel != null && storyPanel.activeSelf; } }
+    // story panel OR an NPC conversation (pause and inventory stay closed meanwhile)
+    public bool IsStoryOpen { get { return (storyPanel != null && storyPanel.activeSelf) || DialogueUI.IsOpen; } }
     public bool IsEndScreenOpen
     {
         get
@@ -188,9 +190,26 @@ public class UIManager : MonoBehaviour
     // ---------------- Level Complete ----------------
     public void ShowLevelComplete(int deaths)
     {
-        levelCompleteBody.text = "Ancient Egypt is complete!\n\nChrono Device fragments: " + GameProgress.FragmentCount() + " / 6\n" +
-                                 "Retries used: " + deaths + "\n\nThe portal is taking you to the WILD WEST...\n(Level 2 is the next part of the project)";
+        LevelManager lm = FindObjectOfType<LevelManager>();
+        string era = lm != null ? lm.EraName : "THIS ERA";
+        string next = lm != null ? lm.NextEraName : "THE NEXT ERA";
+        string where = lm != null && lm.HasNextLevel
+            ? "The portal is taking you to the " + next + "..."
+            : (GameProgress.FragmentCount() >= 6 ? "All six fragments! The Chrono Device can take you HOME."
+                                                  : "The " + next + " level is not in the game yet.");
+        levelCompleteBody.text = era + " is complete!\n\nChrono Device fragments: " + GameProgress.FragmentCount() + " / 6\n" +
+                                 "Retries used: " + deaths + "\n\n" + where;
+        if (nextLevelButton != null) nextLevelButton.SetActive(lm != null && lm.HasNextLevel);
         levelCompletePanel.SetActive(true);
+    }
+
+    [Header("Level Complete buttons")]
+    public GameObject nextLevelButton;
+
+    public void OnNextLevelButton()
+    {
+        AudioManager.Play("click");
+        FindObjectOfType<LevelManager>().GoToNextLevel();
     }
 
     public bool IsLevelCompleteVisible { get { return levelCompletePanel != null && levelCompletePanel.activeSelf; } }

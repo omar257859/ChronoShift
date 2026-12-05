@@ -104,7 +104,29 @@ TextureImporter:
     mipMapMode: 0
     enableMipMap: 0
     sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
   isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
   textureSettings:
     serializedVersion: 2
     filterMode: 0
@@ -114,9 +136,8 @@ TextureImporter:
     wrapV: 1
     wrapW: 1
   nPOTScale: 0
-  maxTextureSize: 4096
+  lightmap: 0
   compressionQuality: 100
-  textureFormat: 1
   spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 0
@@ -127,11 +148,45 @@ TextureImporter:
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
   alphaIsTransparency: 1
+  spriteTessellationDetail: -1
   textureType: 8
   textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
   platformSettings:
   - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
     maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
@@ -149,14 +204,13 @@ TextureImporter:
       name: Player_Down_00
       rect:
         serializedVersion: 2
-        x: 0
+        x: 11
         y: 940
-        width: 157
-        height: 314
+        width: 119
+        height: 176
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5672269, y: 0.3568181}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -171,14 +225,13 @@ TextureImporter:
       name: Player_Down_01
       rect:
         serializedVersion: 2
-        x: 157
+        x: 178
         y: 940
-        width: 157
-        height: 314
+        width: 107
+        height: 176
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5373832, y: 0.3568181}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -193,14 +246,13 @@ TextureImporter:
       name: Player_Down_02
       rect:
         serializedVersion: 2
-        x: 314
+        x: 331
         y: 940
-        width: 156
-        height: 314
+        width: 112
+        height: 176
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.54464287, y: 0.3568181}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -215,14 +267,13 @@ TextureImporter:
       name: Player_Down_03
       rect:
         serializedVersion: 2
-        x: 470
+        x: 485
         y: 940
-        width: 157
-        height: 314
+        width: 115
+        height: 176
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5521739, y: 0.3568181}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -237,14 +288,13 @@ TextureImporter:
       name: Player_Down_04
       rect:
         serializedVersion: 2
-        x: 627
+        x: 636
         y: 940
-        width: 157
-        height: 314
+        width: 128
+        height: 208
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.54296875, y: 0.301923}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -259,14 +309,13 @@ TextureImporter:
       name: Player_Down_05
       rect:
         serializedVersion: 2
-        x: 784
+        x: 786
         y: 940
-        width: 156
-        height: 314
+        width: 154
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4935065, y: 0.39999992}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -281,14 +330,13 @@ TextureImporter:
       name: Player_Down_06
       rect:
         serializedVersion: 2
-        x: 940
+        x: 961
         y: 940
-        width: 157
-        height: 314
+        width: 118
+        height: 153
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.48728815, y: 0.41045743}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -303,14 +351,13 @@ TextureImporter:
       name: Player_Down_07
       rect:
         serializedVersion: 2
-        x: 1097
+        x: 1103
         y: 940
-        width: 157
-        height: 314
+        width: 137
+        height: 107
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5291971, y: 0.5869158}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -325,14 +372,13 @@ TextureImporter:
       name: Player_Left_00
       rect:
         serializedVersion: 2
-        x: 0
-        y: 627
-        width: 157
-        height: 313
+        x: 3
+        y: 635
+        width: 120
+        height: 201
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.62916666, y: 0.27164167}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -347,14 +393,13 @@ TextureImporter:
       name: Player_Left_01
       rect:
         serializedVersion: 2
-        x: 157
-        y: 627
-        width: 157
-        height: 313
+        x: 159
+        y: 638
+        width: 132
+        height: 198
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.57954544, y: 0.26060593}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -369,14 +414,13 @@ TextureImporter:
       name: Player_Left_02
       rect:
         serializedVersion: 2
-        x: 314
-        y: 627
-        width: 156
-        height: 313
+        x: 332
+        y: 639
+        width: 111
+        height: 197
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5405405, y: 0.25685266}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -391,14 +435,13 @@ TextureImporter:
       name: Player_Left_03
       rect:
         serializedVersion: 2
-        x: 470
-        y: 627
-        width: 157
-        height: 313
+        x: 478
+        y: 635
+        width: 126
+        height: 201
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5595238, y: 0.27164167}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -413,14 +456,13 @@ TextureImporter:
       name: Player_Left_04
       rect:
         serializedVersion: 2
-        x: 627
-        y: 627
-        width: 157
-        height: 313
+        x: 643
+        y: 631
+        width: 119
+        height: 233
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5252101, y: 0.25150204}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -435,14 +477,13 @@ TextureImporter:
       name: Player_Left_05
       rect:
         serializedVersion: 2
-        x: 784
-        y: 627
-        width: 156
-        height: 313
+        x: 786
+        y: 636
+        width: 154
+        height: 193
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4935065, y: 0.2777201}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -458,13 +499,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 940
-        y: 627
+        y: 629
         width: 157
-        height: 313
+        height: 189
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5, y: 0.32063478}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -480,13 +520,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1097
-        y: 627
+        y: 635
         width: 157
-        height: 313
+        height: 170
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5, y: 0.32117632}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -501,14 +540,13 @@ TextureImporter:
       name: Player_Right_00
       rect:
         serializedVersion: 2
-        x: 0
-        y: 314
-        width: 157
-        height: 313
+        x: 32
+        y: 356
+        width: 113
+        height: 205
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.41150442, y: 0.100487836}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -523,14 +561,13 @@ TextureImporter:
       name: Player_Right_01
       rect:
         serializedVersion: 2
-        x: 157
-        y: 314
-        width: 157
-        height: 313
+        x: 175
+        y: 356
+        width: 128
+        height: 205
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.47265625, y: 0.100487836}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -545,14 +582,13 @@ TextureImporter:
       name: Player_Right_02
       rect:
         serializedVersion: 2
-        x: 314
-        y: 314
-        width: 156
-        height: 313
+        x: 339
+        y: 364
+        width: 106
+        height: 197
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5, y: 0.06395942}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -567,14 +603,13 @@ TextureImporter:
       name: Player_Right_03
       rect:
         serializedVersion: 2
-        x: 470
-        y: 314
-        width: 157
-        height: 313
+        x: 488
+        y: 354
+        width: 129
+        height: 206
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.46899223, y: 0.10970877}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -589,14 +624,13 @@ TextureImporter:
       name: Player_Right_04
       rect:
         serializedVersion: 2
-        x: 627
-        y: 314
-        width: 157
-        height: 313
+        x: 641
+        y: 354
+        width: 139
+        height: 235
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.46402878, y: 0.09617024}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -611,14 +645,13 @@ TextureImporter:
       name: Player_Right_05
       rect:
         serializedVersion: 2
-        x: 784
-        y: 314
-        width: 156
-        height: 313
+        x: 785
+        y: 355
+        width: 155
+        height: 201
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.4967742, y: 0.10746272}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -634,13 +667,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 940
-        y: 314
+        y: 350
         width: 157
-        height: 313
+        height: 197
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5, y: 0.13502541}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -656,13 +688,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1097
-        y: 314
-        width: 157
-        height: 313
+        y: 356
+        width: 153
+        height: 110
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5130719, y: 0.18727279}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -677,14 +708,13 @@ TextureImporter:
       name: Player_Up_00
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 157
-        height: 314
+        x: 30
+        y: 82
+        width: 117
+        height: 196
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.41452992, y: -0.09795919}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -699,14 +729,13 @@ TextureImporter:
       name: Player_Up_01
       rect:
         serializedVersion: 2
-        x: 157
-        y: 0
-        width: 157
-        height: 314
+        x: 186
+        y: 74
+        width: 123
+        height: 202
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.40243903, y: -0.05544555}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -721,14 +750,13 @@ TextureImporter:
       name: Player_Up_02
       rect:
         serializedVersion: 2
-        x: 314
-        y: 0
-        width: 156
-        height: 314
+        x: 343
+        y: 76
+        width: 121
+        height: 202
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.40495867, y: -0.06534654}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -743,14 +771,13 @@ TextureImporter:
       name: Player_Up_03
       rect:
         serializedVersion: 2
-        x: 470
-        y: 0
-        width: 157
-        height: 314
+        x: 498
+        y: 76
+        width: 119
+        height: 202
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.42436975, y: -0.06534654}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -765,14 +792,13 @@ TextureImporter:
       name: Player_Up_04
       rect:
         serializedVersion: 2
-        x: 627
-        y: 0
-        width: 157
-        height: 314
+        x: 651
+        y: 71
+        width: 107
+        height: 243
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.50934577, y: -0.03374486}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -787,14 +813,13 @@ TextureImporter:
       name: Player_Up_05
       rect:
         serializedVersion: 2
-        x: 784
-        y: 0
-        width: 156
-        height: 314
+        x: 807
+        y: 70
+        width: 133
+        height: 190
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.41353384, y: -0.03789474}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -810,13 +835,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 940
-        y: 0
+        y: 80
         width: 157
-        height: 314
+        height: 174
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.5, y: -0.09885058}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -832,13 +856,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1097
-        y: 0
-        width: 157
-        height: 314
+        y: 65
+        width: 152
+        height: 134
       alignment: 9
-      pivot: {x: 0.5, y: 0.2}
+      pivot: {x: 0.51644737, y: -0.016417917}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -860,38 +883,41 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      Player_Down_00: 21300000
-      Player_Down_01: 21300002
-      Player_Down_02: 21300004
-      Player_Down_03: 21300006
-      Player_Down_04: 21300008
+      Player_Up_05: 21300058
       Player_Down_05: 21300010
-      Player_Down_06: 21300012
-      Player_Down_07: 21300014
-      Player_Left_00: 21300016
-      Player_Left_01: 21300018
-      Player_Left_02: 21300020
-      Player_Left_03: 21300022
-      Player_Left_04: 21300024
-      Player_Left_05: 21300026
-      Player_Left_06: 21300028
-      Player_Left_07: 21300030
-      Player_Right_00: 21300032
-      Player_Right_01: 21300034
-      Player_Right_02: 21300036
-      Player_Right_03: 21300038
       Player_Right_04: 21300040
-      Player_Right_05: 21300042
+      Player_Up_02: 21300052
       Player_Right_06: 21300044
       Player_Right_07: 21300046
+      Player_Right_01: 21300034
       Player_Up_00: 21300048
-      Player_Up_01: 21300050
-      Player_Up_02: 21300052
-      Player_Up_03: 21300054
-      Player_Up_04: 21300056
-      Player_Up_05: 21300058
-      Player_Up_06: 21300060
+      Player_Down_01: 21300002
+      Player_Down_07: 21300014
+      Player_Down_06: 21300012
+      Player_Left_03: 21300022
+      Player_Left_05: 21300026
       Player_Up_07: 21300062
+      Player_Down_00: 21300000
+      Player_Right_02: 21300036
+      Player_Down_03: 21300006
+      Player_Down_02: 21300004
+      Player_Right_00: 21300032
+      Player_Up_03: 21300054
+      Player_Right_03: 21300038
+      Player_Up_01: 21300050
+      Player_Left_06: 21300028
+      Player_Left_07: 21300030
+      Player_Left_02: 21300020
+      Player_Left_01: 21300018
+      Player_Up_06: 21300060
+      Player_Left_00: 21300016
+      Player_Up_04: 21300056
+      Player_Left_04: 21300024
+      Player_Right_05: 21300042
+      Player_Down_04: 21300008
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
   userData: AI-generated ChronoShift character art
   assetBundleName: 
   assetBundleVariant: 
