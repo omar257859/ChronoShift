@@ -232,7 +232,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f63b9333c1a3a70499eda9889ff65797, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  video: {fileID: 0}
+  video: {fileID: 32900000, guid: 7f432ac3bd38fa54c9608bc2702935e3, type: 3}
   player: {fileID: 833043718}
   nextScene: MainMenu
   textPanel: {fileID: 305991269}
@@ -662,7 +662,7 @@ MonoBehaviour:
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 10
-    m_MaxSize: 40
+    m_MaxSize: 56
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
