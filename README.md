@@ -1,79 +1,75 @@
-# ChronoShift
+# ChronoShift – Level 6: Vikings, the last level (Omar Nasser)
 
-2D action-adventure platformer (university project). **Unity 2021.3.10f1** — use exactly this version.
+Unity **2021.3.10f1**. Built and play-tested in Unity: no errors in the Console.
 
-Six levels, one Chrono Device fragment in each. Open `Assets/Scenes/Intro` and press Play.
-Full explanation: `ChronoShift_Level1_Guide.docx` and `ChronoShift_Build_From_Zero_Guide.docx`.
+## How to add it to the team project
+1. The team project needs these folders under `Assets/` (from the team asset zips, **with their .meta files**):
+   - `ChronoShiftCharacters` (only `Player` is used)
+   - `ChronoShiftModularBackgrounds` (only `Vikings/PNG` is used)
+2. Copy the whole `ChronoShift_Vikings` folder into `Assets/` **together with all of its .meta files**.
+3. TextMeshPro is required (Lab 8). If Unity shows "Import TMP Essentials", click it.
+4. Open `Assets/ChronoShift_Vikings/Scenes/Vikings.unity` and add it to **File > Build Settings**.
+5. Press **Play**. Set the Game view aspect to **16:9**.
+6. Vikings is the **last level**: the portal at the end shows the ending message, then goes back to **`MainMenu`** (if it is in Build Settings). The Main Menu buttons load the same scene. If your menu scene has another name, change it on the **LevelManager** object.
 
-## Who builds what
+Every script is in the `ChronoShift.Vikings` namespace and starts with `Viking...`, so the names won't clash with your teammates' scripts.
 
-Every level is its **own scene** and its **own folder**, so nobody edits the same files.
+## Controls
+A / D or arrows: move · Space / W: jump · J: attack · Esc: pause
 
-| Level | Era | Scene | Your folder | Fragment | Status |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Ancient Egypt | `Scenes/Level1` | (Level 1 owner) | #1 | Done |
-| 2 | Wild West | `Scenes/Level2` | `Assets/Levels/Level2_WildWest` | #2 | Template |
-| 3 | Roman Empire | `Scenes/Level3` | `Assets/Levels/Level3_RomanEmpire` | #3 | Template |
-| 4 | Samurai Era | `Scenes/Level4` | `Assets/Levels/Level4_Samurai` | #4 | Template |
-| 5 | Cyberpunk Future | `Scenes/Level5` | `Assets/Levels/Level5_Cyberpunk` | #5 | Done |
-| 6 | Viking Era | `Scenes/Level6` | `Assets/Levels/Level6_Vikings` | #6 (final + ending) | Template |
+## Where each lab is used
+| Lab | What is used in the level | Where |
+|---|---|---|
+| 1 | Background built from separate sprites, ordered with Order in Layer | `--- BACKGROUND ---` |
+| 2 | Rigidbody2D (Interpolate, Z rotation frozen), BoxCollider2D, Ground layer, `groundCheck` + `OverlapCircle`, `flipX` | `VikingPlayerController` |
+| 3 | Animator with parameters **Speed / Height / Grounded**, Idle ↔ Run transitions, **Jumping Motion Blend Tree** (Fall −1, Jump 1), Has Exit Time unchecked | `Animations/Player/VikingPlayer.controller` |
+| 4 | Physics Material 2D (no friction), Camera Follow with **Lerp + Clamp** in FixedUpdate, **Particle System** (snow, Box shape) | `VikingCameraFollow`, `Snow (Particle System)` |
+| 5 | **Checkpoints + LevelManager + DeadlyDrop**, prefabs, **Hinge Joint 2D** with Limits + Motor (swinging axe) | `VikingCheckpoint`, `VikingLevelManager`, `VikingDeadlyDrop`, `SwingingAxe` |
+| 6 | **PlayerStats** (health, immunity, SpriteFlicker, TakeDamage), **EnemyController super class** with inheritance (Warrior / Wolf / Warlord), `Flip()`, walls tagged **"Wall"**, enemies that follow the player, `Instantiate` (rocks, fragment) | `VikingPlayerStats`, `VikingEnemyController` |
+| 7 | **Audio Manager** (static instance, 2 AudioSources, PlayMusic / PlaySFX / PlayRandomSFX), item pickup, **static** counter, portal that opens only after the pickup (like hasHeart) | `VikingAudioManager`, `ChronoFragment`, `VikingPortal` |
+| 8 | Canvas + **TextMeshPro**, Black/Red/**Green (Filled)** health bar, buttons with **OnClick()** set in the Inspector, scene transitions | `Canvas`, `VikingNavigation` |
+| 9 | **Dialogue box** typed letter by letter (Coroutine) with a **Next** button; trigger hitboxes that reduce enemy health (like the bullet) | `VikingDialogueManager`, `SwordHitbox`, `EnemyHitbox` |
 
-Levels 2–6 already work as small **templates**: the player, camera, HUD, inventory, pause menu, a fragment and a portal
-are set up, and the portal leads to the next level. Replace the placeholder ground with your level.
-Read the `README.md` inside your level folder (it lists your era's enemies, traps and boss from the GDD).
+Things that come from the design document rather than the labs:
+- **Pause with Esc:** uses `Time.timeScale` (a single line of code).
+- **Boss gate** that closes behind the player.
+- **Falling-rock warning** marker.
 
-### What you reuse (do not copy, just use)
-- `Prefabs/Player` — the boy (drag it into your scene; keep one per scene)
-- `Scripts/Enemies/EnemyController` — make your enemies inherit from it (like `MummyEnemy : EnemyController`)
-- `Scripts/Enemies/EnemyHealth`, `Projectile`, `Scripts/Traps/Hazard` (damage 15), `CrusherTrap`, `SawTrap`, `DartLauncher`
-- `Scripts/Level/LevelManager` — already in your scene: set **Boss**, **Arena Gate**, the messages
-- `Scripts/Level/NPCDialogue` + `UI/DialogueUI` — if your level needs an NPC that talks
-- Your boss: a script that implements **`IBoss`** (`Activate()`, `ResetBoss()`) and calls
-  `FindObjectOfType<LevelManager>().BossDefeated()` when its HP reaches 0. Look at `CursedPharaohBoss.cs`.
+## Level design (Vikings flowchart)
+| Value | Number |
+|---|---|
+| Player HP | 100 |
+| Player attack | −25 |
+| Warrior / Wolf HP | 50 |
+| Enemy hit | −10 |
+| Trap hit (spikes / axe / rock) | −15 |
+| Boss HP | 200 |
+| Boss hit | −20 |
+| Death | Game Over → Retry at the last checkpoint with HP 100; the boss resets to 200 |
+| Falling into a pit | Back to the checkpoint with HP 100 |
 
-## First time on a new PC
+**Order of the level:**
+1. Village, then the first spikes on their own.
+2. Warrior (with a platform above him), then a checkpoint.
+3. Wolf, then spikes, then the first axe.
+4. Platforms across a pit, then a checkpoint, then two axes.
+5. Falling rocks.
+6. Spikes + wolf, then a warrior + rock.
+7. Boss checkpoint, then the fortress (the gate closes) and the **Viking Warlord**.
+8. The last fragment (6/6), then the final portal: the ending.
 
-1. Install **Unity Hub** + editor **2021.3.10f1**, and **GitHub Desktop** (or Git for Windows).
-2. Accept the GitHub invite, then **GitHub Desktop → File → Clone repository → ChronoShift**,
-   to a short path such as `D:\Projects` (not Desktop, not a deep folder).
-3. Unity Hub → **Add** → the `ChronoShift` folder. The first open takes 5–10 minutes (Unity rebuilds `Library`).
+## About the Viking art
+The asset pack has no sprite sheets for the Viking characters. They were cut from the picture in the design document (one pose each).
+Their animations (Idle, Walk, Windup, Attack, Hurt, Death) are **Animation clips** that move, tilt and tint the `Visual` child, and they are controlled by Animator parameters exactly like Lab 3.
+To use real sprite sheets later, replace the clips in `Animations/Enemies`.
 
-## Every day
+## Sounds
+The sound slots are empty. Drag in the Pixabay sounds listed in the design document:
+- **Music:** on `AudioManager`.
+- **Sword and hurt sounds:** on the `Player`.
+- **Attack and hurt sounds:** on the enemy prefabs.
+- **Crash sound:** on the `FallingRock` prefab.
 
-| When | GitHub Desktop | Command line |
-| --- | --- | --- |
-| Before you start | **Fetch origin → Pull origin** | `git pull` |
-| Work in Unity, save (Ctrl+S) | | |
-| When you finish a part | write a summary → **Commit to main** | `git add -A` then `git commit -m "Level2: saloon platforms"` |
-| Send it | **Push origin** (Pull first if it asks) | `git pull` then `git push` |
-
-Push often (every hour or after each finished part), not once a week.
-
-## Team rules (no conflicts)
-
-- **Only edit your own scene and your own folder.** Shared scripts in `Assets/Scripts`: tell the group before changing one.
-- Do **not** change `Intro`, `MainMenu`, `Level1` or `ProjectSettings` unless you agreed with the group.
-- Never run **ChronoShift → Level 1 owner → Rebuild ...** (it rebuilds Level1 and the menus from scratch).
-- Safe tools for everyone: **ChronoShift → Team → Create Missing Level Scenes** and **Update Build Settings**.
-- Always commit the `.meta` file with its asset (GitHub Desktop / `git add -A` do it automatically).
-- Never commit `Library/`, `Builds/`, `Temp/` (already in `.gitignore`).
-- Test your level from the Main Menu: the **LEVELS 1–6** buttons open any level directly.
-- Share the playable game (zip of `Builds/Windows`) in **GitHub → Releases**, not in a commit.
-
-## If GitHub Desktop says "conflict"
-
-- On **your** scene: choose **Use my version**.
-- On a scene that is not yours: choose **Use the version from main**, then tell the owner.
-- On a script: open it, keep the right lines, delete the `<<<<<<<`, `=======`, `>>>>>>>` lines, then commit.
-
-## Folders
-
-| Folder | What |
-| --- | --- |
-| `Assets/Scripts` | Shared game code (Player, Enemies, Traps, Level, UI, Core, Testing) |
-| `Assets/Levels/LevelN_*` | Each teammate's own level files (Scripts, Art, Prefabs, Audio) |
-| `Assets/Scenes` | Intro, MainMenu, Level1 … Level6 |
-| `Assets/Prefabs` | Shared prefabs (Player, enemies, traps) |
-| `Assets/ChronoShiftArt` | Team art packs (characters, Egypt environment, backgrounds) |
-| `Assets/Editor` | `ChronoShiftBuilder.cs` — the ChronoShift menu |
-| `Assets/Audio`, `Assets/Video` | Music / sound effects, intro video (`Intro.mp4`) |
+## Audio (Lab 7)
+`Audio/` holds the background music (Viking_Music, looping on the AudioManager) and the sound effects: sword swing, jump, player hurt, axe swing, wolf bite, enemy hit, enemy death, falling rock, checkpoint, fragment pickup and portal. Every clip is played through `VikingAudioManager.instance.PlaySFX(...)`, as in Lab 7.
+The run animation plays at 14 fps, so it reads as running instead of walking.
