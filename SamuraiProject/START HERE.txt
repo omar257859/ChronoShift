@@ -1,0 +1,72 @@
+CHRONOSHIFT  /  IV  /  CASTLE OF SHADOWS
+Group 20   •   Samurai Era
+
+Open the SamuraiProject folder in Unity Hub. This is a Unity 2021.3.10f1
+2D Built-In project. Open Assets/Scenes/Castle of Shadows, press Play,
+click the Game view and press Enter. Use 16:9 for the intended framing.
+Stop Play before editing so Unity keeps your changes.
+
+Move with A/D or arrows. Tap Space for a short hop or hold it for a long
+jump. Hold J for repeated strikes. Tap K to teleport up to 4.2 units
+in your last horizontal movement direction, even while standing still.
+The dash also works in midair. Solid platforms stop it. The dash bar
+refills in 1.5 seconds. The default direction at spawn is right.
+Left Shift dodges in the facing direction. Escape pauses and opens volume
+and menu controls. Enter resumes or retries.
+
+Defeat all five guards and the boss. Walk into each gold part to fit it
+to the Chrono Device. Press I or Tab to pause and inspect the inventory.
+Guarded parts still belong to an enemy. Dropped parts wait where the
+enemy fell. Fitted parts count toward the six required to open the gate.
+Select a lit district in the inventory to revisit it outside the duel.
+Travel does not heal you. First visits to marked lanterns restore health.
+Falls and defeat return you to the last checkpoint when you choose Retry.
+Defeated enemies, drops and fitted parts survive retries for this run.
+Returning to the title resets the level.
+At the courtyard, jump or dodge the warning slash. Attack the Shadow
+Samurai while the green + appears. At half health he slashes twice.
+Pick up the Moon Lens. If the gate is sealed, use the inventory to find
+missing parts. Return to the courtyard and walk right into the portal.
+
+WHERE TO LOOK IN UNITY
+
+Labs 1–3   Expand a numbered district to edit platforms and hazards.
+           Traveler uses a Rigidbody2D, capsule, jump buffer and ground
+           check on layer 8. Boy_Samurai uses the supplied Animator clips.
+Lab 5      Journey handles checkpoints, scene reload and particle bursts.
+           Trap controls the timed descent of saws and crushers in code.
+Lab 6      Traveler handles damage. Guard uses chase, warning, attack,
+           recovery and death states. The boss speeds up at half health.
+Lab 7      ScoreMusic synthesizes the loop. Journey handles sound effects
+           and carries the fragment count into the ending scene.
+           DeviceInventory tracks six unique drops and lantern travel.
+Lab 8      JourneyUI draws the HUD, menus and progress in OnGUI.
+           Next Signal is the portal arrival screen.
+Lab 9      Device messages guide play. Journey.Flight moves and checks
+           arrows and throwing stars. Traveler.Blink handles the dash.
+
+Scene geometry is saved in the Hierarchy. When moving platforms, move
+the Rampart or Bridge parent to keep the collider and artwork aligned.
+Guard patrol limits and shrine positions use world coordinates. Update
+them too if you change the route. Portal and arena limits are in Journey.
+
+SCOPE AND CREDITS
+
+This standalone fourth era starts with three earlier fragments. It follows
+the report's story for the Cyberpunk destination and its resource table
+for health. Guards and scouts take five hits. Scouts throw two stars. The boss
+takes ten hits. His guard stays open for 1.14 seconds after a single
+slash and 0.96 seconds after a double slash. Timed traps cycle every
+2.95 seconds with 0.5 seconds of warning before each strike. Saws and
+crushers move 45% faster than their original speed. Arrows fly 35% faster.
+The six Samurai parts together unlock the fourth campaign fragment.
+Cyberpunk is an arrival screen. Other eras are outside this project.
+
+The Moonlit castle grounds group contains the moving scenery layers.
+Journey.LateUpdate moves them at different speeds. Dash distance and
+cooldown are editable on Traveler. Art comes from the supplied modular
+Samurai backgrounds, the timeline expansion and the three enemy
+sheets embedded in the Group 20 report. Claude Code composed ScoreMusic.
+Codex implemented the level, integrated the assets and tested the route.
+Unity Hub flags the installed editor version with a security alert.
+Use a patched editor and retest before distributing a player build.

@@ -1,0 +1,1095 @@
+fileFormatVersion: 2
+guid: 992f0431983f4412be17d744dd517c45
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: Boy_Samurai_Right_00
+  - first:
+      213: 21300002
+    second: Boy_Samurai_Right_01
+  - first:
+      213: 21300004
+    second: Boy_Samurai_Right_02
+  - first:
+      213: 21300006
+    second: Boy_Samurai_Right_03
+  - first:
+      213: 21300008
+    second: Boy_Samurai_Right_04
+  - first:
+      213: 21300010
+    second: Boy_Samurai_Right_05
+  - first:
+      213: 21300012
+    second: Boy_Samurai_Right_06
+  - first:
+      213: 21300014
+    second: Boy_Samurai_Right_07
+  - first:
+      213: 21300016
+    second: Boy_Samurai_Left_00
+  - first:
+      213: 21300018
+    second: Boy_Samurai_Left_01
+  - first:
+      213: 21300020
+    second: Boy_Samurai_Left_02
+  - first:
+      213: 21300022
+    second: Boy_Samurai_Left_03
+  - first:
+      213: 21300024
+    second: Boy_Samurai_Left_04
+  - first:
+      213: 21300026
+    second: Boy_Samurai_Left_05
+  - first:
+      213: 21300028
+    second: Boy_Samurai_Left_06
+  - first:
+      213: 21300030
+    second: Boy_Samurai_Left_07
+  - first:
+      213: 21300032
+    second: Boy_Samurai_Down_00
+  - first:
+      213: 21300034
+    second: Boy_Samurai_Down_01
+  - first:
+      213: 21300036
+    second: Boy_Samurai_Down_02
+  - first:
+      213: 21300038
+    second: Boy_Samurai_Down_03
+  - first:
+      213: 21300040
+    second: Boy_Samurai_Down_04
+  - first:
+      213: 21300042
+    second: Boy_Samurai_Down_05
+  - first:
+      213: 21300044
+    second: Boy_Samurai_Down_06
+  - first:
+      213: 21300046
+    second: Boy_Samurai_Down_07
+  - first:
+      213: 21300048
+    second: Boy_Samurai_Up_00
+  - first:
+      213: 21300050
+    second: Boy_Samurai_Up_01
+  - first:
+      213: 21300052
+    second: Boy_Samurai_Up_02
+  - first:
+      213: 21300054
+    second: Boy_Samurai_Up_03
+  - first:
+      213: 21300056
+    second: Boy_Samurai_Up_04
+  - first:
+      213: 21300058
+    second: Boy_Samurai_Up_05
+  - first:
+      213: 21300060
+    second: Boy_Samurai_Up_06
+  - first:
+      213: 21300062
+    second: Boy_Samurai_Up_07
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  maxTextureSize: 4096
+  compressionQuality: 100
+  textureFormat: 1
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot:
+    x: 0.5
+    y: 0.2
+  spritePixelsToUnits: 128
+  spriteBorder:
+    x: 0
+    y: 0
+    z: 0
+    w: 0
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boy_Samurai_Right_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 870
+        width: 144
+        height: 384
+      alignment: 9
+      pivot:
+        x: 0.4427083333333333
+        y: 0.0703125
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35156479c36f469fb95cb17b828d3d01
+      internalID: 21300000
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Right_01
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 870
+        width: 154
+        height: 384
+      alignment: 9
+      pivot:
+        x: 0.4967532467532468
+        y: 0.0703125
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9bfaf22ad98454aae99ec3aa1573928
+      internalID: 21300002
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Right_02
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 870
+        width: 156
+        height: 384
+      alignment: 9
+      pivot:
+        x: 0.5080128205128205
+        y: 0.0703125
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5849b5b7187c4a609a6627231c3cea07
+      internalID: 21300004
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Right_03
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 870
+        width: 167
+        height: 384
+      alignment: 9
+      pivot:
+        x: 0.47904191616766467
+        y: 0.0703125
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 586a4a7fa7924138a91f8e5469662a68
+      internalID: 21300006
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Right_04
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 870
+        width: 145
+        height: 384
+      alignment: 9
+      pivot:
+        x: 0.4810344827586207
+        y: 0.0703125
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6348e805bcb043b8a1c72e82fa711502
+      internalID: 21300008
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Right_05
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 870
+        width: 186
+        height: 384
+      alignment: 9
+      pivot:
+        x: 0.4381720430107527
+        y: 0.0703125
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61392bb9185f4246bace232c545a5b68
+      internalID: 21300010
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Right_06
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 870
+        width: 135
+        height: 384
+      alignment: 9
+      pivot:
+        x: 0.387037037037037
+        y: 0.0703125
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3de17073a32b4c25a0f2cc5396389738
+      internalID: 21300012
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Right_07
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 870
+        width: 167
+        height: 384
+      alignment: 9
+      pivot:
+        x: 0.4431137724550898
+        y: 0.0703125
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ae50145bb794dae91c5532439ca99d1
+      internalID: 21300014
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Left_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 579
+        width: 158
+        height: 291
+      alignment: 9
+      pivot:
+        x: 0.4620253164556962
+        y: 0.09621993127147767
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cc8cc6ec333475eb2d84c11a4b1fae3
+      internalID: 21300016
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Left_01
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 579
+        width: 151
+        height: 291
+      alignment: 9
+      pivot:
+        x: 0.47516556291390727
+        y: 0.09621993127147767
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 159828f1658144c7b176f67abf07e99d
+      internalID: 21300018
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Left_02
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 579
+        width: 150
+        height: 291
+      alignment: 9
+      pivot:
+        x: 0.5166666666666667
+        y: 0.09621993127147767
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fead52d955e4e4eb214d32b86423b7d
+      internalID: 21300020
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Left_03
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 579
+        width: 171
+        height: 291
+      alignment: 9
+      pivot:
+        x: 0.4926900584795322
+        y: 0.09621993127147767
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77539de5b41b4c168cb12505636686f8
+      internalID: 21300022
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Left_04
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 579
+        width: 135
+        height: 291
+      alignment: 9
+      pivot:
+        x: 0.5185185185185185
+        y: 0.09621993127147767
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44f8c5525ae04555a48a8cc746b8270f
+      internalID: 21300024
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Left_05
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 579
+        width: 185
+        height: 291
+      alignment: 9
+      pivot:
+        x: 0.49594594594594593
+        y: 0.09621993127147767
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da854a3801dd42599a94bef997965001
+      internalID: 21300026
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Left_06
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 579
+        width: 134
+        height: 291
+      alignment: 9
+      pivot:
+        x: 0.47388059701492535
+        y: 0.09621993127147767
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73907c13d88f4db9ad1e2314bddef2e9
+      internalID: 21300028
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Left_07
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 579
+        width: 170
+        height: 291
+      alignment: 9
+      pivot:
+        x: 0.5073529411764706
+        y: 0.09621993127147767
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebaea505baa24b48b528e84edb07e07e
+      internalID: 21300030
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Down_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 310
+        width: 148
+        height: 269
+      alignment: 9
+      pivot:
+        x: 0.44594594594594594
+        y: 0.06319702602230483
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3731ffa3c3024d7fa986b2732f179cc7
+      internalID: 21300032
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Down_01
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 310
+        width: 152
+        height: 269
+      alignment: 9
+      pivot:
+        x: 0.4917763157894737
+        y: 0.06319702602230483
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39fe34e7fa084621950bfb17305430bb
+      internalID: 21300034
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Down_02
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 310
+        width: 151
+        height: 269
+      alignment: 9
+      pivot:
+        x: 0.5264900662251656
+        y: 0.06319702602230483
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7666623252ce4e758382bf7d1f8f3a4c
+      internalID: 21300036
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Down_03
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 310
+        width: 165
+        height: 269
+      alignment: 9
+      pivot:
+        x: 0.5166666666666667
+        y: 0.06319702602230483
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4c5353a695740229e9d079f53997dcb
+      internalID: 21300038
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Down_04
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 310
+        width: 158
+        height: 269
+      alignment: 9
+      pivot:
+        x: 0.4873417721518987
+        y: 0.06319702602230483
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49e6f8653d4848ff90d29ff0bf28e280
+      internalID: 21300040
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Down_05
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 310
+        width: 166
+        height: 269
+      alignment: 9
+      pivot:
+        x: 0.4563253012048193
+        y: 0.06319702602230483
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20a77dade32a4ac7aaf14281e3875c62
+      internalID: 21300042
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Down_06
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 310
+        width: 152
+        height: 269
+      alignment: 9
+      pivot:
+        x: 0.4375
+        y: 0.06319702602230483
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2954816613fb4008a0a7256e7e83f6f0
+      internalID: 21300044
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Down_07
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 310
+        width: 162
+        height: 269
+      alignment: 9
+      pivot:
+        x: 0.4398148148148148
+        y: 0.06319702602230483
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cff0d942abd14c058a11a32023558dc6
+      internalID: 21300046
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Up_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 168
+        height: 310
+      alignment: 9
+      pivot:
+        x: 0.49255952380952384
+        y: 0.15806451612903225
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26cd94aac6a94688b54502a989879916
+      internalID: 21300048
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Up_01
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 0
+        width: 148
+        height: 310
+      alignment: 9
+      pivot:
+        x: 0.4831081081081081
+        y: 0.15806451612903225
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a11d340483bd4c3d9e5bdcc461415536
+      internalID: 21300050
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Up_02
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 0
+        width: 146
+        height: 310
+      alignment: 9
+      pivot:
+        x: 0.5496575342465754
+        y: 0.15806451612903225
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f3529947c854f45a1545f9981c399f3
+      internalID: 21300052
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Up_03
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 0
+        width: 166
+        height: 310
+      alignment: 9
+      pivot:
+        x: 0.5481927710843374
+        y: 0.15806451612903225
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09cf08f96a144528be991a18c129a9d8
+      internalID: 21300054
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Up_04
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 0
+        width: 150
+        height: 310
+      alignment: 9
+      pivot:
+        x: 0.545
+        y: 0.15806451612903225
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33382651b9514e0a901a4f916ac7a811
+      internalID: 21300056
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Up_05
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 0
+        width: 174
+        height: 310
+      alignment: 9
+      pivot:
+        x: 0.5086206896551724
+        y: 0.15806451612903225
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28ee84b5e670477ba5553a2b842de1b5
+      internalID: 21300058
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Up_06
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 0
+        width: 140
+        height: 310
+      alignment: 9
+      pivot:
+        x: 0.5089285714285714
+        y: 0.15806451612903225
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 788145489b98493d9511607ea11fc8b1
+      internalID: 21300060
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boy_Samurai_Up_07
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 0
+        width: 162
+        height: 310
+      alignment: 9
+      pivot:
+        x: 0.5432098765432098
+        y: 0.15806451612903225
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec41f42c1ab041cc8b9e23a26c46f2e6
+      internalID: 21300062
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 8f5852444e29468da70ea43ac3e53130
+    internalID: 0
+    vertices: []
+    indices: null
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Boy_Samurai_Right_00: 21300000
+      Boy_Samurai_Right_01: 21300002
+      Boy_Samurai_Right_02: 21300004
+      Boy_Samurai_Right_03: 21300006
+      Boy_Samurai_Right_04: 21300008
+      Boy_Samurai_Right_05: 21300010
+      Boy_Samurai_Right_06: 21300012
+      Boy_Samurai_Right_07: 21300014
+      Boy_Samurai_Left_00: 21300016
+      Boy_Samurai_Left_01: 21300018
+      Boy_Samurai_Left_02: 21300020
+      Boy_Samurai_Left_03: 21300022
+      Boy_Samurai_Left_04: 21300024
+      Boy_Samurai_Left_05: 21300026
+      Boy_Samurai_Left_06: 21300028
+      Boy_Samurai_Left_07: 21300030
+      Boy_Samurai_Down_00: 21300032
+      Boy_Samurai_Down_01: 21300034
+      Boy_Samurai_Down_02: 21300036
+      Boy_Samurai_Down_03: 21300038
+      Boy_Samurai_Down_04: 21300040
+      Boy_Samurai_Down_05: 21300042
+      Boy_Samurai_Down_06: 21300044
+      Boy_Samurai_Down_07: 21300046
+      Boy_Samurai_Up_00: 21300048
+      Boy_Samurai_Up_01: 21300050
+      Boy_Samurai_Up_02: 21300052
+      Boy_Samurai_Up_03: 21300054
+      Boy_Samurai_Up_04: 21300056
+      Boy_Samurai_Up_05: 21300058
+      Boy_Samurai_Up_06: 21300060
+      Boy_Samurai_Up_07: 21300062
+  userData: AI-generated ChronoShift timeline expansion art
+  assetBundleName: null
+  assetBundleVariant: null

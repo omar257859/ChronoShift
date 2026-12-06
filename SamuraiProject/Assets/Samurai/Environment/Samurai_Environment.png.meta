@@ -1,0 +1,583 @@
+fileFormatVersion: 2
+guid: 8324196d110a40c7983043d4500bb4e4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: Floor_Middle
+  - first:
+      213: 21300002
+    second: Floor_LeftCap
+  - first:
+      213: 21300004
+    second: Floor_RightCap
+  - first:
+      213: 21300006
+    second: Wall
+  - first:
+      213: 21300008
+    second: Jump_Short
+  - first:
+      213: 21300010
+    second: Jump_Medium
+  - first:
+      213: 21300012
+    second: Jump_Long
+  - first:
+      213: 21300014
+    second: Jump_Cracked
+  - first:
+      213: 21300016
+    second: Cloud_A
+  - first:
+      213: 21300018
+    second: Cloud_B
+  - first:
+      213: 21300020
+    second: Decoration_A
+  - first:
+      213: 21300022
+    second: Decoration_B
+  - first:
+      213: 21300024
+    second: BambooSpikes
+  - first:
+      213: 21300026
+    second: ShurikenSaw
+  - first:
+      213: 21300028
+    second: WoodenCrusher
+  - first:
+      213: 21300030
+    second: ArrowLauncher
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  maxTextureSize: 4096
+  compressionQuality: 100
+  textureFormat: 1
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot:
+    x: 0.5
+    y: 0.2
+  spritePixelsToUnits: 128
+  spriteBorder:
+    x: 0
+    y: 0
+    z: 0
+    w: 0
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Floor_Middle
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 900
+        width: 332
+        height: 354
+      alignment: 9
+      pivot:
+        x: 0.5
+        y: 0.5
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93868801b448466cbff66d9557e07aba
+      internalID: 21300000
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Floor_LeftCap
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 900
+        width: 302
+        height: 354
+      alignment: 9
+      pivot:
+        x: 0.5
+        y: 0.5
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f12eea658c81432d953f9b50a7f77321
+      internalID: 21300002
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Floor_RightCap
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 900
+        width: 345
+        height: 354
+      alignment: 9
+      pivot:
+        x: 0.5
+        y: 0.5
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52d43c72fb964adaaf12572d84fc91df
+      internalID: 21300004
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 900
+        width: 275
+        height: 354
+      alignment: 9
+      pivot:
+        x: 0.5
+        y: 0.5
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9eafb3471f6461db5b031168a56b1d3
+      internalID: 21300006
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Short
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 294
+        height: 228
+      alignment: 9
+      pivot:
+        x: 0.5
+        y: 0.5
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c40124ae9f7c44d5b2a2c8a16bde4c55
+      internalID: 21300008
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Medium
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 672
+        width: 320
+        height: 228
+      alignment: 9
+      pivot:
+        x: 0.5
+        y: 0.5
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1a56b3a52964713bb3f6b74ad5bc8a8
+      internalID: 21300010
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Long
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 672
+        width: 350
+        height: 228
+      alignment: 9
+      pivot:
+        x: 0.5
+        y: 0.5
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed7d03f26e7942778a9538acabe39bba
+      internalID: 21300012
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Cracked
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 672
+        width: 290
+        height: 228
+      alignment: 9
+      pivot:
+        x: 0.5
+        y: 0.5
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8ff53ee6ce94a6c9da8e43a4eb91f1f
+      internalID: 21300014
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_A
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 342
+        width: 320
+        height: 330
+      alignment: 9
+      pivot:
+        x: 0.5
+        y: 0.5
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 299d735eed0d4ca38d3f624f9667ca7e
+      internalID: 21300016
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_B
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 342
+        width: 306
+        height: 330
+      alignment: 9
+      pivot:
+        x: 0.5
+        y: 0.5
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2da8bee54194666b517722c290c94b2
+      internalID: 21300018
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decoration_A
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 342
+        width: 364
+        height: 330
+      alignment: 9
+      pivot:
+        x: 0.5
+        y: 0.5
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b882c4202954be29be1590e0473396c
+      internalID: 21300020
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decoration_B
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 342
+        width: 264
+        height: 330
+      alignment: 9
+      pivot:
+        x: 0.5
+        y: 0.5
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 459ae80778fe42ada43c82aa61bed8a8
+      internalID: 21300022
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BambooSpikes
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 326
+        height: 342
+      alignment: 9
+      pivot:
+        x: 0.5
+        y: 0.5
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4579fa828f6a406e97cff628373b3894
+      internalID: 21300024
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShurikenSaw
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 0
+        width: 298
+        height: 342
+      alignment: 9
+      pivot:
+        x: 0.5
+        y: 0.5
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34a796cd28dc434689347a7d46588640
+      internalID: 21300026
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenCrusher
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 323
+        height: 342
+      alignment: 9
+      pivot:
+        x: 0.5
+        y: 0.5
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02758cc5622e4d82aa9e28e8be5e47fa
+      internalID: 21300028
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrowLauncher
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 0
+        width: 307
+        height: 342
+      alignment: 9
+      pivot:
+        x: 0.5
+        y: 0.5
+      border:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+      customData: null
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfd020ac99564c21a8f64ece8d574b68
+      internalID: 21300030
+      vertices: []
+      indices: null
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 6bebfb20772946eca59579a5bb250610
+    internalID: 0
+    vertices: []
+    indices: null
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Floor_Middle: 21300000
+      Floor_LeftCap: 21300002
+      Floor_RightCap: 21300004
+      Wall: 21300006
+      Jump_Short: 21300008
+      Jump_Medium: 21300010
+      Jump_Long: 21300012
+      Jump_Cracked: 21300014
+      Cloud_A: 21300016
+      Cloud_B: 21300018
+      Decoration_A: 21300020
+      Decoration_B: 21300022
+      BambooSpikes: 21300024
+      ShurikenSaw: 21300026
+      WoodenCrusher: 21300028
+      ArrowLauncher: 21300030
+  userData: AI-generated ChronoShift timeline expansion art
+  assetBundleName: null
+  assetBundleVariant: null
